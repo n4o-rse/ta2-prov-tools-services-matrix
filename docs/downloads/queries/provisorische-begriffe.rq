@@ -1,0 +1,24 @@
+# Welche Begriffe warten noch auf ein Wikidata-Item?
+# Die in Version 2 neu hinzugekommenen Typen haben noch keine Q-ID und tragen
+# deshalb eine vorläufige URI im eigenen Namensraum. Der Graph sagt das
+# selbst, statt es einer Konfigurationsdatei zu überlassen — diese Abfrage ist
+# die To-do-Liste für das Vokabular.
+
+PREFIX base: <https://w3id.org/n4o-metadata/prov-matrix/>
+PREFIX term: <https://w3id.org/n4o-metadata/prov-matrix/term/>
+PREFIX dcat: <http://www.w3.org/ns/dcat#>
+PREFIX dct:  <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX adms: <http://www.w3.org/ns/adms#>
+PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX wd:   <http://www.wikidata.org/entity/>
+
+SELECT ?begriff ?uri
+WHERE {
+  ?uri adms:status "provisional" ;
+       skos:prefLabel ?begriff .
+  FILTER (lang(?begriff) = "de")
+}
+ORDER BY ?begriff

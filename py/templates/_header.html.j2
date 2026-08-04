@@ -1,0 +1,18 @@
+{# The N4O header band and the site navigation, shared by every page so a new
+   page cannot come out looking like a different site. `nav` is a list of
+   {href, label, active}; `site` carries the catalogue title and version. #}
+<div class="band">
+  <div class="band-inner">
+    <span class="band-title">NFDI4Objects &middot; TA2 &middot; Tools &amp; Services Matrix</span>
+    <span class="band-right">
+      Version {{ site.version }} &middot;
+      <a href="{{ site.landing_page }}">Repository</a>
+    </span>
+  </div>
+</div>
+<div class="container">
+  <nav class="nav">
+    {% for link in nav %}
+    <a href="{{ link.href }}"{% if link.active %} class="active"{% endif %}>{{ link.label }}</a>
+    {% endfor %}
+  </nav>

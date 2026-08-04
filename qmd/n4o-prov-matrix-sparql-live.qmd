@@ -1,0 +1,366 @@
+---
+title: "Den N4O-Provenienz-Katalog per SPARQL abfragen"
+format: live-html
+engine: knitr
+pyodide:
+  packages:
+    - micropip
+---
+
+{{< include ../_extensions/r-wasm/live/_knitr.qmd >}}
+
+## About this notebook
+
+Ein Notebook, das denselben Graphen im Browser abfragt wie die SPARQL-Seite des Katalogs — ohne Endpoint und ohne Server, mit rdflib unter Pyodide.
+
+Der Katalog beschreibt Dienste und Werkzeuge für Forschungssammlungen und
+Provenienzforschung. Er eignet sich als Übungsdatensatz, weil er klein
+genug für den Browser ist und trotzdem die Muster enthält, um die es in der
+Praxis geht: ein DCAT-Katalog mit mehrsprachigen Literalen, zwei
+SKOS-Vokabulare als Facetten, Verweise nach Wikidata, PROV-Angaben zur
+Herkunft und zurückgezogene Einträge, die absichtlich im Graphen bleiben.
+
+
+## Step 1 — Set up and load the graph
+
+`rdflib` is not pre-bundled with Pyodide, so it is installed with `micropip`.
+HTTP has to go through `pyodide.http.pyfetch`: `requests` and `urllib.request`
+do not work in the browser.
+
+```{pyodide}
+#| autorun: false
+#| label: setup
+#| output: false
+import micropip
+await micropip.install("rdflib==7.1.1")
+
+from pyodide.http import pyfetch
+from rdflib import Graph
+
+GRAPH_URL = "https://n4o-rse.github.io/ta2-prov-tools-services-matrix/matrix-v2.ttl"
+
+_cache = {}
+
+async def load(url):
+    """Fetch a Turtle file and parse it into a Graph. Cached per URL."""
+    if url in _cache:
+        return _cache[url]
+    resp = await pyfetch(url)
+    if resp.status != 200:
+        raise RuntimeError(f"{url} -> HTTP {resp.status}")
+    g = Graph()
+    g.parse(data=await resp.string(), format="turtle")
+    _cache[url] = g
+    return g
+
+def show(graph, query):
+    """Run a query and return the rows as a list of dicts."""
+    res = graph.query(PREFIXES + query)
+    cols = [str(v) for v in res.vars]
+    return [{c: (None if r[i] is None else str(r[i])) for i, c in enumerate(cols)}
+            for r in res]
+
+PREFIXES = """
+PREFIX base: <https://w3id.org/n4o-metadata/prov-matrix/>
+PREFIX term: <https://w3id.org/n4o-metadata/prov-matrix/term/>
+PREFIX dcat: <http://www.w3.org/ns/dcat#>
+PREFIX dct:  <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX adms: <http://www.w3.org/ns/adms#>
+PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX wd:   <http://www.wikidata.org/entity/>"""
+```
+
+Now fetch the graph itself. It is about 0.5 MB, most of which is
+WKT geometry literals; the triple count is small.
+
+```{pyodide}
+#| autorun: false
+#| label: load-graph
+base = await load(GRAPH_URL)
+print(f"{len(base)} triples loaded from {GRAPH_URL}")
+```
+
+
+## Step 2 — Wie viele Einträge hat jeder Typ?
+
+Der Einstieg: die acht Typen mit ihrer Belegung. Weil die Typen im Graphen als SKOS-Begriffe mit Labels stehen, kommt eine lesbare Tabelle heraus statt einer Liste von Codes — genau das fehlte in Version 1.
+
+```{pyodide}
+#| autorun: false
+#| label: query-typen-verteilung
+assert "base" in dir(), "Run the 'load-graph' cell first."
+
+g = base
+
+rows = show(g, """
+SELECT ?typ (COUNT(?eintrag) AS ?anzahl)
+WHERE {
+  ?eintrag dct:type ?begriff .
+  ?begriff skos:prefLabel ?typ .
+  FILTER (lang(?typ) = "de")
+}
+GROUP BY ?typ
+ORDER BY DESC(?anzahl)""")
+
+for r in rows:
+    print(" | ".join(f"{k}={v}" for k, v in r.items() if v is not None))
+print(f"\n{len(rows)} rows")
+```
+
+## Step 3 — Alles zum Kontext Human Remains
+
+Kontexte hängen an <code>dcat:theme</code> und zeigen auf das Wikidata-Item des Begriffs. Tauschen Sie die URI gegen einen anderen Kontext aus, um die Abfrage umzuhängen.
+
+```{pyodide}
+#| autorun: false
+#| label: query-kontext-human-remains
+assert "base" in dir(), "Run the 'load-graph' cell first."
+
+g = base
+
+rows = show(g, """
+SELECT ?titel ?link
+WHERE {
+  ?eintrag dcat:theme wd:Q105525662 ;
+           dct:title ?titel ;
+           dcat:landingPage ?link .
+  FILTER (lang(?titel) = "de")
+}
+ORDER BY ?titel""")
+
+for r in rows:
+    print(" | ".join(f"{k}={v}" for k, v in r.items() if v is not None))
+print(f"\n{len(rows)} rows")
+```
+
+## Step 4 — Terminologien für koloniale Kontexte
+
+Zwei Facetten kombiniert — das, was die Filteransicht mit Häkchen macht, hier als Abfrage. Beide Bedingungen im selben Muster bedeuten UND.
+
+```{pyodide}
+#| autorun: false
+#| label: query-facetten-schnitt
+assert "base" in dir(), "Run the 'load-graph' cell first."
+
+g = base
+
+rows = show(g, """
+SELECT ?titel ?beschreibung
+WHERE {
+  ?eintrag dct:type    term:XS9N8Q ;
+           dcat:theme  wd:Q135493176 ;
+           dct:title   ?titel ;
+           dct:description ?beschreibung .
+  FILTER (lang(?titel) = "de")
+  FILTER (lang(?beschreibung) = "de")
+}
+ORDER BY ?titel""")
+
+for r in rows:
+    print(" | ".join(f"{k}={v}" for k, v in r.items() if v is not None))
+print(f"\n{len(rows)} rows")
+```
+
+## Step 5 — Welche Einträge decken die meisten Kontexte ab?
+
+Ressourcen, die in vielen Entzugskontexten helfen — nützlich, um Einstiegspunkte für die Sammlungsarbeit zu finden.
+
+```{pyodide}
+#| autorun: false
+#| label: query-breit-einsetzbar
+assert "base" in dir(), "Run the 'load-graph' cell first."
+
+g = base
+
+rows = show(g, """
+SELECT ?titel (COUNT(?kontext) AS ?kontexte)
+WHERE {
+  ?eintrag dcat:theme ?kontext ;
+           dct:title  ?titel .
+  FILTER (lang(?titel) = "de")
+}
+GROUP BY ?titel
+HAVING (COUNT(?kontext) >= 6)
+ORDER BY DESC(?kontexte) ?titel""")
+
+for r in rows:
+    print(" | ".join(f"{k}={v}" for k, v in r.items() if v is not None))
+print(f"\n{len(rows)} rows")
+```
+
+## Step 6 — Volltextsuche in den Beschreibungen
+
+Ohne Volltextindex, aber für 276 Einträge schnell genug. Ersetzen Sie „Datenbank“ durch einen eigenen Suchbegriff; die Suche ist über <code>lcase</code> unabhängig von Groß- und Kleinschreibung.
+
+```{pyodide}
+#| autorun: false
+#| label: query-volltext
+assert "base" in dir(), "Run the 'load-graph' cell first."
+
+g = base
+
+rows = show(g, """
+SELECT ?titel ?link
+WHERE {
+  ?eintrag dct:description ?text ;
+           dct:title       ?titel ;
+           dcat:landingPage ?link .
+  FILTER (lang(?text) = "de")
+  FILTER (lang(?titel) = "de")
+  FILTER (CONTAINS(lcase(str(?text)), "datenbank"))
+}
+ORDER BY ?titel""")
+
+for r in rows:
+    print(" | ".join(f"{k}={v}" for k, v in r.items() if v is not None))
+print(f"\n{len(rows)} rows")
+```
+
+## Step 7 — Das Vokabular mit seinen Definitionen
+
+Beide Begriffsschemata auf einmal. <code>skos:definition</code> stammt aus dem Definitionsblatt der redaktionellen Tabelle, ist also dieselbe Erklärung, die auch im Frontend erscheint.
+
+```{pyodide}
+#| autorun: false
+#| label: query-vokabular
+assert "base" in dir(), "Run the 'load-graph' cell first."
+
+g = base
+
+rows = show(g, """
+SELECT ?schema ?begriff ?definition
+WHERE {
+  ?uri skos:inScheme ?s ;
+       skos:prefLabel ?begriff .
+  ?s skos:prefLabel ?schema .
+  OPTIONAL {
+    ?uri skos:definition ?definition .
+    FILTER (lang(?definition) = "de")
+  }
+  FILTER (lang(?begriff) = "de")
+  FILTER (lang(?schema) = "de")
+}
+ORDER BY ?schema ?begriff""")
+
+for r in rows:
+    print(" | ".join(f"{k}={v}" for k, v in r.items() if v is not None))
+print(f"\n{len(rows)} rows")
+```
+
+## Step 8 — Welche Begriffe warten noch auf ein Wikidata-Item?
+
+Die in Version 2 neu hinzugekommenen Typen haben noch keine Q-ID und tragen deshalb eine vorläufige URI im eigenen Namensraum. Der Graph sagt das selbst, statt es einer Konfigurationsdatei zu überlassen — diese Abfrage ist die To-do-Liste für das Vokabular.
+
+```{pyodide}
+#| autorun: false
+#| label: query-provisorische-begriffe
+assert "base" in dir(), "Run the 'load-graph' cell first."
+
+g = base
+
+rows = show(g, """
+SELECT ?begriff ?uri
+WHERE {
+  ?uri adms:status "provisional" ;
+       skos:prefLabel ?begriff .
+  FILTER (lang(?begriff) = "de")
+}
+ORDER BY ?begriff""")
+
+for r in rows:
+    print(" | ".join(f"{k}={v}" for k, v in r.items() if v is not None))
+print(f"\n{len(rows)} rows")
+```
+
+## Step 9 — Zurückgezogene Einträge
+
+Einträge, die in Version 1 publiziert wurden und in Version 2 nicht mehr vorkommen. Sie bleiben mit <code>owl:deprecated</code> im Graphen, weil eine einmal publizierte URI weiterhin auflösen muss.
+
+```{pyodide}
+#| autorun: false
+#| label: query-zurueckgezogen
+assert "base" in dir(), "Run the 'load-graph' cell first."
+
+g = base
+
+rows = show(g, """
+SELECT ?id ?titel ?erklaerung
+WHERE {
+  ?eintrag owl:deprecated true ;
+           dct:identifier ?id ;
+           dct:title      ?titel ;
+           rdfs:comment   ?erklaerung .
+}""")
+
+for r in rows:
+    print(" | ".join(f"{k}={v}" for k, v in r.items() if v is not None))
+print(f"\n{len(rows)} rows")
+```
+
+## Step 10 — Woher kommt dieser Katalog?
+
+Die PROV-Angaben: aus welcher Quelle der Katalog gebaut wurde, von welcher Software, und welche Version er ablöst.
+
+```{pyodide}
+#| autorun: false
+#| label: query-herkunft
+assert "base" in dir(), "Run the 'load-graph' cell first."
+
+g = base
+
+rows = show(g, """
+SELECT ?praedikat ?wert
+WHERE {
+  base: ?praedikat ?wert .
+  FILTER (?praedikat IN (
+    dct:issued, dct:modified, dcat:version, dct:license,
+    dct:isVersionOf, prov:wasRevisionOf, prov:wasGeneratedBy,
+    dct:publisher, dcat:landingPage))
+}""")
+
+for r in rows:
+    print(" | ".join(f"{k}={v}" for k, v in r.items() if v is not None))
+print(f"\n{len(rows)} rows")
+```
+
+
+## Step 11 — Explore
+
+The graph is in `base` and stays in scope. A few things worth trying:
+
+- Swap the map IRI in the first query for `#output-map-b-eifel-overview` or
+  `#output-sisal-alps-sites`.
+- Replace `wdtgeo:atLocality` with `crm:P89_falls_within` in the second query —
+  it is a sub-property, so the results are the same, but the query now also
+  catches any other containment relation added later.
+- List the classes actually used: that is the cell below.
+- Ask what every feature is licensed under, and by whom — the graph carries
+  per-feature attribution, because different layers came from different sources.
+
+```{pyodide}
+#| autorun: false
+#| label: explore
+assert "base" in dir(), "Run the 'load-graph' cell first."
+
+rows = show(base, """
+SELECT ?type (COUNT(?f) AS ?n) WHERE {
+  ?f a ?cls .
+  FILTER(STRSTARTS(STR(?cls), "http://w3id.org/geo-lod/wdttest/geo#"))
+  BIND(REPLACE(STR(?cls), "^.*#", "") AS ?type)
+}
+GROUP BY ?type
+ORDER BY DESC(?n)""")
+
+for r in rows:
+    print(f"{r['n']:>4}  {r['type']}")
+```
+
+---
+
+Produced for the supplementary materials of the WD1 (Walsdorfer Maar) manuscript.
+Vocabulary: `metadata/geo_ontology.ttl`, extending the
+[geo-lod](http://w3id.org/geo-lod/) core ontology.
+Notebook structure follows the NFDI4Objects OER template.

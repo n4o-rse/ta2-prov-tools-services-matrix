@@ -1,0 +1,24 @@
+# Welche Einträge decken die meisten Kontexte ab?
+# Ressourcen, die in vielen Entzugskontexten helfen — nützlich, um
+# Einstiegspunkte für die Sammlungsarbeit zu finden.
+
+PREFIX base: <https://w3id.org/n4o-metadata/prov-matrix/>
+PREFIX term: <https://w3id.org/n4o-metadata/prov-matrix/term/>
+PREFIX dcat: <http://www.w3.org/ns/dcat#>
+PREFIX dct:  <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX adms: <http://www.w3.org/ns/adms#>
+PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX wd:   <http://www.wikidata.org/entity/>
+
+SELECT ?titel (COUNT(?kontext) AS ?kontexte)
+WHERE {
+  ?eintrag dcat:theme ?kontext ;
+           dct:title  ?titel .
+  FILTER (lang(?titel) = "de")
+}
+GROUP BY ?titel
+HAVING (COUNT(?kontext) >= 6)
+ORDER BY DESC(?kontexte) ?titel

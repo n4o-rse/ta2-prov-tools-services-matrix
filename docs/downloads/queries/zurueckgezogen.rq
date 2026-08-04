@@ -1,0 +1,23 @@
+# Zurückgezogene Einträge
+# Einträge, die in Version 1 publiziert wurden und in Version 2 nicht mehr
+# vorkommen. Sie bleiben mit <code>owl:deprecated</code> im Graphen, weil eine
+# einmal publizierte URI weiterhin auflösen muss.
+
+PREFIX base: <https://w3id.org/n4o-metadata/prov-matrix/>
+PREFIX term: <https://w3id.org/n4o-metadata/prov-matrix/term/>
+PREFIX dcat: <http://www.w3.org/ns/dcat#>
+PREFIX dct:  <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX adms: <http://www.w3.org/ns/adms#>
+PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX wd:   <http://www.wikidata.org/entity/>
+
+SELECT ?id ?titel ?erklaerung
+WHERE {
+  ?eintrag owl:deprecated true ;
+           dct:identifier ?id ;
+           dct:title      ?titel ;
+           rdfs:comment   ?erklaerung .
+}

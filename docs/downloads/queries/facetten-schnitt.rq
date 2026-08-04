@@ -1,0 +1,25 @@
+# Terminologien für koloniale Kontexte
+# Zwei Facetten kombiniert — das, was die Filteransicht mit Häkchen macht,
+# hier als Abfrage. Beide Bedingungen im selben Muster bedeuten UND.
+
+PREFIX base: <https://w3id.org/n4o-metadata/prov-matrix/>
+PREFIX term: <https://w3id.org/n4o-metadata/prov-matrix/term/>
+PREFIX dcat: <http://www.w3.org/ns/dcat#>
+PREFIX dct:  <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX adms: <http://www.w3.org/ns/adms#>
+PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX wd:   <http://www.wikidata.org/entity/>
+
+SELECT ?titel ?beschreibung
+WHERE {
+  ?eintrag dct:type    term:XS9N8Q ;
+           dcat:theme  wd:Q135493176 ;
+           dct:title   ?titel ;
+           dct:description ?beschreibung .
+  FILTER (lang(?titel) = "de")
+  FILTER (lang(?beschreibung) = "de")
+}
+ORDER BY ?titel

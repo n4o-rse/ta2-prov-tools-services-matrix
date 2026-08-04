@@ -1,0 +1,29 @@
+# Das Vokabular mit seinen Definitionen
+# Beide Begriffsschemata auf einmal. <code>skos:definition</code> stammt aus
+# dem Definitionsblatt der redaktionellen Tabelle, ist also dieselbe
+# Erklärung, die auch im Frontend erscheint.
+
+PREFIX base: <https://w3id.org/n4o-metadata/prov-matrix/>
+PREFIX term: <https://w3id.org/n4o-metadata/prov-matrix/term/>
+PREFIX dcat: <http://www.w3.org/ns/dcat#>
+PREFIX dct:  <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX adms: <http://www.w3.org/ns/adms#>
+PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX wd:   <http://www.wikidata.org/entity/>
+
+SELECT ?schema ?begriff ?definition
+WHERE {
+  ?uri skos:inScheme ?s ;
+       skos:prefLabel ?begriff .
+  ?s skos:prefLabel ?schema .
+  OPTIONAL {
+    ?uri skos:definition ?definition .
+    FILTER (lang(?definition) = "de")
+  }
+  FILTER (lang(?begriff) = "de")
+  FILTER (lang(?schema) = "de")
+}
+ORDER BY ?schema ?begriff

@@ -1,0 +1,24 @@
+# Alles zum Kontext Human Remains
+# Kontexte hängen an <code>dcat:theme</code> und zeigen auf das Wikidata-Item
+# des Begriffs. Tauschen Sie die URI gegen einen anderen Kontext aus, um die
+# Abfrage umzuhängen.
+
+PREFIX base: <https://w3id.org/n4o-metadata/prov-matrix/>
+PREFIX term: <https://w3id.org/n4o-metadata/prov-matrix/term/>
+PREFIX dcat: <http://www.w3.org/ns/dcat#>
+PREFIX dct:  <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX adms: <http://www.w3.org/ns/adms#>
+PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX wd:   <http://www.wikidata.org/entity/>
+
+SELECT ?titel ?link
+WHERE {
+  ?eintrag dcat:theme wd:Q105525662 ;
+           dct:title ?titel ;
+           dcat:landingPage ?link .
+  FILTER (lang(?titel) = "de")
+}
+ORDER BY ?titel

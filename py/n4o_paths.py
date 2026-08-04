@@ -14,6 +14,9 @@ Layout (all paths relative to the repository root):
     dist/pronto/          output  the files the pronto front end consumes
     reports/              output  validation report, v1 diff, build log
     docs/                 output  the GitHub Pages site
+    docs/downloads/       output  the published artefacts, served by Pages
+    py/templates/         input   Jinja2 templates and the canonical stylesheet
+    qmd/                  output  the quarto-live variant of the query page
     py/                   code    the pipeline
     v1/                   frozen  version 1 exactly as published (never rebuilt)
 """
@@ -46,10 +49,14 @@ PRONTO = DIST / "pronto"                       # data.csv + definitions.csv + RE
 XLSX_OUT = DIST / "xlsx"                       # the formatted workbook for the PDF
 REPORTS = ROOT / "reports"
 DOCS = ROOT / "docs"                           # GitHub Pages site
+DOWNLOADS = DOCS / "downloads"                 # the artefacts the site offers
+TEMPLATES = PY / "templates"                   # Jinja2 templates + the canonical CSS
+QMD = ROOT / "qmd"                             # quarto-live notebook (generated)
+QUERIES = CONFIG / "queries.yaml"              # the example SPARQL queries
 V1 = ROOT / "v1"                               # frozen; nothing writes in here
 
 
 def ensure_dirs() -> None:
     """Create every generated directory, so no step has to guard for itself."""
-    for path in (DATA, DIST, PRONTO, XLSX_OUT, REPORTS):
+    for path in (DATA, DIST, PRONTO, XLSX_OUT, REPORTS, DOCS, DOWNLOADS):
         path.mkdir(parents=True, exist_ok=True)

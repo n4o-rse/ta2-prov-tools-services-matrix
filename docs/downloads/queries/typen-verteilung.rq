@@ -1,0 +1,24 @@
+# Wie viele Einträge hat jeder Typ?
+# Der Einstieg: die acht Typen mit ihrer Belegung. Weil die Typen im Graphen
+# als SKOS-Begriffe mit Labels stehen, kommt eine lesbare Tabelle heraus statt
+# einer Liste von Codes — genau das fehlte in Version 1.
+
+PREFIX base: <https://w3id.org/n4o-metadata/prov-matrix/>
+PREFIX term: <https://w3id.org/n4o-metadata/prov-matrix/term/>
+PREFIX dcat: <http://www.w3.org/ns/dcat#>
+PREFIX dct:  <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX adms: <http://www.w3.org/ns/adms#>
+PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX wd:   <http://www.wikidata.org/entity/>
+
+SELECT ?typ (COUNT(?eintrag) AS ?anzahl)
+WHERE {
+  ?eintrag dct:type ?begriff .
+  ?begriff skos:prefLabel ?typ .
+  FILTER (lang(?typ) = "de")
+}
+GROUP BY ?typ
+ORDER BY DESC(?anzahl)

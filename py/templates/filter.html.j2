@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Filtern &mdash; {{ site.title }}</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+{% include "_header.html.j2" %}
+
+  <header class="page-head">
+    <span class="badge">Filter</span>
+    <h1>Einträge filtern</h1>
+    <p class="intro">
+      Volltextsuche über Bezeichnung, Beschreibung und URL, kombiniert mit
+      Facetten für Typ und Kontext. Alles läuft im Browser — es wird nichts
+      gesendet, und die Auswahl steht in der Adresszeile, ist also teilbar.
+    </p>
+  </header>
+
+  <div class="filters">
+    <div class="filter-row">
+      <input type="search" id="q" placeholder="Suchen &hellip;"
+             autocomplete="off" spellcheck="false">
+      <label><input type="checkbox" id="lang-en"> englische Beschreibungen</label>
+      <button class="btn ghost" id="reset">Zurücksetzen</button>
+      <button class="btn" id="csv">CSV der Auswahl</button>
+    </div>
+
+    <div class="facet-group">
+      <h3>Typ</h3>
+      <div class="chips" id="facet-types"></div>
+    </div>
+
+    <div class="facet-group">
+      <h3>Kontext</h3>
+      <div class="chips" id="facet-contexts"></div>
+    </div>
+
+    <div class="filter-row" style="margin-top:.7rem">
+      <label>
+        <input type="radio" name="mode" value="any" checked> mindestens eine
+        Auswahl trifft zu
+      </label>
+      <label>
+        <input type="radio" name="mode" value="all"> alle Auswahlen treffen zu
+      </label>
+    </div>
+  </div>
+
+  <p class="result-count" id="count">&nbsp;</p>
+  <div id="results"></div>
+
+  <footer class="page-foot">
+    <p>
+      Datenquelle: <a href="downloads/{{ data_file }}"><code>{{ data_file }}</code></a>
+      &middot; Daten CC BY 4.0 &middot;
+      <a href="{{ site.landing_page }}">Repository</a>
+    </p>
+  </footer>
+</div>
+
+<script>
+/* ---------------------------------------------------------------------------
+   The filter view. Everything happens in the browser against the generated
+   JSON: no server, no build step per query, and an archived copy of this
+   directory keeps working.
+
+   The filter state lives in the URL. That is what makes a result shareable —
+   a colleague opening the link sees the same selection — and it is also why
+   the back button behaves as people expect.
+   --------------------------------------------------------------------------- */
+const DATA_URL = 'downloads/{{ data_file }}';
+
+const state = { q: '', types: new Set(), contexts: new Set(), mode: 'any',
+                lang: 'de' };
+let ENTRIES = [], VOCAB = { types: [], contexts: [] };
+
+const el = id => document.getElementById(id);
+
+function esc(s) {
+  return String(s).replace(/[&<>"']/g, c => ({
+    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+  }[c]));
+}
+
+/* Fold the accents and the case once per entry rather than per keystroke: with
+   276 entries and a search box that filters as you type, the difference is the
+   gap between smooth and visibly laggy on a phone. */
+function fold(s) {
+  return (s || '').toLowerCase()
+    .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+    .replace(/ß/g, 'ss');
+}
+
+function readUrl() {
+  const p = new URLSearchParams(location.search);
+  state.q = p.get('q') || '';
+  state.mode = p.get('mode') === 'all' ? 'all' : 'any';
+  state.lang = p.get('lang') === 'en' ? 'en' : 'de';
+  state.types = new Set((p.get('typ') || '').split(',').filter(Boolean));
+  state.contexts = new Set((p.get('kontext') || '').split(',').filter(Boolean));
+}
+
+function writeUrl() {
+  const p = new URLSearchParams();
+  if (state.q) p.set('q', state.q);
+  if (state.types.size) p.set('typ', [...state.types].join(','));
+  if (state.contexts.size) p.set('kontext', [...state.contexts].join(','));
+  if (state.mode !== 'any') p.set('mode', state.mode);
+  if (state.lang !== 'de') p.set('lang', state.lang);
+  const query = p.toString();
+  history.replaceState(null, '',
+    location.pathname + (query ? '?' + query : '') + location.hash);
+}
+
+function matches(entry) {
+  if (state.q) {
+    const needle = fold(state.q);
+    if (!entry._haystack.includes(needle)) return false;
+  }
+  const wanted = [...state.types, ...state.contexts];
+  if (!wanted.length) return true;
+  const has = slug => entry._slugs.has(slug);
+  return state.mode === 'all' ? wanted.every(has) : wanted.some(has);
+}
+
+function renderFacets(selected) {
+  /* Counts are computed over the entries that pass every *other* part of the
+     filter, so a facet never offers a choice that would yield nothing. */
+  for (const [kind, container, chosen] of
+       [['types', 'facet-types', state.types],
+        ['contexts', 'facet-contexts', state.contexts]]) {
+    el(container).innerHTML = VOCAB[kind].map(term => {
+      const n = selected.filter(e => e._slugs.has(term.slug)).length;
+      const on = chosen.has(term.slug);
+      return `<label class="chip${on ? ' on' : ''}">
+        <input type="checkbox" data-kind="${kind}" value="${esc(term.slug)}"
+               ${on ? 'checked' : ''}>
+        ${esc(term.label[state.lang] || term.label.de)}
+        <span class="count">${n}</span>
+      </label>`;
+    }).join('');
+  }
+}
+
+function renderResults(rows) {
+  el('count').innerHTML = rows.length
+    ? `<strong>${rows.length}</strong> von ${ENTRIES.length} Einträgen`
+    : `Keine Treffer`;
+
+  if (!rows.length) {
+    el('results').innerHTML =
+      `<p class="empty">Nichts gefunden. Weniger Facetten wählen oder den
+       Suchbegriff kürzen.</p>`;
+    return;
+  }
+
+  el('results').innerHTML = rows.map(e => {
+    const desc = state.lang === 'en' && e.description.en
+      ? e.description.en : e.description.de;
+    const tags = [
+      ...e.types.map(t => `<span class="tag${t.provisional ? ' provisional' : ''}">${
+        esc(t.label[state.lang] || t.label.de)}</span>`),
+      ...e.contexts.map(t => `<span class="tag context">${
+        esc(t.label[state.lang] || t.label.de)}</span>`)
+    ].join('');
+    const link = e.url && /^https?:\/\//.test(e.url)
+      ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.label)}</a>`
+      : esc(e.label);
+    return `<article class="entry" id="${esc(e.id)}">
+      <h3>${link}</h3>
+      <p class="meta">
+        <a href="#${esc(e.id)}" title="Dauerhafter Link auf diesen Eintrag">${esc(e.id)}</a>
+        &middot; <a href="${esc(e.uri)}">${esc(e.uri)}</a>
+      </p>
+      <p class="desc">${esc(desc)}</p>
+      <div class="tags">${tags}</div>
+    </article>`;
+  }).join('');
+}
+
+function apply() {
+  const rows = ENTRIES.filter(matches);
+  renderFacets(rows);
+  renderResults(rows);
+  writeUrl();
+}
+
+function toCsv(rows) {
+  const cell = v => `"${String(v ?? '').replace(/"/g, '""')}"`;
+  const head = ['ID', 'Bezeichnung', 'Beschreibung', 'Description', 'URL',
+                'Typen', 'Kontexte'];
+  const lines = [head.map(cell).join(',')];
+  for (const e of rows) {
+    lines.push([e.id, e.label, e.description.de, e.description.en, e.url,
+                e.types.map(t => t.label.de).join('; '),
+                e.contexts.map(t => t.label.de).join('; ')].map(cell).join(','));
+  }
+  return lines.join('\r\n');
+}
+
+function download(rows) {
+  /* A BOM, because the people who open this file open it in Excel, and Excel
+     reads a UTF-8 CSV without one as Latin-1 — every umlaut in the file comes
+     out broken. */
+  const blob = new Blob(['\ufeff' + toCsv(rows)],
+                        {type: 'text/csv;charset=utf-8'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = `matrix-auswahl-${new Date().toISOString().slice(0, 10)}.csv`;
+  a.click();
+  URL.revokeObjectURL(a.href);
+}
+
+document.addEventListener('click', event => {
+  const box = event.target.closest('.chip input');
+  if (!box) return;
+  const set = box.dataset.kind === 'types' ? state.types : state.contexts;
+  box.checked ? set.add(box.value) : set.delete(box.value);
+  apply();
+});
+
+el('q').addEventListener('input', event => {
+  state.q = event.target.value;
+  apply();
+});
+el('reset').addEventListener('click', () => {
+  state.q = ''; state.types.clear(); state.contexts.clear();
+  state.mode = 'any';
+  el('q').value = '';
+  document.querySelector('input[name="mode"][value="any"]').checked = true;
+  apply();
+});
+el('csv').addEventListener('click', () => download(ENTRIES.filter(matches)));
+el('lang-en').addEventListener('change', event => {
+  state.lang = event.target.checked ? 'en' : 'de';
+  apply();
+});
+document.querySelectorAll('input[name="mode"]').forEach(radio =>
+  radio.addEventListener('change', () => {
+    state.mode = document.querySelector('input[name="mode"]:checked').value;
+    apply();
+  }));
+
+(async function boot() {
+  try {
+    const data = await (await fetch(DATA_URL)).json();
+    VOCAB = data.vocabulary;
+    ENTRIES = data.entries.map(e => {
+      const slugs = new Set([...e.types, ...e.contexts].map(t => t.slug));
+      return Object.assign({}, e, {
+        _slugs: slugs,
+        _haystack: fold([e.id, e.label, e.description.de, e.description.en,
+                         e.url].join(' '))
+      });
+    });
+    readUrl();
+    el('q').value = state.q;
+    el('lang-en').checked = state.lang === 'en';
+    document.querySelector(`input[name="mode"][value="${state.mode}"]`).checked = true;
+    apply();
+    /* A deep link points at an entry that may not exist until the list has been
+       rendered, so the jump has to happen after the first render, not on load. */
+    if (location.hash) {
+      const target = document.getElementById(location.hash.slice(1));
+      if (target) target.scrollIntoView({behavior: 'smooth', block: 'center'});
+    }
+  } catch (err) {
+    el('count').textContent = '';
+    el('results').innerHTML =
+      `<p class="empty">Die Daten konnten nicht geladen werden
+       (${esc(err.message)}). Diese Seite braucht einen Webserver; über
+       <code>file://</code> blockiert der Browser das Laden.</p>`;
+  }
+})();
+</script>
+</body>
+</html>

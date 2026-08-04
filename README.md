@@ -31,6 +31,7 @@ aufrufbar (`python py/main.py rdf`), jedes Skript auch direkt
 | `rdf` | `dist/matrix-v2.csv` | `dist/matrix-v2.ttl` (DCAT + SKOS + PROV, SHACL-geprüft) |
 | `pronto` | `dist/matrix-v2.csv` | `dist/pronto/` (Frontend-Export + Migrationsdoku) |
 | `xlsx` | `dist/matrix-v2.csv` | `dist/xlsx/` (formatierte Arbeitsmappe → PDF) |
+| `docs` | alles davor + `config/queries.yaml` | `docs/` (Überblick, Filteransicht, SPARQL-Seite, Downloads), `qmd/` |
 
 Nützliche Schalter: `--list`, `--dry-run`, `--verbose`, `--strict` (macht aus
 Warnungen und SHACL-Verstößen Build-Fehler).
@@ -42,6 +43,7 @@ config/
   columns.yaml     Spaltenmodell: Slug ↔ Excel-Header ↔ Wikidata ↔ DCAT-Klasse
   metadata.yaml    Katalog-Metadaten (DCAT), zweisprachig, mit DOIs
   shapes.ttl       SHACL-Gate für den erzeugten Graphen
+  queries.yaml     die Beispielabfragen (eine Quelle, drei Ausgaben)
 data/
   raw/             der Excel-Export aus dem Google-Spreadsheet (Eingabe)
   id_registry.csv  jede je vergebene ID, inkl. zurückgezogener  (versioniert!)
@@ -55,7 +57,12 @@ py/
   build_rdf.py     CSV → Turtle
   build_pronto.py  CSV → Frontend-Export
   build_xlsx.py    CSV → formatierte Arbeitsmappe
+  build_docs.py    → docs/index.html, docs/filter.html, docs/downloads/
+  build_sparql.py  config/queries.yaml → docs/sparql.html, *.rq, qmd/
+  templates/       Jinja2-Templates und das zentrale style.css
 dist/              generiert; die publizierten Artefakte
+docs/              generiert; die GitHub-Pages-Seite
+qmd/               generiert; quarto-live-Fassung der Abfrageseite
 reports/           generiert; Build-Log, Validierung, v1-Diff, Sheet-To-do
 v1/                eingefroren, exakt wie publiziert — wird nie neu gebaut
 ```
@@ -131,6 +138,35 @@ hält. Sobald die Q-IDs existieren, ist es je eine Zeile in `config/columns.yaml
 enger als DCAT-AP erlaubt. Der Punkt ist, einen Build zu erwischen, der still
 aufgehört hat, Titel oder Links zu schreiben; genau so ist v1 verkümmert, ohne
 dass etwas gemeldet hätte.
+
+## Die Seite
+
+`docs/` wird vollständig aus dem Repository erzeugt und läuft ohne Server:
+
+- **Überblick** — Kennzahlen, beide Vokabulare mit Belegung, Downloads.
+- **Filtern** — Volltextsuche plus Facetten für Typ und Kontext, komplett im
+  Browser gegen `matrix-v2.json`. Der Filterzustand steht in der Adresszeile,
+  ein Ergebnis ist also teilbar; jeder Eintrag hat über seine ID einen
+  dauerhaften Anker.
+- **SPARQL** — neun Beispielabfragen, editierbar, ausgeführt von `rdflib` unter
+  Pyodide gegen die statische Turtle-Datei. Kein Endpoint, kein Server; eine
+  archivierte Kopie bleibt abfragbar, und nichts verlässt den Rechner.
+
+Die Abfragen stehen in `config/queries.yaml` und werden **beim Bauen gegen den
+echten Graphen ausgeführt. Eine Abfrage ohne Treffer lässt den Build
+fehlschlagen.** Das ist kein Formalismus: SPARQL scheitert nicht an einer
+vertippten IRI, es liefert nichts zurück — ein leeres Ergebnis ist also das
+normale Symptom eines kaputten Graphen und nicht einer langweiligen Frage.
+
+Die Ontologie-Dokumentation unter `docs/ontology/` erzeugt die
+SPARQL-Unicorn-CI aus `dist/matrix-v2.ttl`, nicht diese Pipeline.
+
+Lokal ansehen — die Seiten brauchen HTTP, über `file://` blockiert der Browser
+das Laden der Daten:
+
+```bash
+python -m http.server -d docs 8000
+```
 
 ## Lizenz
 

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ site.title }}</title>
+<meta name="description" content="{{ site.description | truncate(180) }}">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+{% include "_header.html.j2" %}
+
+  <header class="page-head">
+    <span class="badge">Version {{ site.version }} &middot; Stand {{ site.modified }}</span>
+    <h1>{{ site.title }}</h1>
+    <p class="intro">{{ site.description }}</p>
+  </header>
+
+  <ul class="stats">
+    <li><span class="n">{{ stats.entries }}</span><span class="k">Einträge</span></li>
+    <li><span class="n">{{ stats.types }}</span><span class="k">Typen</span></li>
+    <li><span class="n">{{ stats.contexts }}</span><span class="k">Kontexte</span></li>
+    <li><span class="n">{{ stats.triples }}</span><span class="k">Tripel im Graphen</span></li>
+    <li><span class="n">2</span><span class="k">Sprachen</span></li>
+  </ul>
+
+  <section class="section">
+    <h2>Durchsuchen</h2>
+    <p class="intro">
+      Die <a href="filter.html">Filteransicht</a> zeigt alle Einträge mit
+      Volltextsuche und Facetten für Typ und Kontext — ohne Server, alles im
+      Browser. Jeder Eintrag hat einen dauerhaften Link über seine ID.
+      Die <a href="sparql.html">SPARQL-Ansicht</a> beantwortet Fragen, für die
+      Filter nicht reichen.
+    </p>
+    <p class="note">
+      Die redaktionell gepflegte Fassung mit Kartenansicht liegt unter
+      <a href="https://tools.wissenschaftliche-sammlungen.de/pronto/">pronto</a>.
+    </p>
+  </section>
+
+  <section class="section">
+    <h2>Typen</h2>
+    <p class="intro">
+      Was für eine Art von Ressource ein Eintrag ist. Ein Eintrag kann mehrere
+      Typen haben.
+    </p>
+    <div class="table-scroll">
+      <table class="data">
+        <thead>
+          <tr><th>Typ</th><th>Term</th><th>Einträge</th><th>Begriffs-URI</th></tr>
+        </thead>
+        <tbody>
+        {% for term in vocabulary.types %}
+          <tr>
+            <td><strong>{{ term.label.de }}</strong></td>
+            <td>{{ term.label.en }}</td>
+            <td>{{ term.count }}</td>
+            <td>
+              <a href="{{ term.uri }}">{{ term.short }}</a>
+              {% if term.provisional %}<span class="tag provisional">provisorisch</span>{% endif %}
+            </td>
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    {% if vocabulary.provisional_count %}
+    <p class="note warn">
+      {{ vocabulary.provisional_count }} Typen haben noch kein Wikidata-Item.
+      Sie tragen bis dahin eine provisorische URI im eigenen Namensraum und sind
+      im Graphen mit <code>adms:status "provisional"</code> markiert, damit
+      niemand sie für ein Wikidata-Konzept hält.
+    </p>
+    {% endif %}
+  </section>
+
+  <section class="section">
+    <h2>Kontexte</h2>
+    <p class="intro">
+      In welchem Entzugs- oder Sammlungskontext ein Eintrag hilft.
+    </p>
+    <div class="table-scroll">
+      <table class="data">
+        <thead>
+          <tr><th>Kontext</th><th>Term</th><th>Einträge</th><th>Begriffs-URI</th></tr>
+        </thead>
+        <tbody>
+        {% for term in vocabulary.contexts %}
+          <tr>
+            <td><strong>{{ term.label.de }}</strong></td>
+            <td>{{ term.label.en }}</td>
+            <td>{{ term.count }}</td>
+            <td><a href="{{ term.uri }}">{{ term.short }}</a></td>
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Daten</h2>
+    <p class="intro">
+      Alle Formate werden aus derselben Quelle erzeugt und können nicht
+      auseinanderlaufen.
+    </p>
+    <div class="downloads">
+      {% for file in downloads %}
+      <a class="dl-btn" href="downloads/{{ file.name }}">{{ file.label }}
+        <span class="sz">{{ file.size }}</span></a>
+      {% endfor %}
+    </div>
+    <p class="note">
+      Der Graph folgt DCAT: der Katalog als <code>dcat:Catalog</code>, jeder
+      Eintrag mit <code>dct:title</code>, <code>dct:description</code> in beiden
+      Sprachen, <code>dcat:landingPage</code> und doppelter Typisierung
+      (<code>rdf:type</code> auf die DCAT-Klasse, <code>dct:type</code> auf den
+      Begriff). Typen und Kontexte bilden zwei
+      <code>skos:ConceptScheme</code>.
+    </p>
+    <p class="note">
+      Eine durchklickbare Dokumentation des Graphen erzeugt die
+      SPARQL-Unicorn-CI aus derselben Turtle-Datei nach
+      <a href="ontology/">ontology/</a>.
+    </p>
+  </section>
+
+  <section class="section">
+    <h2>Identifier</h2>
+    <p class="intro">
+      Jeder Eintrag trägt einen sechsstelligen Code, der zugleich seine
+      persistente URI bildet:
+    </p>
+    <p><code>{{ site.namespace }}JREAD3</code></p>
+    <p class="note">
+      Ein Code wird nie neu vergeben und wandert nie. Einträge, die aus der
+      Matrix verschwinden, behalten ihre ID und sind im Graphen mit
+      <code>owl:deprecated true</code> samt Erklärung markiert — eine
+      publizierte URI muss weiterhin auflösen.
+      {% if stats.deprecated %}Derzeit betrifft das {{ stats.deprecated }}
+      Eintrag/Einträge.{% endif %}
+    </p>
+  </section>
+
+  <section class="section">
+    <h2>Zitieren</h2>
+    <p class="intro">
+      {{ site.creators }}: <em>{{ site.title }}</em>, Version {{ site.version }}.
+      NFDI4Objects{% if site.doi_v2 %}, <a href="{{ site.doi_v2 }}">{{ site.doi_v2 }}</a>{% endif %}.
+    </p>
+    <p class="note">
+      Alle Versionen: <a href="{{ site.doi_concept }}">{{ site.doi_concept }}</a> ·
+      Version 1: <a href="{{ site.doi_v1 }}">{{ site.doi_v1 }}</a>
+    </p>
+  </section>
+
+  <footer class="page-foot">
+    <p>
+      Daten CC BY 4.0, Code MIT ·
+      <a href="{{ site.landing_page }}">{{ site.landing_page }}</a> ·
+      Kontakt: <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>
+    </p>
+    <p>{{ site.provenance_note }}</p>
+  </footer>
+</div>
+</body>
+</html>

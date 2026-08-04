@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Den Katalog per SPARQL abfragen &mdash; Matrix: Tools und Services für Sammlungs- und Provenienzforschung</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/pyodide/v0.26.4/full/pyodide.js"></script>
+</head>
+<body>
+
+<div class="band">
+  <div class="band-inner">
+    <span class="band-title">NFDI4Objects &middot; TA2 &middot; Tools &amp; Services Matrix</span>
+    <span class="band-right">
+      Version 2.0 &middot;
+      <a href="https://github.com/n4o-rse/ta2-prov-tools-services-matrix/">Repository</a>
+    </span>
+  </div>
+</div>
+<div class="container">
+  <nav class="nav">
+    
+    <a href="index.html">Überblick</a>
+    
+    <a href="filter.html">Filtern</a>
+    
+    <a href="sparql.html" class="active">SPARQL</a>
+    
+  </nav>
+
+  <header class="page-head">
+    <span class="badge">SPARQL</span>
+    <h1>Den Katalog per SPARQL abfragen</h1>
+    <p class="intro">Der Katalog als Graph: 276 Einträge, acht Typen, sieben Kontexte, dazu das Vokabular mit Definitionen und die Herkunftsangaben. Jede Abfrage unten ist editierbar — ändern Sie sie und klicken Sie auf Ausführen.</p>
+    <p class="note">
+      Es gibt keinen SPARQL-Endpoint und keinen Server. Der Graph wird als
+      statische Datei geladen und im Browser mit <code>rdflib</code> unter
+      Pyodide geparst. Das ist Absicht: eine archivierte Kopie dieses
+      Repositoriums bleibt abfragbar, ohne dass dafür ein Dienst am Leben
+      gehalten werden muss. Was Sie hier eintippen, verlässt Ihren Rechner nicht.
+    </p>
+  </header>
+
+  <div class="status" id="status">
+    <span class="dot" id="dot"></span>
+    <span id="status-text">Python-Laufzeit wird geladen (beim ersten Besuch ca. 10 MB)&hellip;</span>
+  </div>
+
+  <p class="note" id="graph-note" hidden></p>
+
+  
+  <section class="query" id="q-typen-verteilung">
+    <h2>1. Wie viele Einträge hat jeder Typ?</h2>
+    <p class="intro">Der Einstieg: die acht Typen mit ihrer Belegung. Weil die Typen im Graphen als SKOS-Begriffe mit Labels stehen, kommt eine lesbare Tabelle heraus statt einer Liste von Codes — genau das fehlte in Version 1.</p>
+    
+    <textarea class="sparql" id="src-typen-verteilung" spellcheck="false"
+              rows="9">SELECT ?typ (COUNT(?eintrag) AS ?anzahl)
+WHERE {
+  ?eintrag dct:type ?begriff .
+  ?begriff skos:prefLabel ?typ .
+  FILTER (lang(?typ) = "de")
+}
+GROUP BY ?typ
+ORDER BY DESC(?anzahl)</textarea>
+    <div class="query-bar">
+      <button class="run" data-q="typen-verteilung" data-needs="" disabled>Ausführen</button>
+      <button class="reset" data-q="typen-verteilung">Zurücksetzen</button>
+      <span class="timing" id="time-typen-verteilung"></span>
+    </div>
+    <div class="result" id="out-typen-verteilung"></div>
+  </section>
+  
+  <section class="query" id="q-kontext-human-remains">
+    <h2>2. Alles zum Kontext Human Remains</h2>
+    <p class="intro">Kontexte hängen an <code>dcat:theme</code> und zeigen auf das Wikidata-Item des Begriffs. Tauschen Sie die URI gegen einen anderen Kontext aus, um die Abfrage umzuhängen.</p>
+    
+    <textarea class="sparql" id="src-kontext-human-remains" spellcheck="false"
+              rows="9">SELECT ?titel ?link
+WHERE {
+  ?eintrag dcat:theme wd:Q105525662 ;
+           dct:title ?titel ;
+           dcat:landingPage ?link .
+  FILTER (lang(?titel) = "de")
+}
+ORDER BY ?titel</textarea>
+    <div class="query-bar">
+      <button class="run" data-q="kontext-human-remains" data-needs="" disabled>Ausführen</button>
+      <button class="reset" data-q="kontext-human-remains">Zurücksetzen</button>
+      <span class="timing" id="time-kontext-human-remains"></span>
+    </div>
+    <div class="result" id="out-kontext-human-remains"></div>
+  </section>
+  
+  <section class="query" id="q-facetten-schnitt">
+    <h2>3. Terminologien für koloniale Kontexte</h2>
+    <p class="intro">Zwei Facetten kombiniert — das, was die Filteransicht mit Häkchen macht, hier als Abfrage. Beide Bedingungen im selben Muster bedeuten UND.</p>
+    
+    <textarea class="sparql" id="src-facetten-schnitt" spellcheck="false"
+              rows="11">SELECT ?titel ?beschreibung
+WHERE {
+  ?eintrag dct:type    term:XS9N8Q ;
+           dcat:theme  wd:Q135493176 ;
+           dct:title   ?titel ;
+           dct:description ?beschreibung .
+  FILTER (lang(?titel) = "de")
+  FILTER (lang(?beschreibung) = "de")
+}
+ORDER BY ?titel</textarea>
+    <div class="query-bar">
+      <button class="run" data-q="facetten-schnitt" data-needs="" disabled>Ausführen</button>
+      <button class="reset" data-q="facetten-schnitt">Zurücksetzen</button>
+      <span class="timing" id="time-facetten-schnitt"></span>
+    </div>
+    <div class="result" id="out-facetten-schnitt"></div>
+  </section>
+  
+  <section class="query" id="q-breit-einsetzbar">
+    <h2>4. Welche Einträge decken die meisten Kontexte ab?</h2>
+    <p class="intro">Ressourcen, die in vielen Entzugskontexten helfen — nützlich, um Einstiegspunkte für die Sammlungsarbeit zu finden.</p>
+    
+    <textarea class="sparql" id="src-breit-einsetzbar" spellcheck="false"
+              rows="10">SELECT ?titel (COUNT(?kontext) AS ?kontexte)
+WHERE {
+  ?eintrag dcat:theme ?kontext ;
+           dct:title  ?titel .
+  FILTER (lang(?titel) = "de")
+}
+GROUP BY ?titel
+HAVING (COUNT(?kontext) >= 6)
+ORDER BY DESC(?kontexte) ?titel</textarea>
+    <div class="query-bar">
+      <button class="run" data-q="breit-einsetzbar" data-needs="" disabled>Ausführen</button>
+      <button class="reset" data-q="breit-einsetzbar">Zurücksetzen</button>
+      <span class="timing" id="time-breit-einsetzbar"></span>
+    </div>
+    <div class="result" id="out-breit-einsetzbar"></div>
+  </section>
+  
+  <section class="query" id="q-volltext">
+    <h2>5. Volltextsuche in den Beschreibungen</h2>
+    <p class="intro">Ohne Volltextindex, aber für 276 Einträge schnell genug. Ersetzen Sie „Datenbank“ durch einen eigenen Suchbegriff; die Suche ist über <code>lcase</code> unabhängig von Groß- und Kleinschreibung.</p>
+    
+    <textarea class="sparql" id="src-volltext" spellcheck="false"
+              rows="11">SELECT ?titel ?link
+WHERE {
+  ?eintrag dct:description ?text ;
+           dct:title       ?titel ;
+           dcat:landingPage ?link .
+  FILTER (lang(?text) = "de")
+  FILTER (lang(?titel) = "de")
+  FILTER (CONTAINS(lcase(str(?text)), "datenbank"))
+}
+ORDER BY ?titel</textarea>
+    <div class="query-bar">
+      <button class="run" data-q="volltext" data-needs="" disabled>Ausführen</button>
+      <button class="reset" data-q="volltext">Zurücksetzen</button>
+      <span class="timing" id="time-volltext"></span>
+    </div>
+    <div class="result" id="out-volltext"></div>
+  </section>
+  
+  <section class="query" id="q-vokabular">
+    <h2>6. Das Vokabular mit seinen Definitionen</h2>
+    <p class="intro">Beide Begriffsschemata auf einmal. <code>skos:definition</code> stammt aus dem Definitionsblatt der redaktionellen Tabelle, ist also dieselbe Erklärung, die auch im Frontend erscheint.</p>
+    
+    <textarea class="sparql" id="src-vokabular" spellcheck="false"
+              rows="14">SELECT ?schema ?begriff ?definition
+WHERE {
+  ?uri skos:inScheme ?s ;
+       skos:prefLabel ?begriff .
+  ?s skos:prefLabel ?schema .
+  OPTIONAL {
+    ?uri skos:definition ?definition .
+    FILTER (lang(?definition) = "de")
+  }
+  FILTER (lang(?begriff) = "de")
+  FILTER (lang(?schema) = "de")
+}
+ORDER BY ?schema ?begriff</textarea>
+    <div class="query-bar">
+      <button class="run" data-q="vokabular" data-needs="" disabled>Ausführen</button>
+      <button class="reset" data-q="vokabular">Zurücksetzen</button>
+      <span class="timing" id="time-vokabular"></span>
+    </div>
+    <div class="result" id="out-vokabular"></div>
+  </section>
+  
+  <section class="query" id="q-provisorische-begriffe">
+    <h2>7. Welche Begriffe warten noch auf ein Wikidata-Item?</h2>
+    <p class="intro">Die in Version 2 neu hinzugekommenen Typen haben noch keine Q-ID und tragen deshalb eine vorläufige URI im eigenen Namensraum. Der Graph sagt das selbst, statt es einer Konfigurationsdatei zu überlassen — diese Abfrage ist die To-do-Liste für das Vokabular.</p>
+    
+    <textarea class="sparql" id="src-provisorische-begriffe" spellcheck="false"
+              rows="8">SELECT ?begriff ?uri
+WHERE {
+  ?uri adms:status "provisional" ;
+       skos:prefLabel ?begriff .
+  FILTER (lang(?begriff) = "de")
+}
+ORDER BY ?begriff</textarea>
+    <div class="query-bar">
+      <button class="run" data-q="provisorische-begriffe" data-needs="" disabled>Ausführen</button>
+      <button class="reset" data-q="provisorische-begriffe">Zurücksetzen</button>
+      <span class="timing" id="time-provisorische-begriffe"></span>
+    </div>
+    <div class="result" id="out-provisorische-begriffe"></div>
+  </section>
+  
+  <section class="query" id="q-zurueckgezogen">
+    <h2>8. Zurückgezogene Einträge</h2>
+    <p class="intro">Einträge, die in Version 1 publiziert wurden und in Version 2 nicht mehr vorkommen. Sie bleiben mit <code>owl:deprecated</code> im Graphen, weil eine einmal publizierte URI weiterhin auflösen muss.</p>
+    
+    <textarea class="sparql" id="src-zurueckgezogen" spellcheck="false"
+              rows="8">SELECT ?id ?titel ?erklaerung
+WHERE {
+  ?eintrag owl:deprecated true ;
+           dct:identifier ?id ;
+           dct:title      ?titel ;
+           rdfs:comment   ?erklaerung .
+}</textarea>
+    <div class="query-bar">
+      <button class="run" data-q="zurueckgezogen" data-needs="" disabled>Ausführen</button>
+      <button class="reset" data-q="zurueckgezogen">Zurücksetzen</button>
+      <span class="timing" id="time-zurueckgezogen"></span>
+    </div>
+    <div class="result" id="out-zurueckgezogen"></div>
+  </section>
+  
+  <section class="query" id="q-herkunft">
+    <h2>9. Woher kommt dieser Katalog?</h2>
+    <p class="intro">Die PROV-Angaben: aus welcher Quelle der Katalog gebaut wurde, von welcher Software, und welche Version er ablöst.</p>
+    
+    <textarea class="sparql" id="src-herkunft" spellcheck="false"
+              rows="9">SELECT ?praedikat ?wert
+WHERE {
+  base: ?praedikat ?wert .
+  FILTER (?praedikat IN (
+    dct:issued, dct:modified, dcat:version, dct:license,
+    dct:isVersionOf, prov:wasRevisionOf, prov:wasGeneratedBy,
+    dct:publisher, dcat:landingPage))
+}</textarea>
+    <div class="query-bar">
+      <button class="run" data-q="herkunft" data-needs="" disabled>Ausführen</button>
+      <button class="reset" data-q="herkunft">Zurücksetzen</button>
+      <span class="timing" id="time-herkunft"></span>
+    </div>
+    <div class="result" id="out-herkunft"></div>
+  </section>
+  
+
+  <footer class="page-foot">
+    <p>
+      Graph: <a href="matrix-v2.ttl"><code>matrix-v2.ttl</code></a>
+      (0.5 MB) &middot;
+      Vokabular: zwei <code>skos:ConceptScheme</code> im Graphen selbst.
+    </p>
+    <p>
+      Die Abfragen liegen zusätzlich als <code>.rq</code>-Dateien unter
+      <a href="downloads/queries/">downloads/queries/</a>. Eine
+      <a href="https://quarto.org">quarto-live</a>-Fassung dieser Seite für die
+      Nachnutzung als Lehrmaterial liegt im Repository unter <code>qmd/</code>.
+    </p>
+  </footer>
+</div>
+
+<script>
+/* Query definitions, written from queries.yaml by py/build_sparql.py, so this
+   page and the quarto-live variant cannot drift apart. */
+const PREFIXES = "PREFIX base: <https://w3id.org/n4o-metadata/prov-matrix/>\nPREFIX term: <https://w3id.org/n4o-metadata/prov-matrix/term/>\nPREFIX dcat: <http://www.w3.org/ns/dcat#>\nPREFIX dct:  <http://purl.org/dc/terms/>\nPREFIX skos: <http://www.w3.org/2004/02/skos/core#>\nPREFIX prov: <http://www.w3.org/ns/prov#>\nPREFIX adms: <http://www.w3.org/ns/adms#>\nPREFIX owl:  <http://www.w3.org/2002/07/owl#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX wd:   <http://www.wikidata.org/entity/>\n";
+const QUERIES  = {"typen-verteilung": "SELECT ?typ (COUNT(?eintrag) AS ?anzahl)\nWHERE {\n  ?eintrag dct:type ?begriff .\n  ?begriff skos:prefLabel ?typ .\n  FILTER (lang(?typ) = \"de\")\n}\nGROUP BY ?typ\nORDER BY DESC(?anzahl)", "kontext-human-remains": "SELECT ?titel ?link\nWHERE {\n  ?eintrag dcat:theme wd:Q105525662 ;\n           dct:title ?titel ;\n           dcat:landingPage ?link .\n  FILTER (lang(?titel) = \"de\")\n}\nORDER BY ?titel", "facetten-schnitt": "SELECT ?titel ?beschreibung\nWHERE {\n  ?eintrag dct:type    term:XS9N8Q ;\n           dcat:theme  wd:Q135493176 ;\n           dct:title   ?titel ;\n           dct:description ?beschreibung .\n  FILTER (lang(?titel) = \"de\")\n  FILTER (lang(?beschreibung) = \"de\")\n}\nORDER BY ?titel", "breit-einsetzbar": "SELECT ?titel (COUNT(?kontext) AS ?kontexte)\nWHERE {\n  ?eintrag dcat:theme ?kontext ;\n           dct:title  ?titel .\n  FILTER (lang(?titel) = \"de\")\n}\nGROUP BY ?titel\nHAVING (COUNT(?kontext) >= 6)\nORDER BY DESC(?kontexte) ?titel", "volltext": "SELECT ?titel ?link\nWHERE {\n  ?eintrag dct:description ?text ;\n           dct:title       ?titel ;\n           dcat:landingPage ?link .\n  FILTER (lang(?text) = \"de\")\n  FILTER (lang(?titel) = \"de\")\n  FILTER (CONTAINS(lcase(str(?text)), \"datenbank\"))\n}\nORDER BY ?titel", "vokabular": "SELECT ?schema ?begriff ?definition\nWHERE {\n  ?uri skos:inScheme ?s ;\n       skos:prefLabel ?begriff .\n  ?s skos:prefLabel ?schema .\n  OPTIONAL {\n    ?uri skos:definition ?definition .\n    FILTER (lang(?definition) = \"de\")\n  }\n  FILTER (lang(?begriff) = \"de\")\n  FILTER (lang(?schema) = \"de\")\n}\nORDER BY ?schema ?begriff", "provisorische-begriffe": "SELECT ?begriff ?uri\nWHERE {\n  ?uri adms:status \"provisional\" ;\n       skos:prefLabel ?begriff .\n  FILTER (lang(?begriff) = \"de\")\n}\nORDER BY ?begriff", "zurueckgezogen": "SELECT ?id ?titel ?erklaerung\nWHERE {\n  ?eintrag owl:deprecated true ;\n           dct:identifier ?id ;\n           dct:title      ?titel ;\n           rdfs:comment   ?erklaerung .\n}", "herkunft": "SELECT ?praedikat ?wert\nWHERE {\n  base: ?praedikat ?wert .\n  FILTER (?praedikat IN (\n    dct:issued, dct:modified, dcat:version, dct:license,\n    dct:isVersionOf, prov:wasRevisionOf, prov:wasGeneratedBy,\n    dct:publisher, dcat:landingPage))\n}"};
+const GRAPH    = {"file": "dist/matrix-v2.ttl", "url": "matrix-v2.ttl", "publish": true, "megabytes": "0.5"};
+const MAX_ROWS = 500;
+
+const statusText = document.getElementById('status-text');
+const dot = document.getElementById('dot');
+let pyodide = null;
+
+function setStatus(text, state) {
+  statusText.textContent = text;
+  dot.className = 'dot ' + (state || '');
+}
+
+/* Escape once, centrally: cell values come from the graph and may contain <, &
+   or a stray quote, and building a table by string concatenation without this is
+   how an injection bug gets in. */
+function esc(s) {
+  return String(s).replace(/[&<>"']/g, c => ({
+    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+  }[c]));
+}
+
+function renderTable(cols, rows, elId, total) {
+  const out = document.getElementById(elId);
+  if (!rows.length) {
+    out.innerHTML = '<p class="note">Keine Treffer. Die Abfrage ist gültig, passt aber auf nichts.</p>';
+    return;
+  }
+  let h = '<div class="table-scroll"><table class="data"><thead><tr>';
+  h += cols.map(c => `<th>${esc(c)}</th>`).join('');
+  h += '</tr></thead><tbody>';
+  for (const r of rows) {
+    h += '<tr>' + cols.map(c => {
+      const v = r[c];
+      if (v === null || v === undefined) return '<td class="nil">&mdash;</td>';
+      const s = String(v);
+      return /^https?:\/\//.test(s)
+        ? `<td><a href="${esc(s)}" target="_blank" rel="noopener">${esc(s)}</a></td>`
+        : `<td>${esc(s)}</td>`;
+    }).join('') + '</tr>';
+  }
+  h += '</tbody></table></div>';
+  h += `<p class="note">${total > rows.length
+    ? `Erste ${rows.length} von ${total} Zeilen.`
+    : `${rows.length} Zeile${rows.length === 1 ? '' : 'n'}.`}</p>`;
+  out.innerHTML = h;
+}
+
+async function boot() {
+  try {
+    pyodide = await loadPyodide();
+    setStatus('rdflib wird installiert\u2026', 'busy');
+    await pyodide.loadPackage('micropip');
+    await pyodide.runPythonAsync(`
+import micropip
+await micropip.install("rdflib==7.1.1")
+`);
+    setStatus('Graph wird geladen\u2026', 'busy');
+    await pyodide.runPythonAsync(`
+from pyodide.http import pyfetch
+from rdflib import Graph
+
+_graphs = {}
+
+async def load(url, key):
+    """Fetch a Turtle file and parse it. Cached: a query re-run must not refetch."""
+    if key in _graphs:
+        return _graphs[key]
+    resp = await pyfetch(url)
+    if resp.status != 200:
+        raise RuntimeError(f"{url} -> HTTP {resp.status}")
+    text = await resp.string()
+    g = Graph()
+    g.parse(data=text, format="turtle")
+    _graphs[key] = g
+    return g
+
+base = await load(${JSON.stringify(GRAPH.url)}, "base")
+n_base = len(base)
+`);
+    const n = pyodide.globals.get('n_base');
+    const note = document.getElementById('graph-note');
+    note.hidden = false;
+    note.innerHTML = `Graph geladen: <strong>${n}</strong> Tripel aus <code>${GRAPH.url}</code>.`;
+    setStatus('Bereit \u2014 Abfrage bearbeiten und auf Ausf\u00fchren klicken.', 'ok');
+    document.querySelectorAll('button.run').forEach(b => (b.disabled = false));
+  } catch (err) {
+    setStatus('Start fehlgeschlagen: ' + err.message, 'err');
+    console.error(err);
+  }
+}
+
+async function runQuery(id, needs) {
+  const btn = document.querySelector(`button.run[data-q="${id}"]`);
+  const timing = document.getElementById('time-' + id);
+  const out = document.getElementById('out-' + id);
+  btn.disabled = true;
+  timing.textContent = needs ? 'Zusatzgraph wird geladen\u2026' : 'l\u00e4uft\u2026';
+  out.innerHTML = '';
+  const t0 = performance.now();
+  try {
+    const src = document.getElementById('src-' + id).value;
+    pyodide.globals.set('_q_src', PREFIXES + '\n' + src);
+    pyodide.globals.set('_q_extra', needs ? GRAPH.extra[needs].url : '');
+    const json = await pyodide.runPythonAsync(`
+import json
+g = _graphs["base"]
+if _q_extra:
+    # Merge the extra graph into a copy, so the base graph stays as loaded and
+    # the other queries are not silently answering over a different dataset.
+    extra = await load(_q_extra, _q_extra)
+    merged = Graph()
+    for t in _graphs["base"]: merged.add(t)
+    for t in extra: merged.add(t)
+    g = merged
+
+res = g.query(_q_src)
+cols = [str(v) for v in res.vars]
+_all = list(res)
+rows = [{c: (None if r[i] is None else str(r[i])) for i, c in enumerate(cols)}
+        for r in _all[:${MAX_ROWS}]]
+json.dumps({"cols": cols, "rows": rows, "n": len(g), "total": len(_all)})
+`);
+    const data = JSON.parse(json);
+    renderTable(data.cols, data.rows, 'out-' + id, data.total);
+    const dt = ((performance.now() - t0) / 1000).toFixed(1);
+    timing.textContent = `${dt}s \u00fcber ${data.n} Tripel`;
+  } catch (err) {
+    /* Show the real error. A malformed query is the normal case here - people are
+       meant to edit these - so the message has to be the actual parse error. */
+    out.innerHTML = `<pre class="error">${esc(err.message)}</pre>`;
+    timing.textContent = '';
+  }
+  btn.disabled = false;
+}
+
+document.querySelectorAll('button.run').forEach(b =>
+  b.addEventListener('click', () => runQuery(b.dataset.q, b.dataset.needs)));
+document.querySelectorAll('button.reset').forEach(b =>
+  b.addEventListener('click', () => {
+    const id = b.dataset.q;
+    document.getElementById('src-' + id).value = QUERIES[id];
+    document.getElementById('out-' + id).innerHTML = '';
+    document.getElementById('time-' + id).textContent = '';
+  }));
+
+boot();
+</script>
+</body>
+</html>
