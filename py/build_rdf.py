@@ -52,6 +52,15 @@ import n4o_paths as paths  # noqa: E402
 VCARD = Namespace("http://www.w3.org/2006/vcard/ns#")
 ADMS = Namespace("http://www.w3.org/ns/adms#")
 
+# rdflib ships DCAT as a closed vocabulary and its list predates DCAT 2, so
+# dcat:version and dcat:resource are missing from it. Both are perfectly valid
+# terms; taken from rdflib's DCAT they still serialise correctly but print a
+# UserWarning on every run. Spelling them out keeps the output identical and the
+# build quiet, which matters: a run that always prints warnings is a run whose
+# warnings nobody reads.
+DCAT_VERSION = URIRef("http://www.w3.org/ns/dcat#version")
+DCAT_RESOURCE = URIRef("http://www.w3.org/ns/dcat#resource")
+
 
 def usable_url(value: str) -> bool:
     """Whether a URL can be written into the graph as an IRI.
@@ -188,7 +197,7 @@ def add_catalogue(graph: Graph, meta: dict, config: dict,
         graph.add((catalogue, DCTERMS.description,
                    Literal(" ".join(text.split()), lang=language)))
 
-    graph.add((catalogue, DCAT.version, Literal(meta["version"])))
+    graph.add((catalogue, DCAT_VERSION, Literal(meta["version"])))
     graph.add((catalogue, DCTERMS.issued,
                Literal(meta["issued"], datatype=XSD.date)))
     graph.add((catalogue, DCTERMS.modified,
@@ -285,7 +294,7 @@ def add_entries(graph: Graph, entries: list[dict], config: dict,
 
     for row in entries:
         subject = URIRef(base + row["id"])
-        graph.add((catalogue, DCAT.resource, subject))
+        graph.add((catalogue, DCAT_RESOURCE, subject))
         graph.add((subject, DCTERMS.isPartOf, catalogue))
         graph.add((subject, DCTERMS.identifier, Literal(row["id"])))
         graph.add((subject, DCTERMS.title, Literal(row["label"], lang="de")))
