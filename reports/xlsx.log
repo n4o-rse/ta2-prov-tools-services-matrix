@@ -1,0 +1,19 @@
+# build_xlsx — the formatted workbook
+
+Started 2026-08-04 16:05:25 UTC
+
+
+== Definitions =================================================
+
+== Definitions =================================================
+   WARN  [missing-definition] no definition for terminologien (Terminologien)
+   14 of 15 terms have a definition
+   WARN  [header-drift] recherche-ressourcen: matrix says 'Recherche und Ressourcen', definitions say 'Recherche und Ressource'
+   WARN  [header-drift] secret-sacred: matrix says 'Secret / Sacred Objects', definitions say 'Secret/Sacred Objects'
+   WARN  [header-drift] naturkunde: matrix says 'Naturkunde / Naturwissenschaft', definitions say 'Naturkunde/Naturwissenschaft'
+
+== Workbook ====================================================
+   wrote dist\xlsx\Matrix_Tools_Services_Provenienzforschung_v2.xlsx (276 entries, 3 sheets)
+   PDF: in Excel öffnen und über „Exportieren -> PDF“ speichern; Seiteneinrichtung (A3 quer, Wiederholungszeile) ist gesetzt
+
+Finished 2026-08-04 16:05:27 UTC

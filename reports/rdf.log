@@ -1,0 +1,22 @@
+# build_rdf — CSV to Turtle
+
+Started 2026-08-04 16:05:23 UTC
+
+
+== Graph =======================================================
+
+== Definitions =================================================
+   WARN  [missing-definition] no definition for terminologien (Terminologien)
+   14 of 15 terms have a definition
+   WARN  [header-drift] recherche-ressourcen: matrix says 'Recherche und Ressourcen', definitions say 'Recherche und Ressource'
+   WARN  [header-drift] secret-sacred: matrix says 'Secret / Sacred Objects', definitions say 'Secret/Sacred Objects'
+   WARN  [header-drift] naturkunde: matrix says 'Naturkunde / Naturwissenschaft', definitions say 'Naturkunde/Naturwissenschaft'
+   276 entries, 15 vocabulary terms, 1 withdrawn entr(y|ies)
+   4631 triples
+
+== Validation ==================================================
+
+== Output ======================================================
+   wrote dist\matrix-v2.ttl
+
+Finished 2026-08-04 16:05:24 UTC

@@ -1,0 +1,266 @@
+# ---------------------------------------------------------------------------
+# The column model of the matrix — the single source of truth.
+#
+# Everything downstream (CSV, JSON, RDF, the pronto export, the formatted
+# workbook) is driven from this file. Adding a type or a context in a future
+# version is an entry here, not a code change in four places.
+#
+# Why headers are matched by `xlsx:` and never used as keys: the spreadsheet
+# writes the same term differently on different sheets ("Secret / Sacred
+# Objects" in the matrix, "Secret/Sacred Objects" in the definitions,
+# "Recherche und Ressourcen" vs. "Recherche und Ressource"). The slug is the
+# stable key; the header is data that has to be matched leniently.
+#
+# Only two identifier systems are carried here: Wikidata (the term itself) and
+# DCAT (the class it maps to). MaCHeCO and OCMDP are deliberately left out of
+# this version; when CrossyBase Q-IDs exist they replace the `wikidata:` values
+# and nothing else has to change.
+# ---------------------------------------------------------------------------
+
+version: 2
+
+source:
+  workbook: data/raw/Matrix_Slg_V2.xlsx
+  sheets:
+    matrix: "Matrix V2"
+    definitions: "Definitionen"
+    metadata: "Metadata"
+  # Sheets present in the export that the build deliberately ignores.
+  ignore_sheets: ["Kopie von Definitionen"]
+
+namespaces:
+  base: "https://w3id.org/n4o-metadata/prov-matrix/"
+  term: "https://w3id.org/n4o-metadata/prov-matrix/term/"
+  wd: "http://www.wikidata.org/entity/"
+
+# --- text fields -----------------------------------------------------------
+# `role` is what the RDF step keys on; `lang` becomes the literal language tag.
+fields:
+  - slug: id
+    xlsx: "ID"
+    role: identifier
+    dcat: "dcterms:identifier"
+    required: false        # may be blank: the pipeline mints the ID (see below)
+  - slug: label
+    xlsx: "Bezeichnung"
+    role: label
+    lang: de               # no English name column; the term is language-neutral
+    dcat: "dcterms:title"
+    required: true
+  - slug: description_de
+    xlsx: "Beschreibung"
+    role: description
+    lang: de
+    dcat: "dcterms:description"
+    required: true
+  - slug: description_en
+    xlsx: "Description"
+    role: description
+    lang: en
+    dcat: "dcterms:description"
+    required: true
+  - slug: url
+    xlsx: "URL"
+    role: landing_page
+    dcat: "dcat:landingPage"
+    required: true
+
+# --- the two facets --------------------------------------------------------
+# Both are marked with "x" in the workbook. `types` answer "what kind of thing
+# is this", `contexts` answer "which provenance context does it serve".
+#
+# Types are written twice on purpose ("double typing"):
+#   rdf:type      -> the DCAT class from `dcat_class` (dcat:Resource/dcat:Dataset)
+#   dcterms:type  -> the Wikidata item, declared as a SKOS concept
+# The first makes the catalogue readable to any DCAT client with no knowledge of
+# this project; the second says which of the eight editorial types it really is.
+facets:
+  types:
+    class_property: "rdf:type"
+    term_property: "dcterms:type"
+    scheme_slug: type
+    scheme_label:
+      de: "Typen"
+      en: "Types"
+    wikidata_property: "wd:P31"
+  contexts:
+    term_property: "dcat:theme"
+    scheme_slug: context
+    scheme_label:
+      de: "Kontexte"
+      en: "Contexts"
+    wikidata_property: "wd:P921"
+
+# ---------------------------------------------------------------------------
+# Types.
+#
+# `wikidata: null` means no item exists yet. The term then gets a provisional
+# URI in this repository's own `term:` namespace, minted deterministically by
+# py/n4o_identifiers.py and marked with a leading "X", so nothing in the graph
+# can be mistaken for a Wikidata item that does not exist. Filling in a Q-ID
+# later is a one-line edit and the provisional URI disappears from the output.
+# ---------------------------------------------------------------------------
+types:
+  - slug: netzwerke-services
+    xlsx: "Netzwerke und Services"
+    label: {de: "Netzwerke und Services", en: "Networks and Services"}
+    wikidata: "Q135493107"
+    dcat_class: "dcat:Resource"
+    since: v1
+
+  - slug: recherche-ressourcen
+    xlsx: "Recherche und Ressourcen"
+    xlsx_definitions: "Recherche und Ressource"   # the sheets disagree; plural wins
+    label: {de: "Recherche und Ressourcen", en: "Research and Resources"}
+    wikidata: "Q135493136"
+    dcat_class: "dcat:Dataset"
+    since: v1
+
+  - slug: empfehlungen
+    xlsx: "Empfehlungen"
+    label: {de: "Empfehlungen", en: "Recommendations"}
+    wikidata: "Q17637604"
+    dcat_class: "dcat:Resource"
+    since: v1
+
+  - slug: terminologien
+    xlsx: "Terminologien"
+    label: {de: "Terminologien", en: "Terminologies"}
+    wikidata: null
+    dcat_class: "dcat:Resource"
+    since: v2
+    supersedes: [digitale-anwendungen]
+    missing_definition: true      # absent from the definitions sheet entirely
+
+  - slug: datenmodelle
+    xlsx: "Datenmodelle"
+    label: {de: "Datenmodelle", en: "Data Models"}
+    wikidata: null
+    dcat_class: "dcat:Resource"
+    since: v2
+    supersedes: [digitale-anwendungen]
+
+  - slug: tools
+    xlsx: "Tools"
+    label: {de: "Tools", en: "Tools"}
+    wikidata: null
+    dcat_class: "dcat:Resource"
+    since: v2
+    supersedes: [digitale-anwendungen]
+
+  - slug: datenmanagement-systeme
+    xlsx: "Datenmanagement-Systeme"
+    label: {de: "Datenmanagement-Systeme", en: "Data Management Systems"}
+    wikidata: null
+    dcat_class: "dcat:Resource"
+    since: v2
+    supersedes: [digitale-anwendungen]
+
+  - slug: ethik
+    xlsx: "Ethik"
+    label: {de: "Ethik", en: "Ethics"}
+    wikidata: null
+    dcat_class: "dcat:Resource"
+    since: v2
+
+  # Retired in v2, kept so the version diff and the pronto migration notes can
+  # be generated rather than written by hand. Never emitted for v2 rows.
+  - slug: digitale-anwendungen
+    xlsx: "Digitale Anwendungen"
+    label: {de: "Digitale Anwendungen", en: "Digital Applications"}
+    wikidata: null
+    dcat_class: "dcat:Resource"
+    since: v1
+    retired_in: v2
+    superseded_by: [terminologien, datenmodelle, tools, datenmanagement-systeme]
+
+# ---------------------------------------------------------------------------
+# Contexts — unchanged since v1.
+# ---------------------------------------------------------------------------
+contexts:
+  - slug: koloniale-kontexte
+    xlsx: "Kultur- und Sammlungsgut aus kolonialen Kontexten"
+    label:
+      de: "Kultur- und Sammlungsgut aus kolonialen Kontexten"
+      en: "Cultural goods and collections from colonial contexts"
+    wikidata: "Q135493176"
+    since: v1
+
+  - slug: ns-entzug
+    xlsx: "NS-verfolgungsbedingt entzogenes Kulturgut"
+    label:
+      de: "NS-verfolgungsbedingt entzogenes Kulturgut"
+      en: "Cultural goods confiscated as a result of Nazi persecution"
+    wikidata: "Q135493175"
+    since: v1
+
+  - slug: sbz-ddr
+    xlsx: "Kulturgutentziehungen in SBZ und DDR"
+    label:
+      de: "Kulturgutentziehungen in SBZ und DDR"
+      en: "Confiscation of cultural goods in the Soviet Occupation Zone and the GDR"
+    wikidata: "Q135493179"
+    since: v1
+
+  - slug: kriegsbedingt-verlagert
+    xlsx: "Kriegsbedingt verlagertes Kulturgut"
+    label:
+      de: "Kriegsbedingt verlagertes Kulturgut"
+      en: "Cultural goods displaced as a result of war"
+    wikidata: "Q135493181"
+    since: v1
+
+  - slug: human-remains
+    xlsx: "Human Remains"
+    label: {de: "Human Remains", en: "Human Remains"}
+    wikidata: "Q105525662"
+    since: v1
+
+  - slug: secret-sacred
+    xlsx: "Secret / Sacred Objects"
+    xlsx_definitions: "Secret/Sacred Objects"
+    label: {de: "Secret/Sacred Objects", en: "Secret/Sacred Objects"}
+    wikidata: "Q135493162"
+    since: v1
+
+  - slug: naturkunde
+    xlsx: "Naturkunde / Naturwissenschaft"
+    xlsx_definitions: "Naturkunde/Naturwissenschaft"
+    label:
+      de: "Naturkunde/Naturwissenschaft"
+      en: "Natural History/Natural Sciences"
+    wikidata: "Q7991"
+    since: v1
+
+# ---------------------------------------------------------------------------
+# Identifier policy.
+#
+# The pipeline is the authority on identifiers, not the spreadsheet. A row may
+# arrive with an empty ID cell — that is now the normal way to add an entry —
+# and the build draws the next free code from the project pool
+# (py/n4o_identifiers.py, the same seeds as n4o-rse/idgenerator). Every code
+# issued is recorded in the registry, including retired ones, which must never
+# be handed out a second time.
+#
+# `reassign_nonconforming` covers codes that came from somewhere else: the 53
+# entries added to the v2 sheet carry random hex codes that are not in the pool
+# and cannot be reproduced. Reassigning them is free while v2 is unpublished.
+# The previous code is kept in the registry as `legacy_id`.
+#
+# Everything the build issued or normalised is listed in
+# `reports/spreadsheet_todo.md`, ready to be pasted back into the Google sheet.
+# ---------------------------------------------------------------------------
+identifiers:
+  mint_for_empty: true
+  reassign_nonconforming: true
+  registry: data/id_registry.csv
+
+# ---------------------------------------------------------------------------
+# Cleaning rules. The build never edits the workbook; it normalises on read and
+# reports every normalisation it applied, so the editorial team can decide
+# whether to fix the Google spreadsheet or leave it to the pipeline.
+# ---------------------------------------------------------------------------
+cleaning:
+  mark_values: ["x", "X"]      # accepted as "set"; anything else is reported
+  strip_whitespace: true       # leading/trailing space in any cell
+  collapse_newlines: true      # newlines inside a cell become a single space

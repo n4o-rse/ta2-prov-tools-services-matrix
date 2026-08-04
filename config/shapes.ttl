@@ -1,0 +1,86 @@
+#
+# SHACL gate for dist/matrix-v2.ttl.
+#
+# Deliberately narrow: it checks the things this catalogue promises about
+# itself, not everything DCAT-AP permits. The point is to catch a build that
+# quietly stopped emitting titles or landing pages, which is exactly the way
+# version 1 degraded — the file still parsed, so nothing complained.
+#
+# Run through py/build_rdf.py; --strict turns a violation into a build failure.
+#
+@prefix sh:   <http://www.w3.org/ns/shacl#> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct:  <http://purl.org/dc/terms/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix sha:  <https://w3id.org/n4o-metadata/prov-matrix/shapes/> .
+
+sha:CatalogShape a sh:NodeShape ;
+    sh:targetClass dcat:Catalog ;
+    sh:property [
+        sh:path dct:title ; sh:minCount 2 ;      # German and English
+        sh:languageIn ( "de" "en" ) ;
+        sh:message "The catalogue needs a title in German and English." ] ;
+    sh:property [
+        sh:path dct:description ; sh:minCount 2 ;
+        sh:languageIn ( "de" "en" ) ;
+        sh:message "The catalogue needs a description in German and English." ] ;
+    sh:property [
+        sh:path dct:license ; sh:minCount 1 ; sh:nodeKind sh:IRI ;
+        sh:message "The catalogue needs a licence IRI." ] ;
+    sh:property [
+        sh:path dcat:version ; sh:minCount 1 ;
+        sh:message "The catalogue needs a version." ] ;
+    sh:property [
+        sh:path dct:creator ; sh:minCount 1 ; sh:nodeKind sh:IRI ;
+        sh:message "Creators must be IRIs, never blank nodes: blank nodes make the Turtle output differ between runs." ] ;
+    sh:property [
+        sh:path dcat:resource ; sh:minCount 1 ; sh:nodeKind sh:IRI ;
+        sh:message "A catalogue with no resources is a build that did nothing." ] .
+
+# Every current entry has to carry the four things a reader needs: what it is
+# called, what it is, where it lives and which contexts it serves.
+sha:ResourceShape a sh:NodeShape ;
+    sh:targetClass dcat:Resource ;
+    sh:property [
+        sh:path dct:identifier ; sh:minCount 1 ; sh:maxCount 1 ;
+        sh:pattern "^[A-Z][A-Z0-9]{5}$" ;
+        sh:message "Every entry needs exactly one six-character project code." ] ;
+    sh:property [
+        sh:path dct:title ; sh:minCount 1 ;
+        sh:message "Every entry needs a title." ] ;
+    sh:property [
+        sh:path dct:isPartOf ; sh:minCount 1 ; sh:nodeKind sh:IRI ;
+        sh:message "Every entry must name the catalogue it belongs to." ] .
+
+# The stricter requirements apply only to entries still in the catalogue.
+# Withdrawn ones deliberately keep just enough to explain themselves, so they
+# are selected out here rather than exempted by a constraint — a `sh:not` on the
+# node shape would flag the very nodes it is meant to skip.
+sha:CurrentResourceShape a sh:NodeShape ;
+    sh:target [
+        a sh:SPARQLTarget ;
+        sh:select """
+            SELECT ?this WHERE {
+                ?this a <http://www.w3.org/ns/dcat#Resource> .
+                FILTER NOT EXISTS {
+                    ?this <http://www.w3.org/2002/07/owl#deprecated> true }
+            }""" ] ;
+    sh:property [
+        sh:path dct:description ; sh:minCount 2 ;
+        sh:languageIn ( "de" "en" ) ;
+        sh:message "Every current entry needs a description in both languages." ] ;
+    sh:property [
+        sh:path dcat:landingPage ; sh:minCount 1 ; sh:nodeKind sh:IRI ;
+        sh:message "Every current entry needs a landing page." ] ;
+    sh:property [
+        sh:path dct:type ; sh:minCount 1 ; sh:nodeKind sh:IRI ;
+        sh:message "Every current entry needs at least one type." ] .
+
+sha:ConceptShape a sh:NodeShape ;
+    sh:targetClass skos:Concept ;
+    sh:property [
+        sh:path skos:prefLabel ; sh:minCount 2 ;
+        sh:languageIn ( "de" "en" ) ;
+        sh:message "Every vocabulary term needs a label in German and English; without one a facet shows up as a bare code." ] .

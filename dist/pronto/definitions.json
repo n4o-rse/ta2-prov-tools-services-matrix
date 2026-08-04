@@ -1,0 +1,153 @@
+{
+  "Typen": [
+    {
+      "term": {
+        "de": "Netzwerke und Services",
+        "en": "Networks and Services"
+      },
+      "definition": {
+        "de": "Es gibt verschiedene Anlaufstellen und Netzwerke in Deutschland, die im Bereich der Provenienzforschung in verschiedenen Entzugskontexten unterstützen. Diese gewähren finanzielle Förderungen, geben wichtige Empfehlungen für die Praxis oder unterstützen die Vernetzung unter den Provenienzforschenden.",
+        "en": "There are various organisations and networks in Germany that provide support in the field of provenance research relating to items that have been confiscated in various contexts. These organisations provide financial support, offer important practical guidance and facilitate networking amongst provenance researchers."
+      }
+    },
+    {
+      "term": {
+        "de": "Recherche und Ressourcen",
+        "en": "Research and Resources"
+      },
+      "definition": {
+        "de": "In diese Kategorie fallen Datenbanken, Archive und weitere Digitalisate mit einer Relevanz zur Erforschung von Provenienzen von Objekten und menschlichen Überresten.",
+        "en": "This category includes databases, archives and other digitised material relevant to research into the provenance of objects and human remains."
+      }
+    },
+    {
+      "term": {
+        "de": "Empfehlungen",
+        "en": "Recommendations"
+      },
+      "definition": {
+        "de": "Handreichungen, Empfehlungen, Linklisten, Übersichten und Leitfäden zu Sammlungsmanagement, Provenienzforschung und zur digitalen Datenerfassung.",
+        "en": "Resources, recommendations, lists of links, overviews and guides on collection management, provenance research and digital data recording."
+      }
+    },
+    {
+      "term": {
+        "de": "Terminologien",
+        "en": "Terminologies"
+      },
+      "definition": {}
+    },
+    {
+      "term": {
+        "de": "Datenmodelle",
+        "en": "Data Models"
+      },
+      "definition": {
+        "de": "In dieser Kategorie sind Informationen zur Datenmodelierung zu finden, die zur Repräsentation der realen Welt in maschinenlesbarer Form beitragen. Dazu zählen Metadatenstandards, Metadatenschemas oder Datenmodelle.",
+        "en": "In dieser Kategorie sind Informationen zur Datenmodelierung zu finden, die zur Repräsentation der realen Welt in maschinenlesbarer Form beitragen. Dazu zählen Metadatenstandards, Metadatenschemas oder Datenmodelle."
+      }
+    },
+    {
+      "term": {
+        "de": "Tools",
+        "en": "Tools"
+      },
+      "definition": {
+        "de": "Chatbots, Apps/Software, Programme, die für Provenienzforschung und das Sammlungsmangement relevant sind bzw. benutzt werden können. Es handelt sich um technische Anwendungen, Angebote oder Lösungen, weshalb bei einer nicht eindeutigen Zuordnung zu einem spezifischen Entzugskontext alle Kontexte verknüpft/ausgewählt werden.",
+        "en": "Chatbots, apps/software and programmes that are relevant to or can be used for provenance research and collection management. As these are technical applications, services or solutions, all contexts are linked or selected where there is no clear association with a specific context of removal."
+      }
+    },
+    {
+      "term": {
+        "de": "Datenmanagement-Systeme",
+        "en": "Data Management Systems"
+      },
+      "definition": {
+        "de": "In dieser Kategorie sind Forschungsumgebungen, relationale Datenbanken, Graph-Datenbanken zusammengefasst, die zur Verwaltung von Objektdaten benutzt werden können.",
+        "en": "This category covers research environments, relational databases and graph databases that can be used to manage object data."
+      }
+    },
+    {
+      "term": {
+        "de": "Ethik",
+        "en": "Ethics"
+      },
+      "definition": {
+        "de": "Handreichungen, Empfehlungen, Workbooks, Leitfäden etc. für diskriminierungssensible Umgänge mit Objekten, historischen Quellen und Daten.",
+        "en": "Guidelines, recommendations, workbooks, handbooks, etc. for dealing with artefacts, historical sources and data in a way that is sensitive to issues of discrimination."
+      }
+    }
+  ],
+  "Kontexte": [
+    {
+      "term": {
+        "de": "Kultur- und Sammlungsgut aus kolonialen Kontexten",
+        "en": "Cultural goods and collections from colonial contexts"
+      },
+      "definition": {
+        "de": "Proveana: \"Dies umfasst Objekte und menschliche Überreste, die aus kolonialen Kontexten stammen. Dabei wird der Begriff „koloniale Kontexte“ in Anlehnung an den „Leitfaden zum Umgang mit Sammlungsgut aus kolonialen Kontexten“ des Deutschen Museumsbundes (2019) weit gefasst: Er bezieht sich nicht nur auf die vom Deutschen Reich in den Jahren 1884-1918/19 auf dem afrikanischen Kontinent, im heutigen China und im pazifischen Raum kolonisierten Gebiete, sondern auch auf die Geschichte der europäischen kolonialen Expansion insgesamt und deren Nachwirkungen.\" (https://www.proveana.de/de/ueber-proveana/grundlagen-von-proveana; Stand: 5.3.25)",
+        "en": "Proveana: \"The term colonial goods is used to describe the food and luxury items that were imported to Europe from colonies mainly in the 19th century and the first half of the 20th century (e.g. sugar, tea, coffee, tobacco, rice, cocoa and spices). These products were sold by merchants in grocery stores specializing in colonial goods. Colonial goods were very often advertised with colonial and racist stereotypes. (SF)\" (https://www.proveana.de/en/glossar/c; accessed: 3.3.2026)"
+      }
+    },
+    {
+      "term": {
+        "de": "NS-verfolgungsbedingt entzogenes Kulturgut",
+        "en": "Cultural goods confiscated as a result of Nazi persecution"
+      },
+      "definition": {
+        "de": "Proveana: \"Kunstwerke, Bücher und andere Kulturgüter, die ihren Eigentümern zwischen 1933 und 1945 aufgrund nationalsozialistischer Verfolgung abhandengekommen sind. Die Präzisierung 'NS-verfolgungsbedingter Entzug' stellt den Verlust in unmittelbaren Zusammenhang mit der NS-Verfolgung und umfasst verschiedene Formen des Verlusts: Plünderungen, scheinbar freiwillige Veräußerungen, die tatsächlich unter Druck stattfanden, unfreiwilliges Zurücklassen im Zuge von Deportationen usw. [...] Es sind nicht nur jüdische Eigentümer, sondern alle 'aus Gründen der Rasse, Religion, Nationalität, der politischen Auffassung oder der politischen Gegnerschaft gegen den Nationalsozialismus' (Gesetz Nr. 59 der amerikanischen Militärregierung von 1947) verfolgten Personen gemeint: ethnische Minderheiten, politisch Verfolgte, politische Vereinigungen und Freimaurer.\"(https://www.proveana.de/de/ueber-proveana/grundlagen-von-proveana; Stand: 17.5.2026)",
+        "en": "Proveana: \"This includes master pieces, books, decorative arts and other cultural goods which were lost to their owners between 1933 and 1945 due to Nazi persecution. These items are also often referred to as 'Nazi-looted property'. The specific term 'Confiscation as a result of Nazi persecution' covers various forms of loss: looting, apparently voluntary sales that actually took place under pressure, possessions that were forced to be left behind in the course of deportations, etc. [...] Meant here are not only Jewish owners, but all persons persecuted 'for reasons of race, religion, nationality, ideology or political opposition to National Socialism' (American Military Government Law No. 59, 1947): ethnic minorities, victims of political persecution, political associations and Freemasons.\" https://www.proveana.de/en/about-proveana/basics-proveana, accessed: 17.5.26."
+      }
+    },
+    {
+      "term": {
+        "de": "Kulturgutentziehungen in SBZ und DDR",
+        "en": "Confiscation of cultural goods in the Soviet Occupation Zone and the GDR"
+      },
+      "definition": {
+        "de": "Proveana: \"Kulturgutverluste privater Eigentümer [...], die in der Sowjetischen Besatzungszone (SBZ, 1945–1949) und in der Deutschen Demokratischen Republik (DDR, 1949–1990) durch Behörden und andere staatliche Akteure verursacht wurden.\" (https://www.proveana.de/de/ueber-proveana/grundlagen-von-proveana; Stand: 5.3.25)",
+        "en": "Proveana: \"This refers to the expropriation and confiscation of cultural goods in the Soviet Occupation Zone and the German Democratic Republic. Research into losses of cultural goods in the Soviet Occupation Zone and the German Democratic Republic covers works of art, cultural property and collections seized from private individuals by the authorities in the Soviet Occupation Zone (1945–1949) and the German Democratic Republic (1949–1990).\" (https://www.proveana.de/en/about-proveana/basics-proveana; accessed: 14.4.2026)"
+      }
+    },
+    {
+      "term": {
+        "de": "Kriegsbedingt verlagertes Kulturgut",
+        "en": "Cultural goods displaced as a result of war"
+      },
+      "definition": {
+        "de": "Provenana: \"Kriegs­be­dingt ver­la­ger­tes Kul­tur­gut liegt vor, wenn ein Kul­tur­gut im Krieg oder in­fol­ge der krie­ge­ri­schen Aus­ein­an­der­set­zun­gen wi­der­recht­lich ent­zo­gen bzw. ver­bracht oder ver­la­gert wur­de. Zum En­de des Zwei­ten Welt­krie­ges führ­ten die Ak­ti­vi­tä­ten der so­wje­ti­schen Tro­phä­en­kom­mis­sio­nen, die Dieb­stäh­le ein­zel­ner Mi­li­täran­ge­hö­ri­ger der al­li­ier­ten Streit­kräf­te oder Ter­ri­to­ri­al­ver­schie­bun­gen da­zu, dass aus­ge­la­ger­te Kul­tur­gü­ter nicht mehr an ih­ren ur­sprüng­li­chen Ort zu­rück­ge­führt wur­den. Die­se auch als „Kriegsverluste\", „Beu­te­gut“ oder „Beu­te­kunst“ be­zeich­ne­ten Ob­jek­te soll­ten ins­be­son­de­re in der So­wjet­uni­on als Kom­pen­sa­ti­on er­lit­te­ner Kriegs­zer­stö­run­gen und -ver­lus­te die­nen.\" (https://www.proveana.de/de/glossar/k; Stand: 5.3.35)",
+        "en": "Proveana: \"This area primarily concerns the confiscation, movement or relocation of cultural goods as a result of the Second World War. Such objects are frequently referred to as “wartime losses” for short in order to differentiate them from “Nazi-looted property” (i.e. goods seized through Nazi persecution). Included here are, for example, the confiscation campaigns of the Soviet Trophy Commissions, thefts by individual Allied forces military personnel and relocated museum items which, for various reasons (e.g. territorial shifts after the war), were not returned to their original place when hostilities ceased.\" (https://www.proveana.de/en/about-proveana/basics-proveana, accessed: 14.4.2026)"
+      }
+    },
+    {
+      "term": {
+        "de": "Human Remains",
+        "en": "Human Remains"
+      },
+      "definition": {
+        "de": "\"Menschliche Überreste sind laut diesen Empfehlungen alle körperlichen Überreste, die der biologischen Art Homo sapiens zuzurechnen sind. Dazu zählen: – alle unbearbeiteten, bearbeiteten oder konservierten Erhaltungsformen menschlicher Körper sowie Teile davon. Darunter fallen insbesondere Knochen, Mumien, Moorleichen, Weichteile, Organe, Gewebeschnitte, Embryonen, Föten, Haut, Haare, Fingernägel und Fußnägel (die vier letztgenannten auch, wenn sie von Lebenden stammen) sowie Leichenbrand – alle (Ritual-)Gegenstände, in die menschliche Überreste nach der oben genannten Definition bewusst eingearbeitet wurden Nicht dazu zählen: – Abformungen menschlicher Körper(teile), Totenmasken, Tonaufnahmen menschlicher Stimmen, anthropologische Fotografien – mit menschlichen Überresten ehemals assoziierte (Ritual-)Gegenstände, wie z.B. Grabbeigaben\" (Deutscher Museumsbund e. V. (Hrsg.). (2013) Empfehlungen zum Umgang mit menschlichen Überresten in Museen und Sammlungen, S. 9. https://www.museumsbund.de/wp-content/uploads/2017/04/2013-empfehlungen-zum-umgang-mit-menschl-ueberresten.pdf)",
+        "en": "\"According to these recommendations, human remains are defined as all physical remains attributable to the biological species Homo sapiens. These include: – all unprocessed, processed or preserved forms of human bodies and parts thereof. These include, in particular, bones, mummies, bog bodies, soft tissues, organs, tissue sections, embryos, foetuses, skin, hair, fingernails and toenails (the latter four also if they originate from living persons), as well as cremated remains – all (ritual) objects into which human remains, as defined above, have been deliberately incorporated The following are not included: – casts of human bodies (or parts thereof), death masks, sound recordings of human voices, anthropological photographs – (ritual) objects formerly associated with human remains, such as grave goods\" (German Museum Association (ed.). (2013) Recommendations on the Handling of Human Remains in Museums and Collections, p. 9. https://www.museumsbund.de/wp-content/uploads/2017/04/2013-empfehlungen-zum-umgang-mit-menschl-ueberresten.pdf)"
+      }
+    },
+    {
+      "term": {
+        "de": "Secret/Sacred Objects",
+        "en": "Secret/Sacred Objects"
+      },
+      "definition": {
+        "de": "Religiöse bzw. heilige Objekte und politische Symbolträger (z.B. eine Krone). Es handelt sich um Gegenstände mit besonderer, häufig religiöser oder zeremonieller Bedeutung, die innerhalb einer bestimmten Kultur oder eines bestimmten Glaubenssystems verehrt werden oder wurden, z.B. physische Objekte wie Reliquien, zeremonielle Werkzeuge, natürliche Elemente wie heilige Steine oder Pflanzen. Diesen Objekten wird oft spirituelle Kraft oder eine Verbindung zum Göttlichen zugeschrieben. (vgl. Deutscher Museumsbund e.V. (Hrsg.). (2021). Leitfaden zum Umgang mit Sammlungsgut aus kolonialen Kontexten (3. Aufl.). S. 20-21, https://www.museumsbund.de/publikationen/leitfaden-zum-umgang-mit-sammlungsgut-aus-kolonialen-kontexten/)",
+        "en": "Religious or sacred objects and political symbols (e.g. a crown). These are objects of special, often religious or ceremonial significance that are or were revered within a particular culture or belief system, e.g. physical objects such as relics, ceremonial implements, or natural elements such as sacred stones or plants. These objects are often attributed with spiritual power or a connection to the divine. (see Deutscher Museumsbund e.V. (ed.). (2021). Guidelines for German Museums. Care of Collections from Colonial Contexts. (3rd ed.). pp. 19–21,https://www.museumsbund.de/publikationen/guidelines-on-dealing-with-collections-from-colonial-contexts-2/)"
+      }
+    },
+    {
+      "term": {
+        "de": "Naturkunde/Naturwissenschaft",
+        "en": "Natural History/Natural Sciences"
+      },
+      "definition": {
+        "de": "Auch in Sammlungen mit naturwissenschaftlicher Ausrichtung können sich Objekte mit zweifelhafter Herkunft befinden. \"[...] neben den Fragen zur Rechtmäßigkeit des Besitzes, zur Herkunft von Objekten, zu Kulturgutschutz und zu ethischen Gesichtspunkten greifen bei naturwissenschaftlichen Sammlungen umfassende gesetzliche Regelungen, die vor allem die Bereiche des staatlichen sowie internationalen Natur- und Artenschutzes wie auch jene der Zollregulation betreffen.\" ( Steinheimer, F. D., Niedernostheide, N.: Artenschutz und Sammlungen. Zwischen Legalität, Beweispflicht und Repositorium. In: Anna-Maria Brandstetter, A., Hierholzer, V. (Hg.): Nicht nur Raubkunst! Sensible Dinge in Museen und universitären Sammlungen. Mainz 2018, S. 223-244, hier S. 223; https://www.vr-elibrary.de/doi/pdf/10.14220/9783737008082)",
+        "en": "Even collections with a natural history focus may contain objects of questionable origin. ‘[...] in addition to questions regarding the legality of ownership, the provenance of objects, the protection of cultural property and ethical considerations, natural history collections are subject to comprehensive legal regulations, which primarily concern the areas of national and international nature and species conservation, as well as customs regulations.’ (Frank D. Steinheimer, F. D., Niedernostheide, N.: Species Conservation and Collections. Between Legality, the Burden of Proof and Repositories. In: Brandstetter, A., Hierholzer, V. (eds.): Nicht nur Raubkunst! Sensible Dinge in Museen und universitären Sammlungen. Mainz 2018, pp. 223–244, here p. 223; https://www.vr-elibrary.de/doi/pdf/10.14220/9783737008082)"
+      }
+    }
+  ]
+}

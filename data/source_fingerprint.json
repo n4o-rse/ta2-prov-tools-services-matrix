@@ -1,0 +1,27 @@
+{
+  "sha256": "a00b0a63cb6b582343a271ea45cdec03a82a2405ada2269238ca573e1e72183b",
+  "sheet": "Matrix V2",
+  "rows": 276,
+  "headers": [
+    "ID",
+    "Bezeichnung",
+    "Beschreibung",
+    "Description",
+    "URL",
+    "Netzwerke und Services",
+    "Terminologien",
+    "Datenmodelle",
+    "Tools",
+    "Datenmanagement-Systeme",
+    "Empfehlungen",
+    "Ethik",
+    "Recherche und Ressourcen",
+    "Kultur- und Sammlungsgut aus kolonialen Kontexten",
+    "NS-verfolgungsbedingt entzogenes Kulturgut",
+    "Kulturgutentziehungen in SBZ und DDR",
+    "Kriegsbedingt verlagertes Kulturgut",
+    "Human Remains",
+    "Secret / Sacred Objects",
+    "Naturkunde / Naturwissenschaft"
+  ]
+}

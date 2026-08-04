@@ -1,0 +1,35 @@
+name: Build and validate the matrix
+
+# Rebuilds every artefact from data/raw/ and fails if the committed output is
+# not what the pipeline produces. That is the check that keeps dist/ honest:
+# without it, a hand-edited CSV would survive indefinitely.
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python py/main.py --verbose
+      - name: Fail if the rebuild changed anything
+        run: |
+          git diff --exit-code -- dist data || {
+            echo "::error::dist/ or data/ differs from a clean rebuild."
+            echo "Run 'python py/main.py' locally and commit the result."
+            exit 1
+          }
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: reports
+          path: reports/

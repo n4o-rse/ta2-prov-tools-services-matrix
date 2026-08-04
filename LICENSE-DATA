@@ -1,0 +1,10 @@
+The data in this repository — the matrix itself and everything generated from
+it (data/, dist/ and the published tables, JSON and RDF) — is licensed under
+
+    Creative Commons Attribution 4.0 International (CC BY 4.0)
+    https://creativecommons.org/licenses/by/4.0/
+
+Attribution: Mitglieder der TWG "Services and Tools for Research Collections
+and Provenance Research", NFDI4Objects.
+
+The code in py/ is licensed separately under the MIT License; see LICENSE.

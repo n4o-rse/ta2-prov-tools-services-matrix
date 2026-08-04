@@ -1,61 +1,79 @@
-# This CITATION.cff file was generated with cffinit.
-# Visit https://bit.ly/cffinit to generate yours today!
+# This CITATION.cff file describes version 2 of the matrix.
+# Version 1 is archived separately: 10.5281/zenodo.17151595
 
 cff-version: 1.2.0
-title: ta2-prov-tools-services-matrix
+title: >-
+  Matrix: Tools und Services für Sammlungs- und
+  Provenienzforschung
 message: >-
-  If you use this software, please cite it using the
-  metadata from this file.
-type: software
+  If you use this dataset, please cite it using the metadata
+  from this file.
+type: dataset
 authors:
   - given-names: Angela
     family-names: Berthold
     email: a.berthold@smb.spk-berlin.de
-    affiliation: Prussian Cultural Heritage Foundation
+    affiliation: Stiftung Preußischer Kulturbesitz
     orcid: "https://orcid.org/0009-0007-8926-5388"
+  - given-names: Jörg
+    family-names: Drauschke
+  - given-names: Anja
+    family-names: Gerber
+  - given-names: Georg
+    family-names: Gerleigner
   - given-names: Frank
     family-names: von Hagel
     email: f.v.hagel@smb.spk-berlin.de
-    affiliation: Prussian Cultural Heritage Foundation
+    affiliation: Stiftung Preußischer Kulturbesitz
     orcid: "https://orcid.org/0000-0003-1349-2131"
-  - given-names: Gabriele
-    family-names: Zöllner
-    email: gabriele.zoellner@hu-berlin.de
-    affiliation: Humboldt-Universität zu Berlin
+  - given-names: Olivia
+    family-names: Kaiser
+  - given-names: Christoph
+    family-names: Klose
+  - given-names: Sabine
+    family-names: Lang
   - given-names: Florian
     family-names: Thiery
     email: florian.thiery@leiza.de
     affiliation: LEIZA - Leibniz-Zentrum für Archäologie
     orcid: "https://orcid.org/0000-0002-3246-3531"
+  - given-names: Sarah
+    family-names: Wagner
+  - given-names: Gabriele
+    family-names: Zöllner
+    email: gabriele.zoellner@hu-berlin.de
+    affiliation: Humboldt-Universität zu Berlin
 repository-code: "https://github.com/n4o-rse/ta2-prov-tools-services-matrix/"
 abstract: >-
   Aufgabe der Temporary Working Group innerhalb von
   NFDI4Objects war es, Dienste und Werkzeuge für
   Forschungssammlungen und Provenienzforschung zu
   identifizieren und in Katalogform online zu publizieren.
-  Die Samlung soll als Werkzeug vor allem den Einstieg in
-  die Sammlungsarbeit sowie Provenienzforschung erleichtern
-  sowie relevante digitale Anwedungen sammeln und zur
-  Verfügung stellen.
-
-  Diese Sammlung wurde sowohl in inhaltliche als auch in
-  typologische Kategorien gegliedert. Diese Typen sind:
-  Netzwerke und Services, Empfehlungen, Digitale Anwendungen
-  sowie Recherche und Ressourcen. Die inhaltliche Einteilung
-  erfolgte nach Kontexten, diese sind: Koloniale Konetxte,
-  NS-Zeit, SBZ/DDR, Secret/Sacred Objects und
-  Natukunde/Naturwissenschaft. Alle Kategorien sind über
-  einen Filter suchbar. Die Beschreibung der einzelnen
-  Ressourcen wurde größteneils von den entsprechenden,
-  zitierten Quellen übernommen und teilweise modifiziert.
-  Für die gesammelten und zitierten Inhalte übernehmen die
-  Autor*innen dieser Sammlung keine Gewähr.
+  Die Sammlung soll als Werkzeug vor allem den Einstieg in
+  die Sammlungsarbeit und Provenienzforschung erleichtern
+  sowie relevante digitale Anwendungen gebündelt zur
+  Verfügung stellen. Version 2 umfasst 276 Einträge, ist
+  durchgehend deutsch- und englischsprachig und gliedert
+  die Ressourcen in acht Typen und sieben Kontexte. Die
+  Beschreibungen wurden größtenteils von den zitierten
+  Quellen übernommen und teilweise modifiziert; für die
+  gesammelten und zitierten Inhalte übernehmen die
+  Autor*innen keine Gewähr.
 keywords:
   - NFDI
   - NFDI4Objects
   - Provenienzforschung
+  - Provenance research
   - Services
   - Tools
+  - DCAT
 license: CC-BY-4.0
-version: v1
-date-released: "2025-06-20"
+version: v2.0
+date-released: "2026-06-30"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.17151594
+    description: Concept DOI - resolves to the latest version
+  - type: doi
+    value: 10.5281/zenodo.17151595
+    description: Version 1

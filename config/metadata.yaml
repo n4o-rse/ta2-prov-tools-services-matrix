@@ -1,0 +1,105 @@
+# ---------------------------------------------------------------------------
+# Catalogue-level metadata — the DCAT description of the collection itself.
+#
+# Kept here rather than in the workbook because it changes once per release,
+# not once per edit, and because it carries things a spreadsheet cannot express
+# well: ORCIDs, DOIs, licence URIs and the link back to the previous version.
+# The prose is taken from the "Metadata" sheet of the v2 export.
+# ---------------------------------------------------------------------------
+
+catalogue:
+  # The catalogue gets a URI of its own. v1 emitted it as a blank node, which
+  # is why nothing could link to it and the generated documentation pages came
+  # out empty.
+  uri: "https://w3id.org/n4o-metadata/prov-matrix/"
+  title:
+    de: "Matrix: Tools und Services für Sammlungs- und Provenienzforschung"
+    en: "Matrix: Tools and Services for Collections and Provenance Research"
+  description:
+    de: >-
+      Aufgabe der Temporary Working Group innerhalb von NFDI4Objects war es,
+      Dienste und Werkzeuge für Forschungssammlungen und Provenienzforschung zu
+      identifizieren und in Katalogform online zu publizieren. Die Sammlung soll
+      als Werkzeug vor allem den Einstieg in die Sammlungsarbeit und
+      Provenienzforschung erleichtern sowie relevante digitale Anwendungen
+      gebündelt zur Verfügung stellen. Diese Sammlung wurde sowohl in
+      inhaltliche als auch in typologische Kategorien gegliedert. Die
+      Beschreibung der einzelnen Ressourcen wurde größtenteils von den
+      entsprechenden, zitierten Quellen übernommen und teilweise modifiziert.
+      Für die gesammelten und zitierten Inhalte übernehmen die Autor*innen
+      dieser Sammlung keine Gewähr.
+    en: >-
+      The mission of the Temporary Working Group within NFDI4Objects was to
+      identify services and tools for research collections and provenance
+      research and to publish them online in catalogue form. As a tool, the
+      collection is primarily intended to facilitate entry into collection work
+      and provenance research, as well as to provide a consolidated collection
+      of relevant digital applications. The collection is organised into both
+      content-based and typological categories. The descriptions of the
+      individual resources were largely taken from the corresponding cited
+      sources and partially modified. The authors of this collection assume no
+      liability for the collected and cited content.
+
+  version: "2.0"
+  issued: "2025-06-20"          # v1
+  modified: "2026-06-30"        # v2, per the metadata sheet
+  language: ["de", "en"]
+  landing_page: "https://github.com/n4o-rse/ta2-prov-tools-services-matrix/"
+  license: "https://creativecommons.org/licenses/by/4.0/"
+  rights: "CC BY 4.0"
+
+  # Zenodo. The concept DOI always resolves to the newest version; the version
+  # DOI pins v1 and is what `prov:wasRevisionOf` points at.
+  doi_concept: "https://doi.org/10.5281/zenodo.17151594"
+  doi_v1: "https://doi.org/10.5281/zenodo.17151595"
+  doi_v2: null                  # fill in after the v2 Zenodo release
+
+  publisher:
+    name: "NFDI4Objects"
+    homepage: "https://www.nfdi4objects.net/"
+
+  contact:
+    name: "Angela Berthold"
+    email: "a.berthold@smb.spk-berlin.de"
+
+  keywords:
+    - "NFDI"
+    - "NFDI4Objects"
+    - "Provenienzforschung"
+    - "Provenance research"
+    - "Services"
+    - "Tools"
+
+  # The TWG membership as listed on the v2 metadata sheet.
+  creators:
+    - {given: "Angela", family: "Berthold",
+       affiliation: "Stiftung Preußischer Kulturbesitz",
+       orcid: "https://orcid.org/0009-0007-8926-5388",
+       email: "a.berthold@smb.spk-berlin.de"}
+    - {given: "Jörg", family: "Drauschke"}
+    - {given: "Anja", family: "Gerber"}
+    - {given: "Georg", family: "Gerleigner"}
+    - {given: "Frank", family: "von Hagel",
+       affiliation: "Stiftung Preußischer Kulturbesitz",
+       orcid: "https://orcid.org/0000-0003-1349-2131",
+       email: "f.v.hagel@smb.spk-berlin.de"}
+    - {given: "Olivia", family: "Kaiser"}
+    - {given: "Christoph", family: "Klose"}
+    - {given: "Sabine", family: "Lang"}
+    - {given: "Florian", family: "Thiery",
+       affiliation: "LEIZA — Leibniz-Zentrum für Archäologie",
+       orcid: "https://orcid.org/0000-0002-3246-3531",
+       email: "florian.thiery@leiza.de"}
+    - {given: "Sarah", family: "Wagner"}
+    - {given: "Gabriele", family: "Zöllner",
+       affiliation: "Humboldt-Universität zu Berlin",
+       email: "gabriele.zoellner@hu-berlin.de"}
+
+  # Notes that belong in the published metadata rather than in a README.
+  provenance_note:
+    de: >-
+      Die englischsprachigen Beschreibungen wurden unter Nutzung von DeepL
+      (Free-Version) erstellt und redaktionell geprüft.
+    en: >-
+      The English descriptions were produced using DeepL (free version) and
+      editorially reviewed.

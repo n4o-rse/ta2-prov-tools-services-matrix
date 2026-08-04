@@ -1,3 +1,5 @@
-src/*.json
-src/*.ttl
-notebook/.*
+__pycache__/
+**/__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
