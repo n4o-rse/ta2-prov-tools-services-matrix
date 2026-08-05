@@ -56,6 +56,22 @@ QUERIES = CONFIG / "queries.yaml"              # the example SPARQL queries
 V1 = ROOT / "v1"                               # frozen; nothing writes in here
 
 
+def write_text(path: Path, text: str) -> None:
+    """Write a text file with LF endings, whatever the platform.
+
+    ``Path.write_text`` opens in text mode, and on Windows that turns every
+    ``\n`` into ``\r\n``. The result is an artefact whose bytes depend on the
+    machine that built it: the same input produced a 787 kB JSON on Linux and a
+    803 kB one on Windows. That breaks the promise the whole pipeline rests on —
+    that a rebuild changes a file only when something really changed — and it
+    breaks it loudest in CI, where the check would report a difference that no
+    edit caused.
+    """
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open("w", encoding="utf-8", newline="\n") as handle:
+        handle.write(text)
+
+
 def ensure_dirs() -> None:
     """Create every generated directory, so no step has to guard for itself."""
     for path in (DATA, DIST, PRONTO, XLSX_OUT, REPORTS, DOCS, DOWNLOADS):

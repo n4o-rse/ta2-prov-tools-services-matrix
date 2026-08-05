@@ -140,7 +140,7 @@ def write_rq_files(cfg):
                           textwrap.wrap(" ".join(str(q.get("intro", "")).split()), 76))
         text = (f"# {q['title']}\n{intro}\n\n"
                 f"{cfg['prefixes'].rstrip()}\n\n{q['sparql'].rstrip()}\n")
-        (out_dir / f"{q['id']}.rq").write_text(text, encoding="utf-8")
+        wd_paths.write_text(out_dir / f"{q['id']}.rq", text)
     print(f"  OK  {out_dir}  ({len(cfg['queries'])} .rq file(s))")
 
 
@@ -194,7 +194,7 @@ def build():
         graph_json=json.dumps(graph_cfg, ensure_ascii=False),
         queries_json=json.dumps({q["id"]: q["sparql"] for q in queries},
                                 ensure_ascii=False))
-    (docs / "sparql.html").write_text(html, encoding="utf-8")
+    wd_paths.write_text(docs / "sparql.html", html)
     print(f"  OK  docs/sparql.html  ({len(queries)} queries)")
 
     qmd_cfg = dict(cfg.get("qmd", {}))
@@ -207,7 +207,7 @@ def build():
             graph=graph_cfg, queries=queries, qmd=qmd_cfg,
             rdflib_version=RDFLIB_VERSION,
             prefixes=cfg["prefixes"].rstrip("\n"))
-        (QMD_DIR / qmd_cfg["file"]).write_text(qmd, encoding="utf-8")
+        wd_paths.write_text(QMD_DIR / qmd_cfg["file"], qmd)
         print(f"  OK  qmd/{qmd_cfg['file']}  (render with Quarto; optional)")
 
 

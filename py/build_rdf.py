@@ -401,7 +401,9 @@ def validate(graph: Graph, strict: bool, log) -> bool:
             findings.append((focus, stripped.split(":", 1)[1].strip()))
             focus = None
     log.issue("WARN", "shacl", f"{len(findings)} violation(s)")
-    for node, message in findings:
+    # pyshacl does not promise an order, and an unordered report makes two
+    # otherwise identical logs look different.
+    for node, message in sorted(findings):
         log.info(f"  {node} — {message}")
     return not strict
 

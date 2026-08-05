@@ -1,6 +1,6 @@
 # build_rdf — CSV to Turtle
 
-Started 2026-08-05 08:51:48 UTC
+Started 2026-08-05 08:56:17 UTC
 
 
 == Graph =======================================================
@@ -12,10 +12,10 @@ Started 2026-08-05 08:51:48 UTC
 
 == Validation ==================================================
    WARN  [shacl] 2 violation(s)
-     base:SRM7R8 — Every current entry needs a landing page.
      base:MZ5VWG — Every current entry needs a landing page.
+     base:SRM7R8 — Every current entry needs a landing page.
 
 == Output ======================================================
    wrote dist\matrix-v2.ttl
 
-Finished 2026-08-05 08:51:49 UTC
+Finished 2026-08-05 08:56:18 UTC

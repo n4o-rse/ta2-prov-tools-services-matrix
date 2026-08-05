@@ -99,7 +99,7 @@ class Log:
         self.path.parent.mkdir(parents=True, exist_ok=True)
         finished = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC")
         body = "\n".join(self.lines)
-        self.path.write_text(f"{body}\n\nFinished {finished}\n", encoding="utf-8")
+        paths.write_text(self.path, f"{body}\n\nFinished {finished}\n")
 
 
 # ---------------------------------------------------------------------------
@@ -535,8 +535,8 @@ def check_source(shape: dict, log: Log, settled: int | None = None) -> None:
                           f"and not a leftover copy.")
 
     paths.FINGERPRINT.parent.mkdir(parents=True, exist_ok=True)
-    paths.FINGERPRINT.write_text(
-        json.dumps(current, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    paths.write_text(paths.FINGERPRINT,
+                     json.dumps(current, indent=2, ensure_ascii=False) + "\n")
 
 
 # ---------------------------------------------------------------------------
@@ -950,8 +950,7 @@ def write_json(records: list[dict], config: dict, definitions: dict,
     }
 
     target = paths.DIST / "matrix-v2.json"
-    target.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n",
-                      encoding="utf-8")
+    paths.write_text(target, json.dumps(payload, indent=2, ensure_ascii=False) + "\n")
     log.info(f"wrote {target.relative_to(paths.ROOT)}")
     return target
 
@@ -1044,7 +1043,7 @@ def write_diff(records: list[dict], config: dict, log: Log) -> None:
               "Wikidata concept.", ""]
 
     target = paths.REPORTS / "diff_v1_v2.md"
-    target.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    paths.write_text(target, "\n".join(lines) + "\n")
     log.info(f"kept {len(kept)}, added {len(added)}, removed {len(removed)}")
     log.info(f"wrote {target.relative_to(paths.ROOT)}")
 
@@ -1067,8 +1066,7 @@ def write_validation_report(log: Log, records: list[dict]) -> None:
         lines.append(f"| {level} | {code} | {counts[key]} |")
     lines += ["", "Every individual finding is in `reports/build.log`; what needs",
               "fixing in the spreadsheet is in `reports/spreadsheet_todo.md`.", ""]
-    (paths.REPORTS / "validation.md").write_text("\n".join(lines) + "\n",
-                                                 encoding="utf-8")
+    paths.write_text(paths.REPORTS / "validation.md", "\n".join(lines) + "\n")
 
 
 def write_id_column(records: list[dict], log: Log) -> None:
@@ -1150,8 +1148,8 @@ def write_todo_report(log: Log) -> None:
     if len(lines) == 5:
         lines.append("Nichts zu tun — das Blatt ist sauber.\n")
 
-    (paths.REPORTS / "spreadsheet_todo.md").write_text("\n".join(lines) + "\n",
-                                                       encoding="utf-8")
+    paths.write_text(paths.REPORTS / "spreadsheet_todo.md",
+                     "\n".join(lines) + "\n")
 
 
 def main() -> int:

@@ -1,0 +1,13 @@
+# The pipeline writes every generated file with LF endings, on every platform,
+# so that a rebuild produces identical bytes whether it ran on Windows, macOS
+# or in CI. Git must not undo that: without these rules, a Windows checkout
+# with core.autocrlf=true turns the working copy into CRLF, and the next build
+# rewrites it back to LF — an endless diff that reflects no actual change.
+* text=auto eol=lf
+
+# Binary, never touched.
+*.xlsx binary
+*.pdf  binary
+*.png  binary
+*.jpg  binary
+*.ods  binary

@@ -180,8 +180,7 @@ def main() -> int:
     ]
 
     def render(template: str, target: Path, **context) -> None:
-        target.write_text(environment.get_template(template).render(**context),
-                          encoding="utf-8")
+        paths.write_text(target, environment.get_template(template).render(**context))
         log.info(f"wrote {target.relative_to(paths.ROOT)}")
 
     render("index.html.j2", paths.DOCS / "index.html",
@@ -197,7 +196,7 @@ def main() -> int:
     # GitHub Pages runs Jekyll by default, which silently drops files and
     # directories whose names begin with an underscore. Nothing here starts with
     # one today, but the ontology documentation the CI generates does.
-    (paths.DOCS / ".nojekyll").write_text("", encoding="utf-8")
+    paths.write_text(paths.DOCS / ".nojekyll", "")
     log.info(f"wrote {(paths.DOCS / '.nojekyll').relative_to(paths.ROOT)}")
 
     log.section("Summary")

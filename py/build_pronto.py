@@ -90,8 +90,7 @@ def write_columns_json(config: dict) -> Path:
         "mark_value": "x",
     }
     target = paths.PRONTO / "columns.json"
-    target.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n",
-                      encoding="utf-8")
+    paths.write_text(target, json.dumps(payload, indent=2, ensure_ascii=False) + "\n")
     return target
 
 
@@ -113,13 +112,13 @@ def write_definitions(config: dict, definitions: dict) -> tuple[Path, Path]:
                 ])
 
     json_target = paths.PRONTO / "definitions.json"
-    json_target.write_text(json.dumps({
+    paths.write_text(json_target, json.dumps({
         group: [{
             "term": {"de": entry["label"]["de"], "en": entry["label"]["en"]},
             "definition": definitions.get(entry["slug"], {}),
         } for entry in entries]
         for group, entries in groups
-    }, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    }, indent=2, ensure_ascii=False) + "\n")
     return csv_target, json_target
 
 
@@ -261,7 +260,7 @@ def write_readme(config: dict, header: list[str], entries: list[dict]) -> Path:
         "",
     ]
     target = paths.PRONTO / "README.md"
-    target.write_text("\n".join(lines), encoding="utf-8")
+    paths.write_text(target, "\n".join(lines))
     return target
 
 
