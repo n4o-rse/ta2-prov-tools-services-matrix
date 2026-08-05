@@ -63,81 +63,11 @@ var minivowlresult={
  ],
  "links": [
   {
-   "source": 7,
-   "target": 8,
-   "valueTo": "type",
-   "propertyTo": "class",
-   "uriTo": "http://purl.org/dc/terms/type"
-  },
-  {
    "source": 0,
-   "target": 8,
-   "valueTo": "type",
+   "target": 10,
+   "valueTo": "isPartOf",
    "propertyTo": "class",
-   "uriTo": "http://purl.org/dc/terms/type"
-  },
-  {
-   "source": 7,
-   "target": 8,
-   "valueTo": "theme",
-   "propertyTo": "class",
-   "uriTo": "http://www.w3.org/ns/dcat#theme"
-  },
-  {
-   "source": 0,
-   "target": 8,
-   "valueTo": "theme",
-   "propertyTo": "class",
-   "uriTo": "http://www.w3.org/ns/dcat#theme"
-  },
-  {
-   "source": 10,
-   "target": 7,
-   "valueTo": "resource",
-   "propertyTo": "class",
-   "uriTo": "http://www.w3.org/ns/dcat#resource"
-  },
-  {
-   "source": 10,
-   "target": 0,
-   "valueTo": "resource",
-   "propertyTo": "class",
-   "uriTo": "http://www.w3.org/ns/dcat#resource"
-  },
-  {
-   "source": 7,
-   "target": 6,
-   "valueTo": "landingPage",
-   "propertyTo": "class",
-   "uriTo": "http://www.w3.org/ns/dcat#landingPage"
-  },
-  {
-   "source": 10,
-   "target": 6,
-   "valueTo": "landingPage",
-   "propertyTo": "class",
-   "uriTo": "http://www.w3.org/ns/dcat#landingPage"
-  },
-  {
-   "source": 0,
-   "target": 6,
-   "valueTo": "landingPage",
-   "propertyTo": "class",
-   "uriTo": "http://www.w3.org/ns/dcat#landingPage"
-  },
-  {
-   "source": 10,
-   "target": 7,
-   "valueTo": "dataset",
-   "propertyTo": "class",
-   "uriTo": "http://www.w3.org/ns/dcat#dataset"
-  },
-  {
-   "source": 10,
-   "target": 0,
-   "valueTo": "dataset",
-   "propertyTo": "class",
-   "uriTo": "http://www.w3.org/ns/dcat#dataset"
+   "uriTo": "http://purl.org/dc/terms/isPartOf"
   },
   {
    "source": 7,
@@ -147,11 +77,18 @@ var minivowlresult={
    "uriTo": "http://purl.org/dc/terms/isPartOf"
   },
   {
-   "source": 0,
-   "target": 10,
-   "valueTo": "isPartOf",
+   "source": 10,
+   "target": 0,
+   "valueTo": "resource",
    "propertyTo": "class",
-   "uriTo": "http://purl.org/dc/terms/isPartOf"
+   "uriTo": "http://www.w3.org/ns/dcat#resource"
+  },
+  {
+   "source": 10,
+   "target": 7,
+   "valueTo": "resource",
+   "propertyTo": "class",
+   "uriTo": "http://www.w3.org/ns/dcat#resource"
   },
   {
    "source": 8,
@@ -161,18 +98,74 @@ var minivowlresult={
    "uriTo": "http://www.w3.org/2004/02/skos/core#inScheme"
   },
   {
+   "source": 0,
+   "target": 8,
+   "valueTo": "type",
+   "propertyTo": "class",
+   "uriTo": "http://purl.org/dc/terms/type"
+  },
+  {
+   "source": 7,
+   "target": 8,
+   "valueTo": "type",
+   "propertyTo": "class",
+   "uriTo": "http://purl.org/dc/terms/type"
+  },
+  {
+   "source": 0,
+   "target": 6,
+   "valueTo": "landingPage",
+   "propertyTo": "class",
+   "uriTo": "http://www.w3.org/ns/dcat#landingPage"
+  },
+  {
+   "source": 10,
+   "target": 6,
+   "valueTo": "landingPage",
+   "propertyTo": "class",
+   "uriTo": "http://www.w3.org/ns/dcat#landingPage"
+  },
+  {
+   "source": 7,
+   "target": 6,
+   "valueTo": "landingPage",
+   "propertyTo": "class",
+   "uriTo": "http://www.w3.org/ns/dcat#landingPage"
+  },
+  {
+   "source": 10,
+   "target": 0,
+   "valueTo": "dataset",
+   "propertyTo": "class",
+   "uriTo": "http://www.w3.org/ns/dcat#dataset"
+  },
+  {
+   "source": 10,
+   "target": 7,
+   "valueTo": "dataset",
+   "propertyTo": "class",
+   "uriTo": "http://www.w3.org/ns/dcat#dataset"
+  },
+  {
+   "source": 0,
+   "target": 8,
+   "valueTo": "theme",
+   "propertyTo": "class",
+   "uriTo": "http://www.w3.org/ns/dcat#theme"
+  },
+  {
+   "source": 7,
+   "target": 8,
+   "valueTo": "theme",
+   "propertyTo": "class",
+   "uriTo": "http://www.w3.org/ns/dcat#theme"
+  },
+  {
    "source": 10,
    "target": 1,
    "valueTo": "creator",
    "propertyTo": "class",
    "uriTo": "http://purl.org/dc/terms/creator"
-  },
-  {
-   "source": 8,
-   "target": 8,
-   "valueTo": "broadMatch",
-   "propertyTo": "class",
-   "uriTo": "http://www.w3.org/2004/02/skos/core#broadMatch"
   },
   {
    "source": 9,
@@ -189,6 +182,20 @@ var minivowlresult={
    "uriTo": "http://purl.org/dc/terms/isReplacedBy"
   },
   {
+   "source": 10,
+   "target": 2,
+   "valueTo": "wasGeneratedBy",
+   "propertyTo": "class",
+   "uriTo": "http://www.w3.org/ns/prov#wasGeneratedBy"
+  },
+  {
+   "source": 8,
+   "target": 8,
+   "valueTo": "broadMatch",
+   "propertyTo": "class",
+   "uriTo": "http://www.w3.org/2004/02/skos/core#broadMatch"
+  },
+  {
    "source": 2,
    "target": 6,
    "valueTo": "wasAssociatedWith",
@@ -197,10 +204,10 @@ var minivowlresult={
   },
   {
    "source": 10,
-   "target": 2,
-   "valueTo": "wasGeneratedBy",
+   "target": 5,
+   "valueTo": "publisher",
    "propertyTo": "class",
-   "uriTo": "http://www.w3.org/ns/prov#wasGeneratedBy"
+   "uriTo": "http://purl.org/dc/terms/publisher"
   },
   {
    "source": 2,
@@ -215,13 +222,6 @@ var minivowlresult={
    "valueTo": "contactPoint",
    "propertyTo": "class",
    "uriTo": "http://www.w3.org/ns/dcat#contactPoint"
-  },
-  {
-   "source": 10,
-   "target": 5,
-   "valueTo": "publisher",
-   "propertyTo": "class",
-   "uriTo": "http://purl.org/dc/terms/publisher"
   }
  ]
 }

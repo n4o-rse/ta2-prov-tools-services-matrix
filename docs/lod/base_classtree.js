@@ -1988,9 +1988,6 @@ var tree={
         "text": "Resource (dcat:Resource) [277]",
         "data": {
           "to": {
-            "http://purl.org/dc/terms/description": {
-              "instancecount": 2
-            },
             "http://purl.org/dc/terms/identifier": {
               "instancecount": 1
             },
@@ -1998,64 +1995,55 @@ var tree={
               "instancecount": 1,
               "http://www.w3.org/ns/dcat#Catalog": 1
             },
-            "http://purl.org/dc/terms/license": {
-              "instancecount": 1
-            },
             "http://purl.org/dc/terms/title": {
               "instancecount": 1
             },
-            "http://purl.org/dc/terms/type": {
-              "instancecount": 1,
-              "http://www.w3.org/2004/02/skos/core#Concept": 1
-            },
             "http://rdfs.org/ns/void#inDataset": {
               "instancecount": 1,
-              "http://www.w3.org/ns/adms#Asset": 1,
-              "http://rdfs.org/ns/void#Dataset": 1
+              "http://rdfs.org/ns/void#Dataset": 1,
+              "http://www.w3.org/ns/adms#Asset": 1
             },
             "http://www.w3.org/1999/02/22-rdf-syntax-ns#type": {
               "instancecount": 1
             },
-            "http://www.w3.org/2000/01/rdf-schema#label": {
+            "http://www.w3.org/2000/01/rdf-schema#comment": {
+              "instancecount": 1
+            },
+            "http://www.w3.org/2002/07/owl#deprecated": {
+              "instancecount": 1
+            },
+            "http://www.w3.org/ns/adms#status": {
               "instancecount": 1
             },
             "http://www.w3.org/ns/dcat#landingPage": {
               "instancecount": 1
-            },
-            "http://www.w3.org/ns/dcat#theme": {
-              "instancecount": 7,
-              "http://www.w3.org/2004/02/skos/core#Concept": 7
             }
           },
           "from": {
             "http://www.w3.org/2000/01/rdf-schema#member": {
               "instancecount": 0,
               "http://www.w3.org/2004/02/skos/core#Collection": 1
-            },
-            "http://www.w3.org/ns/dcat#resource": {
-              "instancecount": 0,
-              "http://www.w3.org/ns/dcat#Catalog": 1
             }
           }
         },
-        "instancecount": 18
+        "instancecount": 9
       },
       {
-        "id": "https://w3id.org/n4o-metadata/prov-matrix/nonns_0000-0002-3246-3531.html",
+        "id": "https://orcid.org/0000-0002-3246-3531",
         "parent": "http://xmlns.com/foaf/0.1/Person",
         "type": "instance",
         "text": "0000-0002-3246-3531 (0000-0002-3246-3531)",
         "data": {}
       },
       {
-        "id": "https://w3id.org/n4o-metadata/prov-matrix/nonns_0000-0003-1349-2131.html",
+        "id": "https://orcid.org/0000-0003-1349-2131",
         "parent": "http://xmlns.com/foaf/0.1/Person",
         "type": "instance",
         "text": "0000-0003-1349-2131 (0000-0003-1349-2131)",
         "data": {}
       },
       {
-        "id": "https://w3id.org/n4o-metadata/prov-matrix/nonns_0009-0007-8926-5388.html",
+        "id": "https://orcid.org/0009-0007-8926-5388",
         "parent": "http://xmlns.com/foaf/0.1/Person",
         "type": "instance",
         "text": "0009-0007-8926-5388 (0009-0007-8926-5388)",
@@ -2118,16 +2106,16 @@ var tree={
         "data": {}
       },
       {
-        "id": "https://w3id.org/n4o-metadata/prov-matrix/nonns_Person.html",
+        "id": "http://xmlns.com/foaf/0.1/Person",
         "parent": "#",
         "type": "class",
-        "text": "Person (foaf:Person)",
+        "text": "Person (foaf:Person) [11]",
         "data": {
           "to": {
             "http://rdfs.org/ns/void#inDataset": {
               "instancecount": 1,
-              "http://www.w3.org/ns/adms#Asset": 1,
-              "http://rdfs.org/ns/void#Dataset": 1
+              "http://rdfs.org/ns/void#Dataset": 1,
+              "http://www.w3.org/ns/adms#Asset": 1
             },
             "http://www.w3.org/1999/02/22-rdf-syntax-ns#type": {
               "instancecount": 1
@@ -2171,8 +2159,8 @@ var tree={
           "to": {
             "http://rdfs.org/ns/void#inDataset": {
               "instancecount": 1,
-              "http://www.w3.org/ns/adms#Asset": 1,
-              "http://rdfs.org/ns/void#Dataset": 1
+              "http://rdfs.org/ns/void#Dataset": 1,
+              "http://www.w3.org/ns/adms#Asset": 1
             },
             "http://www.w3.org/1999/02/22-rdf-syntax-ns#type": {
               "instancecount": 1
@@ -2221,8 +2209,8 @@ var tree={
           "to": {
             "http://rdfs.org/ns/void#inDataset": {
               "instancecount": 1,
-              "http://www.w3.org/ns/adms#Asset": 1,
-              "http://rdfs.org/ns/void#Dataset": 1
+              "http://rdfs.org/ns/void#Dataset": 1,
+              "http://www.w3.org/ns/adms#Asset": 1
             },
             "http://www.w3.org/1999/02/22-rdf-syntax-ns#type": {
               "instancecount": 1
@@ -2266,8 +2254,8 @@ var tree={
             },
             "http://rdfs.org/ns/void#inDataset": {
               "instancecount": 1,
-              "http://www.w3.org/ns/adms#Asset": 1,
-              "http://rdfs.org/ns/void#Dataset": 1
+              "http://rdfs.org/ns/void#Dataset": 1,
+              "http://www.w3.org/ns/adms#Asset": 1
             },
             "http://www.w3.org/1999/02/22-rdf-syntax-ns#type": {
               "instancecount": 1
@@ -2290,7 +2278,7 @@ var tree={
         "instancecount": 4
       },
       {
-        "id": "https://w3id.org/n4o-metadata/prov-matrix/nonns_www.nfdi4objects.net.html",
+        "id": "https://www.nfdi4objects.net/",
         "parent": "http://xmlns.com/foaf/0.1/Organization",
         "type": "instance",
         "text": "www.nfdi4objects.net (www.nfdi4objects.net)",
@@ -2304,7 +2292,7 @@ var tree={
         "data": {}
       },
       {
-        "id": "https://w3id.org/n4o-metadata/prov-matrix/nonns_ta2-prov-tools-services-matrix.html",
+        "id": "https://github.com/n4o-rse/ta2-prov-tools-services-matrix/",
         "parent": "http://www.w3.org/ns/prov#SoftwareAgent",
         "type": "instance",
         "text": "ta2-prov-tools-services-matrix (ta2-prov-tools-services-matrix)",
@@ -3566,13 +3554,13 @@ var tree={
               "instancecount": 1
             },
             "http://purl.org/dc/terms/type": {
-              "instancecount": 2,
-              "http://www.w3.org/2004/02/skos/core#Concept": 2
+              "instancecount": 1,
+              "http://www.w3.org/2004/02/skos/core#Concept": 1
             },
             "http://rdfs.org/ns/void#inDataset": {
               "instancecount": 1,
-              "http://www.w3.org/ns/adms#Asset": 1,
-              "http://rdfs.org/ns/void#Dataset": 1
+              "http://rdfs.org/ns/void#Dataset": 1,
+              "http://www.w3.org/ns/adms#Asset": 1
             },
             "http://www.w3.org/1999/02/22-rdf-syntax-ns#type": {
               "instancecount": 2
@@ -3584,8 +3572,8 @@ var tree={
               "instancecount": 1
             },
             "http://www.w3.org/ns/dcat#theme": {
-              "instancecount": 7,
-              "http://www.w3.org/2004/02/skos/core#Concept": 7
+              "instancecount": 1,
+              "http://www.w3.org/2004/02/skos/core#Concept": 1
             }
           },
           "from": {
@@ -3603,7 +3591,7 @@ var tree={
             }
           }
         },
-        "instancecount": 20
+        "instancecount": 13
       },
       {
         "id": "https://w3id.org/n4o-metadata/prov-matrix/term/X5NJES",
@@ -3613,108 +3601,108 @@ var tree={
         "data": {}
       },
       {
-        "id": "https://w3id.org/n4o-metadata/prov-matrix/nonns_Q1172480.html",
+        "id": "http://www.wikidata.org/entity/Q1172480",
         "parent": "http://www.w3.org/2004/02/skos/core#Concept",
         "type": "instance",
-        "text": "Datenmodelle (wde:Q1172480)",
+        "text": "Q1172480 (wde:Q1172480)",
         "data": {}
       },
       {
-        "id": "https://w3id.org/n4o-metadata/prov-matrix/nonns_Q122900864.html",
+        "id": "http://www.wikidata.org/entity/Q122900864",
         "parent": "http://www.w3.org/2004/02/skos/core#Concept",
         "type": "instance",
-        "text": "Datenmanagement-Systeme (wde:Q122900864)",
+        "text": "Q122900864 (wde:Q122900864)",
         "data": {}
       },
       {
-        "id": "https://w3id.org/n4o-metadata/prov-matrix/nonns_Q9465.html",
+        "id": "http://www.wikidata.org/entity/Q9465",
         "parent": "http://www.w3.org/2004/02/skos/core#Concept",
         "type": "instance",
-        "text": "Ethik (wde:Q9465)",
+        "text": "Q9465 (wde:Q9465)",
         "data": {}
       },
       {
-        "id": "https://w3id.org/n4o-metadata/prov-matrix/nonns_Q107894005.html",
+        "id": "http://www.wikidata.org/entity/Q107894005",
         "parent": "http://www.w3.org/2004/02/skos/core#Concept",
         "type": "instance",
-        "text": "Tools (wde:Q107894005)",
+        "text": "Q107894005 (wde:Q107894005)",
         "data": {}
       },
       {
-        "id": "https://w3id.org/n4o-metadata/prov-matrix/nonns_Q135493107.html",
+        "id": "http://www.wikidata.org/entity/Q135493107",
         "parent": "http://www.w3.org/2004/02/skos/core#Concept",
         "type": "instance",
-        "text": "Netzwerke und Services (wde:Q135493107)",
+        "text": "Q135493107 (wde:Q135493107)",
         "data": {}
       },
       {
-        "id": "https://w3id.org/n4o-metadata/prov-matrix/nonns_Q1725664.html",
+        "id": "http://www.wikidata.org/entity/Q1725664",
         "parent": "http://www.w3.org/2004/02/skos/core#Concept",
         "type": "instance",
-        "text": "Terminologien (wde:Q1725664)",
+        "text": "Q1725664 (wde:Q1725664)",
         "data": {}
       },
       {
-        "id": "https://w3id.org/n4o-metadata/prov-matrix/nonns_Q17637604.html",
+        "id": "http://www.wikidata.org/entity/Q17637604",
         "parent": "http://www.w3.org/2004/02/skos/core#Concept",
         "type": "instance",
-        "text": "Empfehlungen (wde:Q17637604)",
+        "text": "Q17637604 (wde:Q17637604)",
         "data": {}
       },
       {
-        "id": "https://w3id.org/n4o-metadata/prov-matrix/nonns_Q7991.html",
+        "id": "http://www.wikidata.org/entity/Q7991",
         "parent": "http://www.w3.org/2004/02/skos/core#Concept",
         "type": "instance",
-        "text": "Naturkunde / Naturwissenschaft (wde:Q7991)",
+        "text": "Q7991 (wde:Q7991)",
         "data": {}
       },
       {
-        "id": "https://w3id.org/n4o-metadata/prov-matrix/nonns_Q105525662.html",
+        "id": "http://www.wikidata.org/entity/Q105525662",
         "parent": "http://www.w3.org/2004/02/skos/core#Concept",
         "type": "instance",
-        "text": "Human Remains (wde:Q105525662)",
+        "text": "Q105525662 (wde:Q105525662)",
         "data": {}
       },
       {
-        "id": "https://w3id.org/n4o-metadata/prov-matrix/nonns_Q135493179.html",
+        "id": "http://www.wikidata.org/entity/Q135493179",
         "parent": "http://www.w3.org/2004/02/skos/core#Concept",
         "type": "instance",
-        "text": "Kulturgutentziehungen in SBZ und DDR (wde:Q135493179)",
+        "text": "Q135493179 (wde:Q135493179)",
         "data": {}
       },
       {
-        "id": "https://w3id.org/n4o-metadata/prov-matrix/nonns_Q135493181.html",
+        "id": "http://www.wikidata.org/entity/Q135493181",
         "parent": "http://www.w3.org/2004/02/skos/core#Concept",
         "type": "instance",
-        "text": "Kriegsbedingt verlagertes Kulturgut (wde:Q135493181)",
+        "text": "Q135493181 (wde:Q135493181)",
         "data": {}
       },
       {
-        "id": "https://w3id.org/n4o-metadata/prov-matrix/nonns_Q135493136.html",
+        "id": "http://www.wikidata.org/entity/Q135493136",
         "parent": "http://www.w3.org/2004/02/skos/core#Concept",
         "type": "instance",
-        "text": "Recherche und Ressourcen (wde:Q135493136)",
+        "text": "Q135493136 (wde:Q135493136)",
         "data": {}
       },
       {
-        "id": "https://w3id.org/n4o-metadata/prov-matrix/nonns_Q135493162.html",
+        "id": "http://www.wikidata.org/entity/Q135493162",
         "parent": "http://www.w3.org/2004/02/skos/core#Concept",
         "type": "instance",
-        "text": "Secret / Sacred Objects (wde:Q135493162)",
+        "text": "Q135493162 (wde:Q135493162)",
         "data": {}
       },
       {
-        "id": "https://w3id.org/n4o-metadata/prov-matrix/nonns_Q135493176.html",
+        "id": "http://www.wikidata.org/entity/Q135493176",
         "parent": "http://www.w3.org/2004/02/skos/core#Concept",
         "type": "instance",
-        "text": "Kultur- und Sammlungsgut aus kolonialen Kontexten (wde:Q135493176)",
+        "text": "Q135493176 (wde:Q135493176)",
         "data": {}
       },
       {
-        "id": "https://w3id.org/n4o-metadata/prov-matrix/nonns_Q135493175.html",
+        "id": "http://www.wikidata.org/entity/Q135493175",
         "parent": "http://www.w3.org/2004/02/skos/core#Concept",
         "type": "instance",
-        "text": "NS-verfolgungsbedingt entzogenes Kulturgut (wde:Q135493175)",
+        "text": "Q135493175 (wde:Q135493175)",
         "data": {}
       },
       {
@@ -3730,8 +3718,8 @@ var tree={
             },
             "http://rdfs.org/ns/void#inDataset": {
               "instancecount": 1,
-              "http://www.w3.org/ns/adms#Asset": 1,
-              "http://rdfs.org/ns/void#Dataset": 1
+              "http://rdfs.org/ns/void#Dataset": 1,
+              "http://www.w3.org/ns/adms#Asset": 1
             },
             "http://www.w3.org/1999/02/22-rdf-syntax-ns#type": {
               "instancecount": 1
@@ -3782,8 +3770,8 @@ var tree={
             },
             "http://rdfs.org/ns/void#inDataset": {
               "instancecount": 1,
-              "http://www.w3.org/ns/adms#Asset": 1,
-              "http://rdfs.org/ns/void#Dataset": 1
+              "http://rdfs.org/ns/void#Dataset": 1,
+              "http://www.w3.org/ns/adms#Asset": 1
             },
             "http://www.w3.org/1999/02/22-rdf-syntax-ns#type": {
               "instancecount": 1
@@ -3830,26 +3818,97 @@ var tree={
         "text": "Catalog (dcat:Catalog) [2]",
         "data": {
           "to": {
+            "http://purl.org/dc/terms/creator": {
+              "instancecount": 11,
+              "http://xmlns.com/foaf/0.1/Person": 11
+            },
+            "http://purl.org/dc/terms/description": {
+              "instancecount": 2
+            },
+            "http://purl.org/dc/terms/isVersionOf": {
+              "instancecount": 1
+            },
+            "http://purl.org/dc/terms/issued": {
+              "instancecount": 1
+            },
+            "http://purl.org/dc/terms/language": {
+              "instancecount": 2
+            },
+            "http://purl.org/dc/terms/license": {
+              "instancecount": 1
+            },
+            "http://purl.org/dc/terms/modified": {
+              "instancecount": 1
+            },
+            "http://purl.org/dc/terms/provenance": {
+              "instancecount": 2
+            },
+            "http://purl.org/dc/terms/publisher": {
+              "instancecount": 1,
+              "http://xmlns.com/foaf/0.1/Organization": 1
+            },
+            "http://purl.org/dc/terms/replaces": {
+              "instancecount": 1
+            },
+            "http://purl.org/dc/terms/rights": {
+              "instancecount": 1
+            },
+            "http://purl.org/dc/terms/title": {
+              "instancecount": 2
+            },
             "http://rdfs.org/ns/void#inDataset": {
               "instancecount": 1,
-              "http://www.w3.org/ns/adms#Asset": 1,
-              "http://rdfs.org/ns/void#Dataset": 1
+              "http://rdfs.org/ns/void#Dataset": 1,
+              "http://www.w3.org/ns/adms#Asset": 1
             },
             "http://www.w3.org/1999/02/22-rdf-syntax-ns#type": {
               "instancecount": 1
             },
-            "http://www.w3.org/2000/01/rdf-schema#label": {
-              "instancecount": 1
+            "http://www.w3.org/ns/dcat#contactPoint": {
+              "instancecount": 1,
+              "http://www.w3.org/2006/vcard/ns#Kind": 1
             },
             "http://www.w3.org/ns/dcat#dataset": {
               "instancecount": 175,
               "http://www.w3.org/ns/dcat#Dataset": 175,
               "http://www.w3.org/ns/dcat#Resource": 175
+            },
+            "http://www.w3.org/ns/dcat#keyword": {
+              "instancecount": 6
+            },
+            "http://www.w3.org/ns/dcat#landingPage": {
+              "instancecount": 1,
+              "http://www.w3.org/ns/prov#SoftwareAgent": 1
+            },
+            "http://www.w3.org/ns/dcat#resource": {
+              "instancecount": 275,
+              "http://www.w3.org/ns/dcat#Dataset": 175,
+              "http://www.w3.org/ns/dcat#Resource": 275
+            },
+            "http://www.w3.org/ns/dcat#version": {
+              "instancecount": 1
+            },
+            "http://www.w3.org/ns/prov#wasGeneratedBy": {
+              "instancecount": 1,
+              "http://www.w3.org/ns/prov#Activity": 1
+            },
+            "http://www.w3.org/ns/prov#wasRevisionOf": {
+              "instancecount": 1
             }
           },
-          "from": {}
+          "from": {
+            "http://purl.org/dc/terms/isPartOf": {
+              "instancecount": 0,
+              "http://www.w3.org/ns/dcat#Resource": 277,
+              "http://www.w3.org/ns/dcat#Dataset": 175
+            },
+            "http://www.w3.org/2000/01/rdf-schema#member": {
+              "instancecount": 0,
+              "http://www.w3.org/2004/02/skos/core#Collection": 1
+            }
+          }
         },
-        "instancecount": 179
+        "instancecount": 490
       },
       {
         "id": "http://www.w3.org/2004/02/skos/core#Collection",
@@ -3860,8 +3919,8 @@ var tree={
           "to": {
             "http://rdfs.org/ns/void#inDataset": {
               "instancecount": 1,
-              "http://www.w3.org/ns/adms#Asset": 1,
-              "http://rdfs.org/ns/void#Dataset": 1
+              "http://rdfs.org/ns/void#Dataset": 1,
+              "http://www.w3.org/ns/adms#Asset": 1
             },
             "http://www.w3.org/1999/02/22-rdf-syntax-ns#type": {
               "instancecount": 1
@@ -3870,13 +3929,13 @@ var tree={
               "instancecount": 1
             },
             "http://www.w3.org/2000/01/rdf-schema#member": {
-              "instancecount": 2,
-              "http://www.w3.org/2004/02/skos/core#ConceptScheme": 2
+              "instancecount": 1,
+              "http://www.w3.org/ns/prov#Activity": 1
             }
           },
           "from": {}
         },
-        "instancecount": 6
+        "instancecount": 5
       },
       {
         "id": "https://w3id.org/n4o-metadata/prov-matrix/Resource_collection",
@@ -3943,8 +4002,8 @@ var tree={
           "to": {
             "http://rdfs.org/ns/void#inDataset": {
               "instancecount": 1,
-              "http://www.w3.org/ns/adms#Asset": 1,
-              "http://rdfs.org/ns/void#Dataset": 1
+              "http://rdfs.org/ns/void#Dataset": 1,
+              "http://www.w3.org/ns/adms#Asset": 1
             },
             "http://www.w3.org/1999/02/22-rdf-syntax-ns#type": {
               "instancecount": 1
