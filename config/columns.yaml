@@ -255,6 +255,21 @@ identifiers:
   reassign_nonconforming: true
   registry: data/id_registry.csv
 
+  # Provisional handles: what the editorial team writes into the ID cell of a
+  # new row. The pipeline replaces them with a real code and remembers the
+  # mapping, so the handle keeps identifying the row until the code has been
+  # pasted back — and the row's identity no longer depends on its title or URL,
+  # which is the one thing that does change between versions.
+  #
+  # The pattern deliberately cannot match a real code (six characters, leading
+  # letter): a handle that ever reaches the output is therefore recognisable
+  # rather than indistinguishable from a genuine identifier.
+  #
+  # Convention: 2000-series for entries added in version 2, 3000-series for
+  # version 3, and so on. Numbers are never reused across versions.
+  provisional_pattern: "^([0-9]{3,6}|[vV][0-9]+[-_][0-9]+|NEU-?[0-9]+)$"
+  provisional_series: 3000        # what to suggest for the next new row
+
 # ---------------------------------------------------------------------------
 # Cleaning rules. The build never edits the workbook; it normalises on read and
 # reports every normalisation it applied, so the editorial team can decide

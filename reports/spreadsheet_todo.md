@@ -4,6 +4,10 @@ Automatisch erzeugt von `py/build_data.py`. Die Pipeline ändert das
 Tabellenblatt nie selbst — alles hier ist ein Vorschlag an die
 Redaktion. Nichts davon blockiert den Build.
 
+## IDs ins Sheet übertragen
+
+Bequemer als einzeln: `reports/id_column.csv` enthält die komplette Spalte in Zeilenreihenfolge. Zelle A2 des Blatts **Matrix V2** anklicken und die 276 Werte in einem Rutsch einfügen.
+
 ## Definitionen ergänzen
 
 - Blatt **Definitionen**: Zeile für **Terminologien** fehlt vollständig. Benötigt werden `Spaltenüberschrift` = `Terminologien`, `Colum Titel` = `Terminologies`, `Definition_de`, `Definition_en`, `Feldtyp` = `Boolean`.
@@ -30,8 +34,4 @@ Redaktion. Nichts davon blockiert den Build.
 
 - 26 URL-Zellen haben führende oder folgende Leerzeichen. Die Pipeline entfernt sie, sauberer wäre es im Sheet (Details in `reports/build.log`).
 - 35 Markierungen sind ein großes **X** statt **x**. Wird toleriert, aber uneinheitlich.
-
-## Aufräumen
-
-- Blatt **Kopie von Definitionen** löschen — es ist eine Altkopie und wird von der Pipeline ignoriert.
 

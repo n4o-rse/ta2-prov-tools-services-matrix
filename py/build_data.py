@@ -41,6 +41,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 import openpyxl
+import re
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -49,6 +50,9 @@ import n4o_paths as paths  # noqa: E402
 
 # The frozen v1 data, used for the version diff. Read-only, never rebuilt.
 V1_CSV = paths.V1 / "dist" / "Matrix_v1.csv"
+
+# Set once per run, so the paste instructions can name the sheet.
+config_sheet_name = "Matrix"
 
 
 # ---------------------------------------------------------------------------
@@ -141,6 +145,21 @@ def clean(value, config: dict) -> str:
     return text
 
 
+def header_key(text: str) -> str:
+    """A comparison key for a column header.
+
+    The spreadsheet writes the same term differently on different sheets, and a
+    correction in one of them must not break the build: "Secret / Sacred
+    Objects" and "Secret/Sacred Objects" are the same column. Spacing around
+    separators is therefore ignored when matching, while the configured spelling
+    remains the one that is published.
+    """
+    text = " ".join(str(text).split())
+    for separator in ("/", "-", "\u2013"):
+        text = separator.join(part.strip() for part in text.split(separator))
+    return text.casefold()
+
+
 def match_key(label: str, url: str) -> str:
     """A content key for a row whose ID cell is still empty.
 
@@ -176,16 +195,22 @@ def read_workbook(config: dict, log: Log) -> tuple[list[dict], dict]:
     log.info(f"matrix  {sheet_name!r}: {len(rows) - 1} rows, {len(headers)} columns")
 
     # --- map headers to slugs -------------------------------------------
-    expected: dict[str, tuple[str, str]] = {}   # header -> (kind, slug)
+    expected: dict[str, str] = {}               # header key -> configured header
     for field in config["fields"]:
-        expected[field["xlsx"]] = ("field", field["slug"])
+        expected[header_key(field["xlsx"])] = field["xlsx"]
     for kind in ("types", "contexts"):
         for entry in active_terms(config, kind):
-            expected[entry["xlsx"]] = (kind, entry["slug"])
+            # Either spelling in the workbook maps to the same column.
+            for spelling in (entry["xlsx"], entry.get("xlsx_definitions")):
+                if spelling:
+                    expected[header_key(spelling)] = entry["xlsx"]
 
     log.section("Column model")
-    unknown = [header for header in headers if header not in expected]
-    missing = [header for header in expected if header not in headers]
+    seen = {header_key(header): header for header in headers}
+    unknown = [header for key, header in seen.items() if key not in expected]
+    missing = [name for key, name in expected.items()
+               if key not in seen and name not in
+               {expected[k] for k in seen if k in expected}]
     for header in unknown:
         log.issue("ERROR", "unknown-column",
                   f"column {header!r} is in the workbook but not in columns.yaml")
@@ -195,7 +220,13 @@ def read_workbook(config: dict, log: Log) -> tuple[list[dict], dict]:
     if not unknown and not missing:
         log.info(f"all {len(headers)} columns matched columns.yaml")
 
-    index_of = {header: position for position, header in enumerate(headers)}
+    # Position by configured header, so the rest of the step never has to know
+    # which of the accepted spellings the workbook happened to use.
+    index_of = {}
+    for position, header in enumerate(headers):
+        name = expected.get(header_key(header))
+        if name:
+            index_of[name] = position
 
     # --- read the data rows ---------------------------------------------
     log.section("Rows")
@@ -224,6 +255,10 @@ def read_workbook(config: dict, log: Log) -> tuple[list[dict], dict]:
                           f"row {row_number}: {field['slug']} is empty "
                           f"({record['label'][:40] or 'no label'})")
 
+        # What the workbook itself carries, kept so the report can list every
+        # identifier that still has to be pasted back into the sheet — not only
+        # the ones minted in this run.
+        record["_sheet_id"] = record["id"]
         record["_raw_id"] = record["id"]
         record["_key"] = match_key(record["label"], record["url"])
 
@@ -271,7 +306,8 @@ def read_workbook(config: dict, log: Log) -> tuple[list[dict], dict]:
 # ---------------------------------------------------------------------------
 # The definitions sheet
 # ---------------------------------------------------------------------------
-def read_definitions(config: dict, log: Log) -> dict[str, dict]:
+def read_definitions(config: dict, log: Log,
+                     matrix_headers: list[str] | None = None) -> dict[str, dict]:
     """Read the per-term definitions, matched to the slugs of columns.yaml.
 
     Returns ``slug -> {de, en}``. Terms with no row on the definitions sheet are
@@ -321,19 +357,33 @@ def read_definitions(config: dict, log: Log) -> dict[str, dict]:
              f"{len(active_terms(config, 'types')) + len(active_terms(config, 'contexts'))} "
              f"terms have a definition")
 
-    # Headers that disagree between the two sheets: harmless for the build
-    # because the slug is the key, but worth straightening out once.
-    for kind in ("types", "contexts"):
-        for entry in active_terms(config, kind):
-            other = entry.get("xlsx_definitions")
-            if other and other != entry["xlsx"]:
-                log.issue("WARN", "header-drift",
-                          f"{entry['slug']}: matrix says {entry['xlsx']!r}, "
-                          f"definitions say {other!r}")
-                log.task("Schreibweisen vereinheitlichen",
-                         f"`{other}` (Definitionen) und `{entry['xlsx']}` "
-                         f"(Matrix) meinen denselben Begriff. Verbindlich ist "
-                         f"**{entry['label']['de']}**.")
+    # Headers that disagree between the two sheets: harmless for the build,
+    # because the slug is the key and the matching ignores spacing, but worth
+    # straightening out once. Compared against what the sheets actually contain
+    # rather than against the configuration — otherwise the report keeps naming
+    # a spelling the editorial team has already corrected.
+    if matrix_headers is not None:
+        in_matrix = {header_key(header): header for header in matrix_headers}
+        for kind in ("types", "contexts"):
+            for entry in active_terms(config, kind):
+                here = in_matrix.get(header_key(entry["xlsx"]))
+                # The definitions sheet may also use a genuinely different
+                # wording (singular vs plural), which spacing-insensitive
+                # matching cannot bridge, so the configured alternative counts
+                # as a candidate too.
+                candidates = {header_key(entry["xlsx"])}
+                if entry.get("xlsx_definitions"):
+                    candidates.add(header_key(entry["xlsx_definitions"]))
+                there = next((name for name in by_header
+                              if header_key(name) in candidates), None)
+                if here and there and here != there:
+                    log.issue("WARN", "header-drift",
+                              f"{entry['slug']}: matrix says {here!r}, "
+                              f"definitions say {there!r}")
+                    log.task("Schreibweisen vereinheitlichen",
+                             f"`{there}` (Definitionen) und `{here}` (Matrix) "
+                             f"meinen denselben Begriff. Verbindlich ist "
+                             f"**{entry['label']['de']}**.")
     return definitions
 
 
@@ -402,6 +452,7 @@ def assign_identifiers(records: list[dict], config: dict,
     log.section("Identifiers")
     registry = load_registry()
     policy = config["identifiers"]
+    provisional = re.compile(policy.get("provisional_pattern", r"^$"))
 
     reserved = set(registry)
     reserved |= {r["_raw_id"] for r in records if identifiers.is_pool_id(r["_raw_id"])}
@@ -412,13 +463,37 @@ def assign_identifiers(records: list[dict], config: dict,
                  for row in registry.values() if row.get("legacy_id")}
     by_key = {row["match_key"]: row["id"]
               for row in registry.values() if row.get("match_key")}
+    # Fallbacks for the window between issuing a code and pasting it into the
+    # sheet: during it the row is recognised by its content, so correcting a
+    # title or a URL would otherwise look like a brand-new entry and draw a
+    # second code. Label and URL are each unique enough on their own to bridge
+    # a correction to the other one.
+    by_label = {row["label"]: row["id"] for row in registry.values()
+                if row["label"] and row["status"] == "active"}
+    by_url = {row["url"]: row["id"] for row in registry.values()
+              if row["url"] and row["status"] == "active"}
 
     conforming = [r for r in records if identifiers.is_pool_id(r["_raw_id"])]
     log.info(f"{len(conforming)} of {len(records)} rows arrived with a pool ID")
 
     empty = [r for r in records if not r["_raw_id"]]
+    # A provisional handle is a deliberate placeholder from the spreadsheet and
+    # is treated as an identity, not as a mistake; anything else that is not a
+    # pool code came from somewhere unknown and is reported as such.
+    handles = [r for r in records
+               if r["_raw_id"] and not identifiers.is_pool_id(r["_raw_id"])
+               and provisional.match(r["_raw_id"])]
     foreign = [r for r in records
-               if r["_raw_id"] and not identifiers.is_pool_id(r["_raw_id"])]
+               if r["_raw_id"] and not identifiers.is_pool_id(r["_raw_id"])
+               and not provisional.match(r["_raw_id"])]
+    if handles:
+        log.info(f"{len(handles)} row(s) carry a provisional handle from the "
+                 f"spreadsheet")
+        for code, count in Counter(r["_raw_id"] for r in handles).items():
+            if count > 1:
+                log.issue("ERROR", "duplicate-handle",
+                          f"provisional handle {code} used on {count} rows — "
+                          f"each new row needs its own")
 
     def adopt(record: dict, code: str, previous: str) -> None:
         if previous:
@@ -428,14 +503,27 @@ def assign_identifiers(records: list[dict], config: dict,
 
     # --- case 2: known from a previous run -------------------------------
     resolved = 0
+    for record in list(handles):
+        code = by_legacy.get(record["_raw_id"])
+        if code:
+            adopt(record, code, record["_raw_id"])
+            handles.remove(record)
+            resolved += 1
     for record in list(foreign):
-        if record["_raw_id"] in by_legacy:
-            adopt(record, by_legacy[record["_raw_id"]], record["_raw_id"])
+        code = (by_legacy.get(record["_raw_id"])
+                or by_key.get(record["_key"])
+                or by_label.get(record["label"])
+                or by_url.get(record["url"]))
+        if code:
+            adopt(record, code, record["_raw_id"])
             foreign.remove(record)
             resolved += 1
     for record in list(empty):
-        if record["_key"] in by_key:
-            adopt(record, by_key[record["_key"]], "")
+        code = (by_key.get(record["_key"])
+                or by_label.get(record["label"])
+                or by_url.get(record["url"]))
+        if code and code not in {r["_raw_id"] for r in records if r["_raw_id"]}:
+            adopt(record, code, "")
             empty.remove(record)
             resolved += 1
     if resolved:
@@ -464,6 +552,15 @@ def assign_identifiers(records: list[dict], config: dict,
                       "reassign_nonconforming is false, so these IDs are used "
                       "as they are; the pool no longer describes the series")
 
+    if handles:
+        for record, code in zip(handles,
+                                identifiers.next_free(reserved, len(handles))):
+            previous = record["_raw_id"]
+            adopt(record, code, previous)
+            issued.append((record, previous))
+            log.info(f"issued {code} (pool #{identifiers.position_of(code)}) "
+                     f"for handle {previous} — {record['label'][:44]}")
+
     if empty:
         if not policy.get("mint_for_empty"):
             for record in empty:
@@ -483,19 +580,45 @@ def assign_identifiers(records: list[dict], config: dict,
     for code, count in Counter(r["id"] for r in records).items():
         if count > 1:
             log.issue("ERROR", "duplicate-id", f"ID {code} used {count} times")
+    for record in records:
+        # Belt and braces: nothing downstream may ever mint a URI from a
+        # placeholder, so this is an error rather than a warning even though the
+        # branches above should make it unreachable.
+        if not identifiers.is_pool_id(record["id"]):
+            log.issue("ERROR", "unresolved-id",
+                      f"row {record['_row']} still carries {record['id']!r}, "
+                      f"which is not a project code")
 
-    if issued:
+    # Everything whose identifier is not yet in the spreadsheet, whether it was
+    # minted just now or in an earlier run. Listing only the freshly minted ones
+    # meant the list was empty on every rebuild, i.e. exactly when somebody sat
+    # down to do the pasting.
+    pending = [r for r in records if r["id"] != r["_sheet_id"]]
+    if pending:
         log.task("IDs ins Sheet übertragen",
-                 f"Die Pipeline hat {len(issued)} ID(s) vergeben. Sie stehen "
-                 f"unten und in `data/id_registry.csv`; bitte in die Spalte "
-                 f"**ID** des Blatts "
-                 f"**{config['source']['sheets']['matrix']}** eintragen. "
-                 f"Bis dahin erkennt der Build die Zeilen über Bezeichnung + "
-                 f"URL wieder und vergibt keine neuen Codes.")
-        for record, previous in sorted(issued, key=lambda item: item[0]["_row"]):
-            was = f" (bisher `{previous}`)" if previous else ""
+                 f"{len(pending)} Zeile(n) tragen im Sheet noch nicht ihre "
+                 f"endgültige ID. Bitte in die Spalte **ID** des Blatts "
+                 f"**{config['source']['sheets']['matrix']}** eintragen "
+                 f"(auch in `data/id_registry.csv` nachschlagbar).")
+        with_handle = [r for r in pending if r["_sheet_id"]]
+        if with_handle:
+            log.task("IDs ins Sheet übertragen",
+                     "Die Zuordnung hängt am Platzhalter in der ID-Zelle und "
+                     "bleibt erhalten, egal was sich an Bezeichnung oder URL "
+                     "ändert. Das Eintragen ist also nicht dringend — nur "
+                     "irgendwann fällig, damit im Sheet dieselbe ID steht wie "
+                     "in RDF, Reports und Frontend.")
+        else:
+            log.task("IDs ins Sheet übertragen",
+                     "Diese Zeilen haben eine leere ID-Zelle; der Build erkennt "
+                     "sie an Bezeichnung oder URL wieder. Ändern sich beide "
+                     "gleichzeitig, geht die Zuordnung verloren. Neue Zeilen "
+                     f"bekommen deshalb besser einen Platzhalter aus der "
+                     f"{policy.get('provisional_series', 3000)}er-Reihe.")
+        for record in sorted(pending, key=lambda r: r["_row"]):
+            was = f"`{record['_sheet_id']}`" if record["_sheet_id"] else "*leer*"
             log.task("__ids__",
-                     f"| {record['_row']} | `{record['id']}`{was} | "
+                     f"| {record['_row']} | `{record['id']}` | {was} | "
                      f"{record['label']} |")
 
     # --- update the registry --------------------------------------------
@@ -831,6 +954,45 @@ def write_validation_report(log: Log, records: list[dict]) -> None:
                                                  encoding="utf-8")
 
 
+def write_id_column(records: list[dict], log: Log) -> None:
+    """The whole ID column, in sheet order, ready to paste in one go.
+
+    Typing 53 six-character codes by hand is where transcription errors come
+    from, and a mistyped identifier is the one error this pipeline cannot catch:
+    it looks like a perfectly valid code for a different entry. One column,
+    pasted once, removes the opportunity.
+
+    Row order is the row order of the workbook, so the first line belongs in the
+    first data row. Rows already carrying their final ID are included, which is
+    what makes the paste safe: the column is complete, not a patch.
+    """
+    ordered = sorted(records, key=lambda record: record["_row"])
+    first, last = ordered[0]["_row"], ordered[-1]["_row"]
+
+    target = paths.REPORTS / "id_column.csv"
+    with target.open("w", encoding="utf-8", newline="") as handle:
+        writer = csv.writer(handle, lineterminator="\n")
+        writer.writerow(["ID"])
+        for record in ordered:
+            writer.writerow([record["id"]])
+
+    # A gap would silently shift every following row by one, so a workbook whose
+    # data rows are not contiguous is worth saying out loud rather than pasting.
+    contiguous = [record["_row"] for record in ordered] == list(range(first, last + 1))
+    log.info(f"wrote {target.relative_to(paths.ROOT)} "
+             f"({len(ordered)} IDs, rows {first}-{last})")
+    if not contiguous:
+        log.issue("WARN", "row-gaps",
+                  "the data rows are not contiguous — paste the ID column "
+                  "carefully, or remove the empty rows from the sheet first")
+    else:
+        log.task("IDs ins Sheet übertragen",
+                 f"Bequemer als einzeln: `reports/id_column.csv` enthält die "
+                 f"komplette Spalte in Zeilenreihenfolge. Zelle A{first} des "
+                 f"Blatts **{config_sheet_name}** anklicken und die "
+                 f"{len(ordered)} Werte in einem Rutsch einfügen.")
+
+
 def write_todo_report(log: Log) -> None:
     """One page for the editorial team: what to change in the Google sheet."""
     sections: dict[str, list[str]] = defaultdict(list)
@@ -853,7 +1015,8 @@ def write_todo_report(log: Log) -> None:
                 continue
             lines += [f"## {section}", ""] + body + [""]
             if ids:
-                lines += ["| Zeile | ID | Bezeichnung |", "|---|---|---|"] + ids + [""]
+                lines += ["| Zeile | ID eintragen | steht dort jetzt | Bezeichnung |",
+                          "|---|---|---|---|"] + ids + [""]
             continue
         if sections.get(section):
             lines += [f"## {section}", ""]
@@ -883,7 +1046,7 @@ def main() -> int:
 
     seed_registry_from_v1(log)
     records, shape = read_workbook(config, log)
-    definitions = read_definitions(config, log)
+    definitions = read_definitions(config, log, shape["headers"])
     check_source(shape, log)
     registry = assign_identifiers(records, config, log)
     check_content(records, config, log)
@@ -898,6 +1061,9 @@ def main() -> int:
     log.section("Summary")
     log.info(f"{len(records)} entries, {log.counts['ERROR']} error(s), "
              f"{log.counts['WARN']} warning(s), {log.counts['FIX']} fix(es)")
+    global config_sheet_name
+    config_sheet_name = config["source"]["sheets"]["matrix"]
+    write_id_column(records, log)
     write_validation_report(log, records)
     write_todo_report(log)
     log.info(f"wrote {(paths.REPORTS / 'spreadsheet_todo.md').relative_to(paths.ROOT)}")

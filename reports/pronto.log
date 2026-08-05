@@ -1,6 +1,6 @@
 # build_pronto — the front-end export
 
-Started 2026-08-04 16:25:08 UTC
+Started 2026-08-05 07:24:37 UTC
 
 
 == Definitions =================================================
@@ -8,9 +8,6 @@ Started 2026-08-04 16:25:08 UTC
 == Definitions =================================================
    WARN  [missing-definition] no definition for terminologien (Terminologien)
    14 of 15 terms have a definition
-   WARN  [header-drift] recherche-ressourcen: matrix says 'Recherche und Ressourcen', definitions say 'Recherche und Ressource'
-   WARN  [header-drift] secret-sacred: matrix says 'Secret / Sacred Objects', definitions say 'Secret/Sacred Objects'
-   WARN  [header-drift] naturkunde: matrix says 'Naturkunde / Naturwissenschaft', definitions say 'Naturkunde/Naturwissenschaft'
 
 == Outputs =====================================================
    wrote dist\pronto\data.csv
@@ -20,4 +17,4 @@ Started 2026-08-04 16:25:08 UTC
    wrote dist\pronto\README.md
    276 entries, 20 columns
 
-Finished 2026-08-04 16:25:08 UTC
+Finished 2026-08-05 07:24:37 UTC

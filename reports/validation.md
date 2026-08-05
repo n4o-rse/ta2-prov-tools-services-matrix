@@ -4,13 +4,12 @@
 
 - errors: **0**
 - warnings: 10
-- normalisations applied on read: 6
+- normalisations applied on read: 5
 
 ## Findings by code
 
 | level | code | count |
 |---|---|---|
-| FIX | ignored-sheet | 1 |
 | FIX | mark-case | 1 |
 | FIX | normalised | 4 |
 | WARN | duplicate-label | 1 |
