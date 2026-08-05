@@ -76,18 +76,33 @@ jobs:
             --logourl https://raw.githubusercontent.com/n4o-rse/unicorn-ontdoc-template-n4o-metadata/main/icons/n4o_icon.png \
             --templatepath https://github.com/n4o-rse/unicorn-ontdoc-template-n4o-metadata/archive/refs/tags/n4omd-v0.0.2.zip
 
+      - name: Drop pages Windows cannot check out
+        run: |
+          # The generator names a directory after the resource it documents, and
+          # it does that for every URI the graph mentions — including the
+          # mailto: addresses behind the contact details and a handful of landing
+          # pages carrying a query string. The resulting names contain : ? & * ,
+          # all legal on Linux and none of them legal on Windows, so Git refuses
+          # the whole checkout and the repository becomes unusable for half the
+          # team. There is no generator option for this (--nonnspages only
+          # removes the separate nonns_* files), so the pages are deleted here.
+          #
+          # What is lost: a stub page per external URI, saying little more than
+          # "this URI appears in this graph". The pages that matter — one per
+          # catalogue entry and per vocabulary term — all live under our own
+          # namespace and have portable names.
+          before=$(find docs/lod -type f | wc -l)
+          find docs/lod -depth -name '*[<>:"|?*]*' -exec rm -rf {} +
+          after=$(find docs/lod -type f | wc -l)
+          echo "removed $((before - after)) file(s) with unportable names, $after left"
+
       - name: Refuse paths Windows cannot check out
         run: |
-          # The generator names a directory after the resource it documents. For
-          # resources outside our namespace that means mailto: addresses and URLs
-          # with query strings, so the path ends up containing : ? & — all legal
-          # on Linux, none of them legal on Windows. Git then refuses the
-          # checkout entirely and the repository becomes unusable on half the
-          # team's machines. --nonnspages false prevents it; this checks that it
-          # stayed prevented.
-          bad=$(find docs/lod -regex '.*[<>:"|?*\\].*' || true)
+          # Belt and braces: if the deletion above ever stops matching, this
+          # fails the run rather than letting a broken checkout reach anybody.
+          bad=$(find docs/lod -name '*[<>:"|?*]*' || true)
           if [ -n "$bad" ]; then
-            echo "::error::Generated paths that Windows cannot check out:"
+            echo "::error::Paths that Windows cannot check out are still present:"
             echo "$bad"
             exit 1
           fi
