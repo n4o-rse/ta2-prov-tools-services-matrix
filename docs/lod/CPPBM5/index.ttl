@@ -1,0 +1,21 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/CPPBM5> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Inventar: Kunstraub und \"Arisierung\" 1933-1945"@de ;
+    dcterms:description "Das sachthematische Inventar \"Kunstraub und 'Arisierung' 1933 - 1945\" soll Recherchen in den Beständen des Generallandesarchivs Karlsruhe nach der Herkunft und dem Verbleib des fraglichen Kulturguts unterstützen. Hierzu wurde ein Teil der hiesigen umfangreichen Überlieferung aus der Zeit des Nationalsozialismus und nach der alliierten Besetzung Badens näher beschrieben. Die Beschreibung erfasst Bestand für Bestand einzelne Archivalieneinheiten oder Aktengruppen, die Aufschluss geben können über: unterschiedliche Praktiken der Entziehung sowohl in Baden als auch im Elsass, bestimmte Einzelfälle solcher Entziehungen, die Umstände der Entrechtung und Verfolgung der rechtmäßigen Eigentümer während des Nationalsozialismus, die Bemühungen der Betroffenen um Rückerstattung nach dem Zweiten Weltkrieg."@de,
+        "The thematic inventory ‘Kunstraub und 'Arisierung' 1933 - 1945’ is intended to support research in the collections of the General State Archives in Karlsruhe regarding the provenance and current location of the cultural property in question. To this end, a portion of the extensive local records from the Nazi era and the period following the Allied occupation of Baden has been described in greater detail. The description covers, collection by collection, individual archival units or groups of files that can provide insight into: various practices of confiscation in both Baden and Alsace, specific individual cases of such confiscations, the circumstances of the disenfranchisement and persecution of the rightful owners during the Nazi era, and the efforts of those affected to secure restitution after World War II."@en ;
+    dcterms:identifier "CPPBM5" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Inventar: Kunstraub und \"Arisierung\" 1933-1945"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www2.landesarchiv-bw.de/ofs21/inventar/startbild.php?inventar=Arisierung> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175> .
+

@@ -1,0 +1,14 @@
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/activity/build> a <http://www.w3.org/ns/ldp#Resource>,
+        prov:Activity,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Build of the matrix catalogue from the editorial spreadsheet"@en ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    prov:endedAtTime "2026-06-30"^^xsd:date ;
+    prov:used <https://w3id.org/n4o-metadata/prov-matrix/source/workbook> ;
+    prov:wasAssociatedWith <https://github.com/n4o-rse/ta2-prov-tools-services-matrix/> .
+

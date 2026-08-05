@@ -1,0 +1,20 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/Y9BAQ7> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Checkliste „Auftauchen von Beutekunst“ (2023)"@de ;
+    dcterms:description "Bei dem Auftauchen von infolge des Zweiten Weltkriegs verbrachten Kulturgütern (sog. „Beutekunst“) im Kunsthandel oder in Auktionen bzw. dem Angebot von Privatpersonen an Einrichtungen, die den Verlust erlitten haben, solche Objekte wieder zu erwerben, ergeben sich für die ursprünglichen Eigentümereinrichtungen Fragen zum raschen und richtigen Vorgehen. Diese Checkliste dient - unabhängig von den konkreten tatsächlichen und rechtlichen Besonderheiten des Einzelfalls - als erste Orientierung und rechtlich unverbindliche Empfehlung für die Betroffenen und informiert über die wichtigsten Sofortmaßnahmen. Zitiervorschlag: Deutsches Zentrum Kulturgutverluste (Hrsg.). (2023). Checkliste „Auftauchen von Beutekunst“. https://kulturgutverluste.de/sites/default/files/2023-04/Checkliste%20Kriegsverluste.pdf"@de,
+        "When cultural assets displaced as a result of the Second World War (so-called \"looted art\") surface in the art trade or at auctions—or when private individuals offer such objects to the institutions that originally suffered their loss—questions arise for these original owner institutions regarding the appropriate and expeditious course of action. This checklist serves—irrespective of the specific factual and legal particularities of any individual case—as an initial guide and legally non-binding recommendation for those affected, providing information on the most important immediate measures to be taken. Suggested citation: Deutsches Zentrum Kulturgutverluste (Hrsg.). (2023). Checkliste „Auftauchen von Beutekunst“. https://kulturgutverluste.de/sites/default/files/2023-04/Checkliste%20Kriegsverluste.pdf"@en ;
+    dcterms:identifier "Y9BAQ7" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Checkliste „Auftauchen von Beutekunst“ (2023)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q17637604> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://kulturgutverluste.de/sites/default/files/2023-04/Checkliste%20Kriegsverluste.pdf> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493181> .
+

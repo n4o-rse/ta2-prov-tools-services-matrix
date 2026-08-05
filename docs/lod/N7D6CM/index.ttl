@@ -1,0 +1,24 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N7D6CM> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Städtische Museen Freiburg"@de ;
+    dcterms:description "Mit ihrer Online-Sammlung schaffen die Städtischen Museen Freiburg einen offenen Zugang zu den Sammlungsbeständen, die mit ca. 800 Highlights präsentiert werden. Die Zahl der Objekte und verfügbaren Informationen wächst ständig. Die Online-Sammlung ist eine umfangreiche Informationsquelle zu kunst- und kulturgeschichtlichen, ethnologischen und naturkundlichen Objekten."@de,
+        "With their online collection, the Freiburg City Museums provide open access to their holdings, featuring approximately 800 highlights. The number of objects and the available information are constantly growing. The online collection is a comprehensive source of information on objects related to art and cultural history, ethnology, and natural history."@en ;
+    dcterms:identifier "N7D6CM" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Städtische Museen Freiburg"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://onlinesammlung.freiburg.de/?term=> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q7991> .
+

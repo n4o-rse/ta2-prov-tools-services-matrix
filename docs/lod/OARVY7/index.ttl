@@ -1,0 +1,21 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/OARVY7> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Getty Provenance Index"@de ;
+    dcterms:description "Der Getty Provenance Index® ist eine umfangreiche digitale Datensammlung, die 1974 vom Getty Research Institute in Los Angeles aufgebaut wurde und seitdem kontinuierlich erweitert und gepflegt wird. Die Menge und der Umfang des verfügbaren Forschungsmaterials variieren je nach Region, Zeitraum und Art der Dokumente, sodass keinesfalls für Vollständigkeit garantiert werden kann. Es wurden jedoch bereits mehr als 22.000 Archivmaterialien aus Belgien, Deutschland, England, Frankreich und den skandinavischen Ländern in diese Sammlung integriert und mehr als 1,8 Mio. Datensätze zu einzelnen Objekten extrahiert. In diesen Datensätzen sind Gemälde, Zeichnungen, Skulpturen, Tapisserien, Miniaturen und kunstgewerbliche Objekte aus Emaille enthalten."@de,
+        "The Getty Provenance Index® is an extensive digital database established in 1974 by the Getty Research Institute in Los Angeles and has been continuously expanded and maintained ever since. The volume and scope of the available research material vary depending on the region, time period, and type of documents, therefore completeness cannot be guaranteed. However, more than 22,000 archival records from Belgium, Germany, England, France, and the Scandinavian countries have already been integrated into this collection, and more than 1.8 million data records on individual objects have been extracted. These records include paintings, drawings, sculptures, tapestries, miniatures, and decorative art objects made of enamel."@en ;
+    dcterms:identifier "OARVY7" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Getty Provenance Index"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.getty.edu/research/provenance/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175> .
+

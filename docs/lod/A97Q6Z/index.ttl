@@ -1,0 +1,21 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/A97Q6Z> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Deutsch-russisches Projekt zur Digitalisierung deutscher Dokumente in den Archiven der Russischen Föderation"@de ;
+    dcterms:description "Im Ergebnis des Sieges der Länder der Anti-Hitler-Koalition wurden während und nach dem Zweiten Weltkrieg Akten des Deutschen Reiches in verschiedene Länder, einschließlich Russland verbracht. Die umfangreichsten Sammlungen dieser sogenannten Trophäendokumente befinden sich in den verschiedenen Föderalen Archiven der Russischen Föderation: Staatsarchiv der Russischen Föderation – GARF, Russisches Staatsarchiv für sozialpolitische Geschichte – RGASPI, Staatliches Militärarchiv der Russischen Föderation – RGVA, Zentralarchiv des Verteidigungsministeriums der Russischen Föderation – CAMO. Seit 2011 läuft ein gemeinsames deutsch-russisches wissenschaftliches Projekt zur Digitalisierung der in Russland aufbewahrten deutschen Dokumente. Von 2014 bis Anfang 2022 erfolgte die Digitalisierung der ca. 28.000 sog. Trophäenakten im CAMO."@de,
+        "As a result of the victory of the countries of the Anti-Hitler Coalition, records of the German Reich were transferred to various countries—including Russia—during and after the Second World War. The most extensive collections of these so-called \"trophy documents\" are housed in the various federal archives of the Russian Federation: the State Archive of the Russian Federation (GARF), the Russian State Archive of Socio-Political History (RGASPI), the Russian State Military Archive (RGVA), and the Central Archive of the Ministry of Defense of the Russian Federation (CAMO). Since 2011, a joint German-Russian scholarly project has been underway to digitize the German documents preserved in Russia. From 2014 to early 2022, approximately 28,000 of these so-called \"trophy files\" were digitized at CAMO."@en ;
+    dcterms:identifier "A97Q6Z" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Deutsch-russisches Projekt zur Digitalisierung deutscher Dokumente in den Archiven der Russischen Föderation"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://germandocsinrussia.org/de/nodes/1-rossiysko-germanskiy-proekt-po-otsifrovke-trofeynyh-kollektsiy> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493181> .
+

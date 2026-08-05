@@ -1,0 +1,26 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/P81F6G> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Transkribus"@de ;
+    dcterms:description "Transkribus ist eine Plattform für die Digitalisierung, KI-gestützte Texterkennung, Transkription und Suche historischer Dokumente. Mit Hilfe unterschiedlicher Large Language Models ist es möglich größere Mengen an handschrfitlichen Texten zu transkribieren und zu organisieren. Das Angebot ist nach einer kostenfreien Testphase kostenpflichtig."@de,
+        "Transkribus is a platform for digitizing, AI-powered text recognition, transcription, and searching of historical documents. Using various large language models, it enables the transcription and organization of large volumes of handwritten text. The service requires a fee following a free trial period."@en ;
+    dcterms:identifier "P81F6G" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Transkribus"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q107894005> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.transkribus.org/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181>,
+        <http://www.wikidata.org/entity/Q7991> .
+

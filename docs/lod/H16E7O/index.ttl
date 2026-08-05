@@ -1,0 +1,21 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/H16E7O> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "German Sales"@de ;
+    dcterms:description "Die Datenbank German Sales enthält mehr als 15.000 Auktions- und Verkaufskataloge, überwiegend aus dem deutschsprachigen Raum zwischen den Jahren 1901 bis 1945 (Stand: 28. April 2026)."@de,
+        "The German Sales database contains more than 15,000 auction and sales catalogs, primarily from German-speaking countries between 1901 and 1945 (accessed: 28 April 2026)."@en ;
+    dcterms:identifier "H16E7O" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "German Sales"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.arthistoricum.net/themen/portale/german-sales> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175> .
+

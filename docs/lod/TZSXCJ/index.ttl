@@ -1,0 +1,26 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/TZSXCJ> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Koordinierungsstelle für Provenienzforschung Nordrhein-Westfalen"@de ;
+    dcterms:description "Mit der Koordinationsstelle für Provenienzforschung in Nordrhein-Westfalen (KPF.NRW) hat die Landesregierung gemeinsam mit dem Landschaftsverband Rheinland (LVR) und dem Landschaftsverband Westfalen-Lippe (LWL) im Jahr eine zentrale Einrichtung ins Leben gerufen, um die verschiedenen Aktivitäten in Nordrhein-Westfalen im Bereich der Provenienzforschung zu bündeln und effizient weiter voranzutreiben. Die KPF.NRW unterstützt, vernetzt und berät Museen, Archive und Bibliotheken sowie Privatpersonen und den Kunsthandel bei allen Fragen und Belangen der Provenienzforschung. Die KPF.NRW widmet sich dabei neben dem Arbeitsschwerpunkt zu NS-verfolgungsbedingten Entzügen auch Kulturgutentziehungen in der damaligen Sowjetischen Besatzungszone, der DDR und dem Kolonialismus."@de,
+        "In 2019, the state government, together with the LVR (Rhineland Regional Council) and the LWL (Westphalia-Lippe Regional Council), established the Koordinationsstelle für Provenienzforschung in Nordrhein-Westfalen (KPF.NRW) as a central body to bring together and efficiently advance the various activities in North Rhine-Westphalia in the field of provenance research. The KPF.NRW supports, connects and advises museums, archives and libraries, as well as private individuals and the art trade, on all matters relating to provenance research. In addition to its primary focus on confiscations resulting from Nazi persecution, the KPF.NRW also addresses the confiscation of cultural property in the former Soviet Occupation Zone, the GDR and during the colonial era."@en ;
+    dcterms:identifier "TZSXCJ" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Koordinierungsstelle für Provenienzforschung Nordrhein-Westfalen"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493107> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.kpf.nrw/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181>,
+        <http://www.wikidata.org/entity/Q7991> .
+

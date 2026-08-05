@@ -1,0 +1,21 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/BFJE57> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Naturkundliche Museen"@de ;
+    dcterms:description "In dieser Wikipedia-Liste werden internationale Naturkundemuseen (oder Museen für Naturgeschichte), die über Spezialsammlungen hinausgehen, aufgelistet."@de,
+        "This Wikipedia list includes natural history museums (or museums of natural history) that go beyond specialized collections."@en ;
+    dcterms:identifier "BFJE57" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Naturkundliche Museen"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q17637604> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://de.wikipedia.org/wiki/Liste_naturhistorischer_Museen> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q7991> .
+

@@ -1,0 +1,22 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/KUO3J7> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Zentraldepot Karteikarten online"@de ;
+    dcterms:description "Auf dieser Webseite findet man die Online-Edition der Karteien zum sogenannten Zentraldepot für beschlagnahmte Sammlungen in Wien. Die Website ermöglicht erstmals die parallele Recherche in zwei zusammengehörenden Quellen zum nationalsozialistischen Kunstraub, die sich in zwei unterschiedlichen Institutionen in Wien befinden: dem Archiv des Kunsthistorischen Museums und dem Archiv des Bundesdenkmalamts, das von der Kommission für Provenienzforschung betreut wird. Die beiden Karteien des sogenannten Zentraldepots dokumentieren Objekte aus privaten Wiener Kunstsammlungen, die ihren als Jüdinnen und Juden verfolgten EigentümerInnen seit März 1938 durch das NS-Regime entzogen worden waren und in der Folge an verschiedene Museen, u. a. das in Linz geplante „Führermuseum“, verteilt wurden."@de,
+        "On this website you will find the online edition of the card index for the so-called Central Repository for Confiscated Collections in Vienna. For the first time, this website enables parallel searching across two interrelated source collections concerning Nazi-era art looting, which are housed in two distinct institutions in Vienna: the Archive of the Kunsthistorisches Museum and the Archive of the Federal Monuments Office (Bundesdenkmalamt)—the latter administered by the Commission for Provenance Research. The two card files of the so-called Central Depot document objects from private Viennese art collections that were seized by the Nazi regime from their owners—who were persecuted as Jews—beginning in March 1938, and subsequently distributed to various museums, including the \"Führermuseum\" planned for Linz."@en ;
+    dcterms:identifier "KUO3J7" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Zentraldepot Karteikarten online"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.zdk-online.org/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175> .
+

@@ -1,0 +1,21 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/R6UZ41> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Mapping the Lives"@de ;
+    dcterms:description "Tracing the Past e.V. führt eine Datenbank unter dem Namen \"Mapping the Lives\", die über 950.000 Einträge zu NS-Verfolgten zusammenführt. Derzeit ist der Verein damit beschäftigt, ca. 100.000 Wohnanschriften aus den Deportationslisten in das System der Datenbank einzupflegen, um so biographische Eckdaten von Individuen zu präzisieren und der Öffentlichkeit zur Verfügung stellen zu können. Mit der neuesten Version haben nun auch Gedenkstätten, Museen oder Projekte die Möglichkeit, eine Version der Mapping-the-Lives-Karte in den eigenen Internetauftritt einzubinden und Verlinkung einzurichten."@de,
+        "Tracing the Past e.V. maintains a database called “Mapping the Lives,” which brings together over 950,000 entries on victims of Nazi persecution. The association is currently in the process of entering approximately 100,000 residential addresses from the deportation lists into the database system in order to refine key biographical data on individuals and make it available to the public. With the latest version, memorial sites, museums, and projects now also have the option to embed a version of the Mapping the Lives map on their own websites and set up links."@en ;
+    dcterms:identifier "R6UZ41" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Mapping the Lives"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://mappingthelives.org/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175> .
+

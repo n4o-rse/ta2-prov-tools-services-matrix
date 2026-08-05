@@ -1,0 +1,21 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/C73G16> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Dekolonialisierung der Sammlungen und Archive der ETH Zürich – ein Leitfaden aus der Praxis"@de ;
+    dcterms:description "Die ETH Zürich verfügt über zwanzig spezialisierte Sammlungen und Archive in den Departe- menten und in der ETH-Bibliothek1, die für die Erforschung, Pflege und Vermittlung der Bestände zuständig sind. Dazu zählen Objekte, Kunstwerke und Dokumente aus den Bereichen Natur, Technik und Kultur. In zahlreichen Beständen dieser Sammlungen und Archive spiegeln sich die vielfältigen kolonialen Verflechtungen der Schweiz wider. Zwecks vertiefter Beschäftigung mit der eigenen Praxis der Erschliessung, Dokumentation und Präsentation kolonial geprägter Bestände wurde im August 2023 die Arbeitsgruppe Dekolonialisierung (AG) gegründet. Diese Handreichung stellt ein praktisches Hilfsmittel für die tägliche Arbeit in den Sammlungen und Archiven der ETH Zürich dar."@de,
+        "ETH Zurich maintains twenty specialized collections and archives within its departments and the ETH Library,1 which are responsible for researching, preserving, and disseminating the holdings. These include objects, works of art, and documents from the fields of nature, technology, and culture. Many of the holdings in these collections and archives reflect Switzerland’s diverse colonial connections. To facilitate a deeper engagement with its own practices of cataloging, documenting, and presenting colonial-era holdings, the Decolonization Working Group (AG) was established in August 2023. This guide serves as a practical resource for daily work in the collections and archives of ETH Zurich."@en ;
+    dcterms:identifier "C73G16" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Dekolonialisierung der Sammlungen und Archive der ETH Zürich – ein Leitfaden aus der Praxis"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q17637604>,
+        <http://www.wikidata.org/entity/Q9465> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.research-collection.ethz.ch/server/api/core/bitstreams/8f92639f-656e-4799-aae2-05ab45805dd0/content> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493176> .
+

@@ -1,0 +1,21 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/URI36W> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "AnimalBase"@de ;
+    dcterms:description "AnimalBase ist ein Angebot des Zoologischen Instituts der Universität Göttingen. Ziel ist es, einen urheberrechtsfreien offenen Zugang zu zoologischen Werken zu ermöglichen und manuell geprüfte Namenslisten von zoologischen Gattungen und Arten als kostenlose Ressource für die Öffentlichkeit bereitzustellen. Die öffentliche Nutzung der AnimalBase-Daten ist nicht eingeschränkt oder an Bedingungen geknüpft."@de,
+        "AnimalBase is a service provided by the Zoological Institute at the University of Göttingen. Its aim is to provide copyright-free, open access to zoological works and to make manually verified lists of zoological genera and species available to the public as a free resource. There are no restrictions on the public use of AnimalBase data, nor are there any conditions attached."@en ;
+    dcterms:identifier "URI36W" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "AnimalBase"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <http://animalbase.org> ;
+    dcat:theme <http://www.wikidata.org/entity/Q7991> .
+

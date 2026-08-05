@@ -1,0 +1,23 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/VXNCN6> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Koloniales Bildarchiv und Kolonialbibliothek an der Universitätsbibliothek Frankfurt am Main"@de ;
+    dcterms:description "In der zweiten Hälfte des 19. Jahrhunderts entstanden zahlreiche Vereine, die sich um die Betreuung deutscher Auswanderer sowie die Verbreitung kolonialer Ideen bemühten. Der wichtigste war die 1887 gebildete \"Deutsche Kolonialgesellschaft\" (DKG). Auf den Seiten findet man das größte digitale Bildarchiv zu diesem Thema in Deutschland."@de,
+        "In the second half of the 19th century, numerous associations were founded with the aim of supporting German emigrants and promoting colonial ideas. The most important of these was the \"Deutsche Kolonialgesellschaft\" (German Colonial Society, DKG), established in 1887. This website features the largest digital image archive on this topic in Germany."@en ;
+    dcterms:identifier "VXNCN6" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Koloniales Bildarchiv und Kolonialbibliothek an der Universitätsbibliothek Frankfurt am Main"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.ub.uni-frankfurt.de/ozeanien/bildarchiv.html> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493176> .
+

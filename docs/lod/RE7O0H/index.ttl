@@ -1,0 +1,21 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/RE7O0H> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Findbuch der Republik Österreich"@de ;
+    dcterms:description "Das Findbuch für Opfer des Nationalsozialismus wird vom Nationalfonds der Republik Österreich für die Opfer des Nationalsozialismus gehostet. Es basiert auf den Informationen und Verzeichnissen der Anträge auf Vermögensentschädigung und Naturalrestitution, die im Zuge der Bearbeitung der Anträge an den Allgemeine Entschädigungsfonds für Opfer des Nationalsozialismus gesammelt wurden. Durch das Findbuch wird eine übergreifende Suche nach Personen, Unternehmen oder Adressen in mehreren Archiven und unterschiedlichen Aktenbeständen ermöglicht. Zudem bietet das Findbuch eine Suche in digitalisierten historischen Adressbüchern und Amtskalendern, wodurch Recherchen zu Wohnadressen und Firmensitzen auch ohne Registrierung ermöglicht werden."@de,
+        "The finding aid for victims of National Socialism is hosted by the Nationalfonds der Republik Österreich for Victims of National Socialism. It is based on the information and records from applications for financial compensation and restitution in kind, which were compiled during the processing of applications submitted to the Allgemeine Entschädigungsfonds für Opfer des Nationalsozialismus. The finding aid enables a comprehensive search for individuals, companies or addresses across multiple archives and different collections of records. In addition, the finding aid offers a search function for digitised historical address books and official directories, thereby allowing research into residential addresses and company headquarters even without registration."@en ;
+    dcterms:identifier "RE7O0H" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Findbuch der Republik Österreich"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.findbuch.at/oesterreich> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175> .
+

@@ -1,0 +1,21 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/MJ97V5> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "MENAdoc"@de ;
+    dcterms:description "MENAdoc ist Teil des MENALIB Fachinformationsdienst Nahost-, Nordafrika- und Islamstudien. Über das Portal MENAdoc bietet der Fachinformationsdienst weltweit freien Zugang zu einer Vielzahl von digitalen Quellen und Veröffentlichungen mit Bezug zur MENA-Region und dem Islam. Hier finden Sie Klassiker der orientwissenschaftlichen Fächer wie auch aktuelle Beiträge aus der Forschung, die Sie im Open Access lesen oder als PDF speichern können."@de,
+        "MENAdoc is part of MENALIB, the Specialized Information Service for Middle Eastern, North African, and Islamic Studies. Through the MENAdoc portal, the Specialized Information Service offers free access worldwide to a wide range of digital sources and publications related to the MENA region and Islam. Here you will find classic works in the field of Oriental studies as well as current research articles, which you can read via open access or save as PDF files."@en ;
+    dcterms:identifier "MJ97V5" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "MENAdoc"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://opendata.uni-halle.de/handle/1981185920/32158> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493176> .
+

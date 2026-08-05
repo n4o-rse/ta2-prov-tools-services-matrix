@@ -1,0 +1,23 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/IBWGR6> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Berliner Adressbücher | 1799-1970"@de ;
+    dcterms:description "Die Berliner Adressbücher verzeichnen die Namen der in Berlin und Vororten gemeldeten Haushaltsvorstände, einschließlich Adresse und Beruf. Neben dem Namensverzeichnis enthalten viele Jahrgänge ein Straßen- oder Häuserverzeichnis mit Angabe der gemeldeten Mietparteien, Eigentümer und Verwalter. Zusätzlich enthalten sie häufig ein Verzeichnis der Handels- und Gewerbetreibenden nach Branchen."@de,
+        "The Berlin address books list the names of the heads of households registered in Berlin and its suburbs, along with their addresses and occupations. In addition to the name index, many editions include a street or building directory listing registered tenants, owners, and property managers. They also frequently include a directory of merchants and business owners organized by industry."@en ;
+    dcterms:identifier "IBWGR6" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Berliner Adressbücher | 1799-1970"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://digital.zlb.de/viewer/berliner-adressbuecher/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181> .
+

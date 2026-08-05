@@ -1,0 +1,22 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/JNQ35F> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Becaco Data Preparation for Collaborative Provenance Research"@de ;
+    dcterms:description "Das vom europäischen Forschungsrat (ERC) finanzierte Projekt „Between Canon and Coincidence: using data-driven approaches to understand Art Worlds (BECACO)“ mit Sitz an der Universität Leiden untersucht anhand eines multidisziplinären Ansatzes die Provenienz ethnografischer und archäologischer Sammlungen aus indigenen Gemeinschaften Lateinamerikas, die in europäischen Museen aufbewahrt werden, wobei der Schwerpunkt auf dem Zeitraum von 1850 bis 2000 liegt. Dieses Repository stellt Tools, Skripte und Richtlinien zur Aufbereitung von Daten für die im Rahmen des Projekts durchgeführte kollaborative, umfangreiche und datengestützte Provenienzforschung bereit."@de,
+        "The ERC-funded and at Leiden University based project \"Between Canon and Coincidence: using data-driven approaches to understand Art Worlds (BECACO)\" uses an multidisciplinary framework to investigate the provenance of ethnographic and archaeological collections from the Indigenous Latin American world in European museums, focusing on the period 1850-2000. This repository provides tools, scripts, and guidelines for preparing data for the collaborative and large-scale provenance research within the project."@en ;
+    dcterms:identifier "JNQ35F" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Becaco Data Preparation for Collaborative Provenance Research"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q1172480>,
+        <http://www.wikidata.org/entity/Q17637604> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://github.com/Becaco/becaco-collaborative-provenance> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493176> .
+

@@ -1,0 +1,28 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/IJR6I0> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "FAIRe Vokabulare und Normdaten für Museen und Sammlungen"@de ;
+    dcterms:description "Dieser Report stellt eine Reihe von einschlägigen Vokabularen für die Sammlungsdokumentation vor und bezieht dabei auch Angebote ein, die sich für bestimmte Dokumentationsschwerpunkte und Disziplinen eignen. Neben einer Kurzbeschreibung der jeweiligen inhaltlichen Schwerpunkte und dem technischen Implementierungsstand der Webangebote erfolgt jeweils eine Einstufung nach den Kriterien der international anerkannten FAIR-Prinzipien. Dies ermöglicht Mitarbeiter:innen in Museen und Sammlungen wie auch den Nachnutzenden der so ausgestatteten Datenbestände eine fundierte Beurteilung der Nachhaltigkeit der beschriebenen Vokabulare in Kontexten des vernetzten Publizierens und eines effektiven Forschungsdatenmanagements. Diese Arbeit wurde von einer Unter-AG der AG Minimaldatensatz der Fachgruppe Dokumentation im Deutschen Museumsbund (DMB) erstellt. Frech, A., Gerber, A., Gnyp, A., Götsch, S., von Hagel, F., Kailus, A., Reichert, R., Schäfer, D., & Schlösser, M. (2025). FAIRe Vokabulare und Normdaten für Museen und Sammlungen (v. 1.0). Zenodo. https://doi.org/10.5281/zenodo.17950403"@de,
+        "\"This report presents a range of relevant vocabularies for collection documentation, including resources suited to specific documentation priorities and disciplines. In addition to a brief description of each resource’s content focus and the technical implementation status of the web-based tools, each is rated according to the criteria of the internationally recognized FAIR principles. This enables staff at museums and collections, as well as users of the resulting datasets, to make an informed assessment of the sustainability of the described vocabularies in the contexts of linked publishing and effective research data management. This work was produced by a sub-working group of the Minimal Data Set Working Group within the Documentation Section of the German Museum Association (DMB). Frech, A., Gerber, A., Gnyp, A., Götsch, S., von Hagel, F., Kailus, A., Reichert, R., Schäfer, D., & Schlösser, M. (2025). FAIRe Vocabularies and Standard Data for Museums and Collections (v. 1.0). Zenodo. https://doi.org/10.5281/zenodo.17950403"@en ;
+    dcterms:identifier "IJR6I0" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "FAIRe Vokabulare und Normdaten für Museen und Sammlungen"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q1725664>,
+        <http://www.wikidata.org/entity/Q17637604> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://doi.org/10.5281/zenodo.17950403> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181>,
+        <http://www.wikidata.org/entity/Q7991> .
+

@@ -1,0 +1,26 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/KMIIUX> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "RETOUR. Freier Blog für Provenienzforschung / Ressourcenübersicht"@de ;
+    dcterms:description "Der Blog RETOUR steht allen mit dem Thema Provenienzforschung befassten Menschen offen. Auf den Seiten werden Informationen angeboten, Forschungsergebnisse präsentiert und will allgemein zur besseren Vernetzung von Forschenden beitragen. Neben Beiträgen gibt es eine umfangreiche Unterseite zu Ressourcen für Provenienzforschung."@de,
+        "The RETOUR blog is open to anyone interested in provenance research. The site provides information, presents research findings, and aims to foster better networking among researchers. In addition to blog posts, there is an extensive section dedicated to resources for provenance research."@en ;
+    dcterms:identifier "KMIIUX" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "RETOUR. Freier Blog für Provenienzforschung / Ressourcenübersicht"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q17637604> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://retour.hypotheses.org/ressourcen> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181>,
+        <http://www.wikidata.org/entity/Q7991> .
+

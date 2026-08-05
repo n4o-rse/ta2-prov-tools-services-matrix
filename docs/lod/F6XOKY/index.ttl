@@ -1,0 +1,27 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/F6XOKY> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Handbuch zur Erstellung diskriminierungsfreier Metadaten für historische Quellen und Forschungsdaten (2025)"@de ;
+    dcterms:description "Dieses Handbuch ist ein Leitfaden zur Erstellung von diskriminierungsfreien Metadaten für historische Quellen und Forschungsdaten, das im Rahmen des Forschungsprojekts Stadt.Geschichte.Basel entwickelt wurde. Es richtet sich an professionelle Historiker:innen, Archivar:innen, Bibliothekar:innen und alle, die sich mit Open Research Data in den Geschichtswissenschaften beschäftigen. Die Autor:innen Moritz Mähr und Noëlle Schnegg führen durch die praktischen Aspekte der Erstellung von Metadaten, basierend auf den FAIR-Prinzipien, um Forschungsdaten auffindbar, zugänglich, interoperabel und nachnutzbar zu machen. Durch praktische Anleitungen und illustrierte Fallbeispiele zeigt das Handbuch, wie maschinenlesbare Metadaten Forschung und Lehre bereichern und die Interpretation historischer Quellen beeinflussen können. Als öffentlich zugängliches \"Living Document\" ist es auf eine kontinuierliche Weiterentwicklung durch die Community ausgelegt und verpflichtet sich zu einer inklusiven und diskriminierungsfreien Darstellung historischer Inhalte. Zitiervorschlag: Mähr, M., & Schnegg, N. (2025). Handbuch zur Erstellung diskriminierungsfreier Metadaten für historische Quellen und Forschungsdaten. https://doi.org/10.5281/zenodo.11124719"@de,
+        "This handbook is a guide to creating non-discriminatory metadata for historical sources and research data, developed as part of the Stadt.Geschichte.Basel research project. It is intended for professional historians, archivists, librarians, and anyone involved with open research data in the field of history. Authors Moritz Mähr and Noëlle Schnegg guide readers through the practical aspects of creating metadata based on the FAIR principles to make research data discoverable, accessible, interoperable, and reusable. Through practical instructions and illustrated case studies, the handbook demonstrates how machine-readable metadata can enrich research and teaching and influence the interpretation of historical sources. As a publicly accessible “living document,” it is designed for continuous development by the community and is committed to an inclusive and non-discriminatory presentation of historical content. Suggested citation: Mähr, M., & Schnegg, N. (2025). Handbuch zur Erstellung diskriminierungsfreier Metadaten für historische Quellen und Forschungsdaten. https://doi.org/10.5281/zenodo.11124719"@en ;
+    dcterms:identifier "F6XOKY" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Handbuch zur Erstellung diskriminierungsfreier Metadaten für historische Quellen und Forschungsdaten (2025)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q17637604>,
+        <http://www.wikidata.org/entity/Q9465> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://doi.org/10.5281/zenodo.11124720> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181>,
+        <http://www.wikidata.org/entity/Q7991> .
+

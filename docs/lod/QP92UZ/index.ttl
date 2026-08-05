@@ -1,0 +1,21 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/QP92UZ> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "EHRI Portal to Holocaust-related Sources"@de ;
+    dcterms:description "Das EHRI-Portal bietet Online-Zugang zu Informationen über Archivmaterial mit Bezug zum Holocaust, das in Institutionen in ganz Europa und darüber hinaus aufbewahrt wird. Die EHRI Collection of Digital Tools Guides ist eine Reihe von Leitfäden, die Forschern, die sich mit dem Holocaust und anderen verwandten Themen befassen, bei der Nutzung digitaler Hilfsmittel für ihre Forschung helfen sollen. Sie wurden von Mitarbeitern des King's College London und des US Holocaust Memorial Museum erstellt. Der Dokumenten-Blog ist ein Ort des Gedankenaustauschs über Archivdokumente, die mit dem Holocaust in Zusammenhang stehen, sowie über deren Präsentation und Interpretation mithilfe digitaler Werkzeuge. Das EHRI Geospatial Repository erleichtert die Forschung mit räumlichen und geografischen Ansätzen, indem es Zugang zu Daten über Holocaust-bezogene Orte und Räume bietet. EHRI Online Editions von kommentierten Dokumenten zu einem bestimmten Thema und eine neue Art der Präsentation von digitalen Archivinhalten. Das EHRI-Publikationsspeicher ist bei HAL angesiedelt und enthält alle Veröffentlichungen im Zusammenhang mit EHRI. In der EHRI-Phase 1 wurden zwei Forschungsleitfäden entwickelt: einer zu Theresienstadt und einer zu den „Judenräten“."@de,
+        "The EHRI portal provides online access to information about archival materials related to the Holocaust held by institutions across Europe and beyond. The EHRI Collection of Digital Tools Guides is a series of guides designed to help researchers studying the Holocaust and other related topics make use of digital tools in their research. They were created by staff at King’s College London and the US Holocaust Memorial Museum. The Document Blog is a space for exchanging ideas about archival documents related to the Holocaust, as well as their presentation and interpretation using digital tools. The EHRI Geospatial Repository facilitates research using spatial and geographical approaches by providing access to data on Holocaust-related places and spaces. EHRI Online Editions of annotated documents on a specific topic and a new way of presenting digital archival content. The EHRI Publications Repository is hosted by HAL and contains all publications related to EHRI. During EHRI Phase 1, two research guides were developed: one on Theresienstadt and one on the “Jewish Councils.”"@en ;
+    dcterms:identifier "QP92UZ" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "EHRI Portal to Holocaust-related Sources"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.ehri-project.eu/online-course-holocaust-studies> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175> .
+

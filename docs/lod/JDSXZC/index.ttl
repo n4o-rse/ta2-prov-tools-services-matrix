@@ -1,0 +1,27 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/JDSXZC> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Terminologien im Rahmen von NFDI4Objects (Übersicht)"@de ;
+    dcterms:description "Diese Liste ist derzeit noch im Aufbau und enthält eine Übersicht über Terminologien (Normdateien, Thesauri, Klassifikationen, Gazeteers, Ontologien...), die im Rahmen der Forschungsdateninfrastruktur NFDI4Objects relevant sind. Die hier aufgeführten Links stammen aus dem Bereich der Archäologie un objektbasierten Forschung. Sie wird in BARTOC verwaltet. Ein Snapshot der Daten in RDF ist unter https://graph.nfdi4objects.net/terminology/ verfügbar."@de,
+        "This list is currently under construction and provides an overview of terminologies (standard files, thesauri, classifications, gazetteers, ontologies...) that are relevant to the NFDI4Objects research data infrastructure. The links listed here are from the fields of archaeology and object-based research. It is managed in BARTOC. A snapshot of the data in RDF is available at https://graph.nfdi4objects.net/terminology/."@en ;
+    dcterms:identifier "JDSXZC" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Terminologien im Rahmen von NFDI4Objects (Übersicht)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q1725664> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://nfdi4objects.github.io/n4o-terminologies/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181>,
+        <http://www.wikidata.org/entity/Q7991> .
+

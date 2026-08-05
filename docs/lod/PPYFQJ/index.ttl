@@ -1,0 +1,23 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/PPYFQJ> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Gemeinsame Leitlinien zum Umgang mit Kulturgütern und menschlichen Über-resten aus kolonialen Kontexten"@de ;
+    dcterms:description "Bei den \"Gemeinsamen Leitlinen\" handelt es sich um eine Erweiterung der „Ersten Eckpunkte zum Umgang mit Sammlungsgut aus kolonialen Kontexten“ von 2019. Sie sollen einen Orientierungsrahmen bieten und richten sich insbesondere an öffentliche Museen und Sammlungen, ihre Träger sowie an die Kulturpolitik. Zitiervorschlag: Staatsminister des Bundes für Kultur und Medien, Staatsministerin im Auswärtigen Amt, & Kulturministerinnen und Kulturminister der Länder und der kommunalen Spitzenverbände. (2025, Oktober 14). Gemeinsame Leitlinie zum Umgang zum Umgang mit Kulturgütern und menschlichen Überresten aus kolonialen Kontexten des Staatsministers des Bundes für Kultur und Medien, der Staatsministerin im Auswärtigen Amt, der Kulturministerinnen und Kulturminister der Länder und der kommunalen Spitzenverbände. https://www.cp3c.de/grundlagendokumente/251014_Gemeinsame_Leitlinien_zum_Umgang_mit_Kulturguetern_und_menschlichen_Ueberresten_aus_kolonialen_Kontexten.pdf"@de,
+        "The “Gemeinsamen Leitlinien” are an extension of the “Ersten Eckpunkte zum Umgang mit Sammlungsgut aus kolonialen Kontexten\" published in 2019. They are intended to provide a framework for guidance and are aimed in particular at public museums and collections, their governing bodies, and cultural policymakers. Suggested citation: Staatsminister des Bundes für Kultur und Medien, Staatsministerin im Auswärtigen Amt, & Kulturministerinnen und Kulturminister der Länder und der kommunalen Spitzenverbände. (2025, Oktober 14). Gemeinsame Leitlinie zum Umgang zum Umgang mit Kulturgütern und menschlichen Überresten aus kolonialen Kontexten des Staatsministers des Bundes für Kultur und Medien, der Staatsministerin im Auswärtigen Amt, der Kulturministerinnen und Kulturminister der Länder und der kommunalen Spitzenverbände. https://www.cp3c.de/grundlagendokumente/251014_Gemeinsame_Leitlinien_zum_Umgang_mit_Kulturguetern_und_menschlichen_Ueberresten_aus_kolonialen_Kontexten.pdf"@en ;
+    dcterms:identifier "PPYFQJ" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Gemeinsame Leitlinien zum Umgang mit Kulturgütern und menschlichen Über-resten aus kolonialen Kontexten"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q17637604> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.cp3c.de/grundlagendokumente/251014_Gemeinsame_Leitlinien_zum_Umgang_mit_Kulturguetern_und_menschlichen_Ueberresten_aus_kolonialen_Kontexten.pdf> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q7991> .
+

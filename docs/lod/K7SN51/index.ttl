@@ -1,0 +1,22 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/K7SN51> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Sammlung Goering"@de ;
+    dcterms:description "Die Datenbank Sammlung Goering ist seit Juni 2012 online und wird vom Bundesamt für zentrale Dienste und offene Vermögensfragen (BADV) bzw. seit 2017 Bundesverwaltungsamt (BVA) sowie Deutsches Historisches Museum (DHM) betrieben. In der Datenbank befinden sich über 4.200 Datensätze zu den Kunstwerken Hermann Görings (1893-1946), die dieser im Zeitraum von 1928 bis 1945 sammelte. Die Angaben zu den Kunstwerken stammen zum Großteil aus dem “Göring-Katalog” und wurden durch Informationen aus anderen Publikationen ergänzt. Neben den Objektinformationen befinden sich in der Datenbank noch Fotografien, wenn vorhanden."@de,
+        "The Goering Collection database has been online since June 2012 and is operated by the Federal Office for Central Services and Unresolved Property Issues (Bundesamt für zentrale Dienste und offene Vermögensfragen, BADV)—which became the Federal Administrative Office (Bundesverwaltungsamt, BVA) in 2017—and the German Historical Museum (Deutsches Historisches Museum, DHM). The database contains over 4,200 entries on the artworks of Hermann Göring (1893–1946), which he collected between 1928 and 1945. The information on the artworks is largely derived from the “Göring Catalog” and has been supplemented with details from other publications. In addition to the object information, the database also includes photographs, where available."@en ;
+    dcterms:identifier "K7SN51" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Sammlung Goering"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.dhm.de/datenbank/goering/dhm_goering.php?seite=18> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493181> .
+

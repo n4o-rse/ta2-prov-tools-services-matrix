@@ -1,0 +1,21 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/BB2DUO> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Stasi-Unterlagen-Archiv"@de ;
+    dcterms:description "Das Archiv bewahrt und erschließt die 1990 sichergestellten Akten des ehemaligen Ministeriums für Staatssicherheit der DDR (MfS). Auf der Grundlage des Ende 1991 in Kraft getretenen Stasi-Unterlagen-Gesetzes können Privatpersonen Einsicht in die Akten beantragen, die die Staatssicherheit über sie angelegt hat. Unter bestimmten Voraussetzungen können auch nahe Angehörige von vermissten oder verstorbenen Personen die Unterlagen einsehen. Die Aktenrecherche und -einsicht ist für Betroffene, Dritte und nahe Angehörige kostenlos."@de,
+        "The archive preserves and catalogs the files of the former Ministry for State Security of the GDR (MfS) that were seized in 1990. Under the Stasi Records Act, which took effect in late 1991, private individuals may request access to the files that the State Security agency compiled on them. Under certain conditions, close relatives of missing or deceased persons may also view the documents. File searches and access are free of charge for those affected, third parties, and close relatives."@en ;
+    dcterms:identifier "BB2DUO" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Stasi-Unterlagen-Archiv"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.bundesarchiv.de/stasi-unterlagen-archiv/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493179> .
+

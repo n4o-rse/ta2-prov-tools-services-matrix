@@ -1,0 +1,26 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/IQ3GP2> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "PROV-A, the Provenance App"@de ;
+    dcterms:description "Durch die Integration fachkundiger menschlicher Kuration in einen halbautomatisierten Arbeitsablauf ermöglicht PROV-A des Provenance Labs der Leuphana Universität Lüneburg Kunsthistoriker:innen, Freitext-Provenienzaufzeichnungen in Linked Open Data (LOD) umzuwandeln. Dieser Ansatz eröffnet neue Möglichkeiten für Analyse, Zusammenarbeit und Entdeckung, indem er sowohl menschliches Fachwissen als auch Technologie nutzt."@de,
+        "By integrating expert human curation into a semi-automated workflow, PROV-A—developed by the Provenance Lab at Leuphana University Lüneburg—enables art historians to convert free-text provenance records into Linked Open Data (LOD). This approach opens up new possibilities for analysis, collaboration, and discovery by leveraging both human expertise and technology."@en ;
+    dcterms:identifier "IQ3GP2" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "PROV-A, the Provenance App"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q107894005> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://prov-a.github.io> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181>,
+        <http://www.wikidata.org/entity/Q7991> .
+

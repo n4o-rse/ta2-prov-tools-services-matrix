@@ -1,0 +1,12 @@
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix ns1: <http://www.w3.org/ns/solid/terms#> .
+@prefix ns2: <http://www.w3.org/ns/pim/space#> .
+
+<docs/lod//profile/card> a foaf:PersonalProfileDocument ;
+    foaf:primaryTopic <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//profile/card#NFDI4Objects> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//profile/card#NFDI4Objects> a foaf:Person ;
+    ns2:storage <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    ns1:privateTypeIndex <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/privateTypeIndex.ttl> ;
+    ns1:publicTypeIndex <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl> .
+

@@ -1,0 +1,26 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/NGTKPB> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Koordinierungsstelle für wissenschaftliche Universitätssammlungen in Deutschland"@de ;
+    dcterms:description "Die Koordinierungsstelle für wissenschaftliche Universitätssammlungen in Deutschland (KUS) fördert eine vielfältige und zukunftsfähige Sammlungslandschaft und setzt sich für die Interessen von Universitätssammlungen und all denjenigen ein, die mit ihnen arbeiten. Übergeordnetes Ziel ist es, wissenschaftliche Sammlungen an Universitäten und Hochschulen als Ressourcen für Forschung, Lehre und Transfer sichtbar, zugänglich und nutzbar zu machen, zu erhalten oder entsprechend neu zu entwickeln. Die Koordinierungsstelle berät, unterstützt, koordiniert und vernetzt Verantwortliche in den Sammlungen sowie weitere relevante Akteur:innen und vertritt die Anliegen und Interessen der universitären Sammlungen in Gremien und Netzwerken. Darüber hinaus führt die KUS eigenständig und in Kooperationen Forschungs- und Entwicklungsvorhaben durch. Im Bereich der Provenienzforschung engagiert sich die KUS u.a. bei der Durchführung von Erstchecks, im Netzwerk Koloniale Kontexte sowie bei Fragen rund um Digitalisierung und Dokumentation."@de,
+        "The Coordination Cenre for Scientific University Collections in Germany (KUS) promotes a diverse and sustainable collection landscape and advocates for the interests of university collections and all those who work with them. The overarching aim is to make academic collections at universities and higher education institutions visible, accessible and usable as resources for research, teaching and knowledge transfer, and to preserve or develop them accordingly. The Coordination Centre advises, supports, coordinates and connects those responsible for the collections as well as other relevant stakeholders, and represents the concerns and interests of university collections in committees and networks. In addition, the KUS carries out research and development projects both independently and in collaboration with others. In the field of provenance research, the KUS is involved, among other things, in conducting initial checks, in the Colonial Contexts network, and in matters relating to digitisation and documentation."@en ;
+    dcterms:identifier "NGTKPB" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Koordinierungsstelle für wissenschaftliche Universitätssammlungen in Deutschland"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493107> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://wissenschaftliche-sammlungen.de/de/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181>,
+        <http://www.wikidata.org/entity/Q7991> .
+

@@ -1,0 +1,24 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/XQBXUF> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Wasserzeichen online"@de ;
+    dcterms:description "Gemeinsames Informationssystem für Wasserzeichen, in das digitalisierte Abbildungen von Wasserzeichen mit ihren Metadaten (Motiv, Beschreibort, Trägerhandschrift etc.) dezentral eingegeben werden können. Das System standardisiert den Aufbau und die Verwaltung einer digitalen Wasserzeichensammlung und macht diese über einen zentralen Zugang im Internet nutzbar."@de,
+        "A shared information system for watermarks, into which digitized images of watermarks along with their metadata (design, location, handwriting of the bearer, etc.) can be entered in a decentralized manner. The system standardizes the structure and management of a digital watermark collection and makes it accessible via a central portal on the Internet."@en ;
+    dcterms:identifier "XQBXUF" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Wasserzeichen online"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.wasserzeichen-online.de/wzis/index.php> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181> .
+

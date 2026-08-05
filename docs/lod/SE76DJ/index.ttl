@@ -1,0 +1,24 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/SE76DJ> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Inventarbücher Museum Fünf Kontinente, München"@de ;
+    dcterms:description "Im Rahmen der Provenienzforschung setzt sich das Museum Fünf Kontinente mit seiner komplexen Geschichte auseinander. Auf den Internetseiten wird über Projekte berichtet, die auf diesem Gebiet durchgeführt wurden oder an denen das Museum beteiligt war. Auch sind weiterführende Links zu den Inventarbüchern bis 1959 verzeichent. Erwerbungen, die in kolonialen oder NS-verfolgungsbedingten Kontexten stehen, können so überall auf der Welt unabhängig recherchiert und geprüft werden."@de,
+        "As part of its provenance research, the Museum Fünf Kontinente is examining its complex history. The website reports on projects that have been carried out in this field or in which the museum has been involved. It also lists links to the inventory books dating up to 1959. This enables acquisitions linked to colonial contexts or Nazi persecution to be independently researched and examined anywhere in the world."@en ;
+    dcterms:identifier "SE76DJ" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Inventarbücher Museum Fünf Kontinente, München"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.museum-fuenf-kontinente.de/forschung/provenienzforschung.html> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176> .
+

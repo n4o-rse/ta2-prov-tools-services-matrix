@@ -1,0 +1,24 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/HQPUHX> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "ICOM Red Lists Database"@de ;
+    dcterms:description "Die „Roten Listen“ des ICOM für gefährdete Kulturgüter sind praktische Hilfsmittel zur Eindämmung des illegalen Handels mit Kulturgütern. Die Datenbank umfasst alle in den „Roten Listen“ des ICOM aufgeführten Kategorien von Kulturgütern."@de,
+        "The ICOM Red Lists of Cultural Objects at Risk are practical tools to curb the illegal traffic of cultural objects. The database compiles all the categories of cultural goods illustrated in the ICOM Red Lists."@en ;
+    dcterms:identifier "HQPUHX" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "ICOM Red Lists Database"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q17637604> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://icom.museum/en/resources/red-lists/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q7991> .
+

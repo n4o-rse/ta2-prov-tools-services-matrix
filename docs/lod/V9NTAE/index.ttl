@@ -1,0 +1,21 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/V9NTAE> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Restitutiecommissie - Restitution for Items of Cultural Value & World War II (NL)"@de ;
+    dcterms:description "Seit 2001 berät das Advisory Committee on the Assessment of Restitution Applications for Items of Cultural Value and the Second World War – kurz: Restitutiecommissie / Restitutions Committee – zu Restitutionsanträgen im Zusammenhang mit nationalsozialistischer Raubkunst. Der Restitutionsausschuss wurde vom Ministry of Education, Culture and Science eingerichtet, arbeitet aber unabhängig. Sein Sitz ist in Den Haag."@de,
+        "Since 2001, the Advisory Committee on the Assessment of Restitution Applications for Items of Cultural Value and the Second World War – in short Restitutiecommissie / the Restitutions Committee – has been advising on restitution applications relating to Nazi looted art. The Restitutions Committee was established by the Ministry of Education, Culture and Science, but it operates independently. It is located in The Hague."@en ;
+    dcterms:identifier "V9NTAE" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Restitutiecommissie - Restitution for Items of Cultural Value & World War II (NL)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493107> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.restitutiecommissie.nl/en/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175> .
+

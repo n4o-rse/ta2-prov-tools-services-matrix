@@ -1,0 +1,22 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/AXAL69> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Recommendations/Guidelines for the Handling of Future Discoveries of Remains of Human Victims of Nazi Terror. \"Vienna Protocol\" for when Jewish or Possibly-Jewish Human Remains are Discovered (2017)"@de ;
+    dcterms:description "Diese Empfehlungen sind das Ergebnis wissenschaftlicher Überlegungen einer Gruppe internationaler Expert:innen als Reaktion auf die Entdeckung menschlicher Skelettreste auf dem Dahlemer Campus der Freien Universität Berlin, die möglicherweise Opfer der von Dr. Josef Mengele im Konzentrationslager Auschwitz durchgeführten Experimente waren. Im Falle künftiger Entdeckungen menschlicher Überreste von Opfern des Naziterrors sollen diese Empfehlungen als Leitfaden dienen und könen auch generell beim Umgang mit menschlichen Überresten herangezogen werden. Zitiervorschlag: Polak, J. A. (2018). Recommendations/Guidelines for the Handling of Future Discoveries of Remains of Human Victims of Nazi Terror. „Vienna Protocol“ for when Jewish or Possibly-Jewish Human Remains are Discovered. https://www.bu.edu/jewishstudies/files/2018/06/Final-How-to-Deal-with-Holocaust-Era-Human-Remains.pdf"@de,
+        "These recommendations are the result of scholarly deliberations by a group of international experts, issued in response to the discovery of human skeletal remains on the Dahlem Campus of the Freie Universität Berlin—remains that may belong to victims of the experiments conducted by Dr. Josef Mengele at the Auschwitz concentration camp. In the event of future discoveries of human remains belonging to victims of Nazi terror, these recommendations are intended to serve as a guide; furthermore, they may be consulted more broadly in the general handling of human remains. Suggested Citation: Polak, J. A. (2018). Recommendations/Guidelines for the Handling of Future Discoveries of Remains of Human Victims of Nazi Terror. \"Vienna Protocol\" for when Jewish or Possibly-Jewish Human Remains are Discovered. https://www.bu.edu/jewishstudies/files/2018/06/Final-How-to-Deal-with-Holocaust-Era-Human-Remains.pdf"@en ;
+    dcterms:identifier "AXAL69" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Recommendations/Guidelines for the Handling of Future Discoveries of Remains of Human Victims of Nazi Terror. \"Vienna Protocol\" for when Jewish or Possibly-Jewish Human Remains are Discovered (2017)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q17637604>,
+        <http://www.wikidata.org/entity/Q9465> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.bu.edu/jewishstudies/files/2018/06/Final-How-to-Deal-with-Holocaust-Era-Human-Remains.pdf> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493175> .
+

@@ -1,0 +1,27 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/SUGUJI> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "DARCA - The Decision Aid for the Restitution of Cultural Artefacts"@de ;
+    dcterms:description "DARCA - The Decision Aid for the Restitution of Cultural Artefacts wurde vom Uehiro Oxford Institute in Zusammenarbeit mit dem Institute of Art and Law entwickelt. Sie soll Nutzenden helfen, klar und transparent über moralisch-ethische Überlegungen nachzudenken, die bei der Bearbeitung von Rückgabeansprüchen eine Rolle spielen. DARCA bietet keine Rechtsberatung und schreibt keine Ergebnisse vor. Stattdessen führt es die Nutzenden durch eine Reihe von reflektierenden Fragen. Jede Frage enthält eine kurze Anleitung, die die damit verbundenen ethischen Nuancen umreißt. Das Tool erstellt eine kurze Zusammenfassung darüber, wie die Antworten mit der moralischen Stärke des Anspruchs in diesem speziellen Fall zusammenhängen."@de,
+        "DARCA - The Decision Aid for the Restitution of Cultural Artefacts was developed by the Uehiro Oxford Institute in collaboration with the Institute of Art and Law. It is designed to help users think clearly and transparently about the moral considerations involved when handling restitution claims. DARCA does not offer legal advice or prescribe outcomes. Instead, it guides users through a set of reflective questions. Each question includes brief guidance outlining the ethical nuances involved, and users can record their reasoning throughout the process. The tool then generates a short summary of how the answers relate to the moral strength of the claim in that specific case."@en ;
+    dcterms:identifier "SUGUJI" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "DARCA - The Decision Aid for the Restitution of Cultural Artefacts"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q107894005>,
+        <http://www.wikidata.org/entity/Q9465> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://darca.uehiro.ox.ac.uk> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181>,
+        <http://www.wikidata.org/entity/Q7991> .
+

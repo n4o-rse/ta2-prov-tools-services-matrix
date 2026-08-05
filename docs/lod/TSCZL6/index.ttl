@@ -1,0 +1,24 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/TSCZL6> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Cataloging Cultural Objects. A Guide to Describing Cultural Works and Their Images (CCO) (2006)"@de ;
+    dcterms:description "Cataloging Cultural Objects (CCO) ist ein Handbuch, das bei der Beschreibung, Dokumentation und Katalogisierung von kulturellen Artefakten (wie Kunst und Architektur) und visuellen Medien, die diese repräsentieren, unterstützt. Zitiervorschlag: Baca, M., Harpring, P., Lanzi, McRae, L., & Whiteside, A. (2006). Cataloging Cultural Objects: A Guide to Describing Cultural Works and Their Images. https://www.tandfonline.com/doi/full/10.1080/14649055.2007.10766172"@de,
+        "\"Cataloging Cultural Objects (CCO) is a handbook designed to assist in the description, documentation, and cataloging of cultural artifacts (such as art and architecture) and the visual media that represent them. Suggested citation: Baca, M., Harpring, P., Lanzi, McRae, L., & Whiteside, A. (2006). Cataloging Cultural Objects: A Guide to Describing Cultural Works and Their Images. https://www.tandfonline.com/doi/full/10.1080/14649055.2007.10766172 \""@en ;
+    dcterms:identifier "TSCZL6" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Cataloging Cultural Objects. A Guide to Describing Cultural Works and Their Images (CCO) (2006)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q17637604> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.vraweb.org/cco> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181> .
+

@@ -1,0 +1,22 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/R75OS8> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Words Matter. An unfinished Guide to Word Choices in the Cultural Sector"@de ;
+    dcterms:description "Mit dieser Publikation hat das National Museum of World Cultures (Amsterdam, NL) Beitrag zum Dialog über den Sprachgebrauch in der Museumswelt geleistet und sich in die gesellschaftliche Debatte darüber eingeschaltet, ob bestimmte Wörter heute noch angemessen sind. Die Publikation erklärt, dass die Beschreibung eines Objekts genauso viel Bedeutung hat wie das Objekt selbst. Dies kann helfen zu verstehen, warum ein Wort, das für eine Person keine Konnotationen hat, für eine andere Person besonders sensibel ist. National Museum of World Cultures, Hrsg. „Words Matter. An unfinished Guide to Word Choices in the Cultural Sector (= Work in Progress 1)“. 2025. https://amsterdam.wereldmuseum.nl/en/about-wereldmuseum-amsterdam/research/words-matter-publication."@de,
+        "\"With this publication, the National Museum of World Cultures (Amsterdam, NL) has contributed to the dialogue on language use in the museum world and weighed in on the public debate about whether certain words are still appropriate today. The publication explains that the description of an object is just as significant as the object itself. This can help us understand why a word that has no connotations for one person may be particularly sensitive for another. National Museum of World Cultures, ed. “Words Matter. An unfinished Guide to Word Choices in the Cultural Sector (= Work in Progress 1).” 2025. https://amsterdam.wereldmuseum.nl/en/about-wereldmuseum-amsterdam/research/words-matter-publication. \""@en ;
+    dcterms:identifier "R75OS8" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Words Matter. An unfinished Guide to Word Choices in the Cultural Sector"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q17637604>,
+        <http://www.wikidata.org/entity/Q9465> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://amsterdam.wereldmuseum.nl/en/about-wereldmuseum-amsterdam/research/words-matter-publication> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q7991> .
+

@@ -1,0 +1,26 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/QFS7QO> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "POP: la plateforme ouverte du patrimoine"@de ;
+    dcterms:description "Bei POP handelt es sich um eine Plattform für das Kulturerbe des Kulturministeriums von Frankreich. Sie umfasst fast 4 Millionen Einträge zu Gemälden, Skulpturen, Architektur, Kunstgegenständen, Fotografien, Buchmalerei, ebenso wie Güter, die in französischen Museen oder Bibliotheken aufbewahrt werden, und Güter, die als historische Denkmäler klassifiziert oder eingetragen sind."@de,
+        "POP is a cultural heritage platform of the French Ministry of Culture. It comprises nearly 4 million entries covering paintings, sculptures, architecture, art objects, photographs, and illuminated manuscripts, as well as items preserved in French museums or libraries, and items classified or listed as historical monuments."@en ;
+    dcterms:identifier "QFS7QO" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "POP: la plateforme ouverte du patrimoine"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://pop.culture.gouv.fr/recherche> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493181>,
+        <http://www.wikidata.org/entity/Q7991> .
+

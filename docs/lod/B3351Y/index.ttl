@@ -1,0 +1,21 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/B3351Y> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "FID4SA"@de ;
+    dcterms:description "FID4SA richten sich an die transdisziplinäre Forschung mit Bezug zu Südasien und bietet u.a. ein digitales und interdisziplinäres Bild- und Multimediarepositorium, in dem Institute, Sammlungen und Projekte aus dem Bereich der Südasienwissenschaften ihre Bestände präsentieren."@de,
+        "FID4SA is dedicated to transdisciplinary research related to South Asia and offers, among other things, a digital and interdisciplinary image and multimedia repository where institutes, collections, and projects in the field of South Asian studies can showcase their holdings."@en ;
+    dcterms:identifier "B3351Y" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "FID4SA"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.fid4sa.de/en/home> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493176> .
+

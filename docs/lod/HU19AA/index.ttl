@@ -1,0 +1,21 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/HU19AA> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Lexikon der österreichischen Provenienzforschung"@de ;
+    dcterms:description "Die Grundidee des Lexikons der österreichischen Provenienzforschung ist die Bündelung der Erkenntnisse, die die Mitglieder der Kommission für Provenienzforschung und weitere ProvenienzforscherInnen seit 1998 zu Entzug von Kunst- und Kulturgütern während des Nationalsozialismus sowie zur Rückstellungspraxis in der Nachkriegszeit ermittelt haben. In den Blick genommen werden Personen und Institutionen, die in Österreich zwischen 1930 und 1960 im musealen Bereich, in der Kulturpolitik, im Sammlungsbereich und im Kunsthandel tätig waren. Das Lexikon der österreichischen Provenienzforschung ist kein statisches Projekt, sondern wird laufend erweitert und ergänzt."@de,
+        "The aim of the Lexikons der österreichischen Provenienzforschung is to bring together the findings that members of the Kommission für Provenienzforschung and other provenance researchers have gathered since 1998 regarding the confiscation of art and cultural property during the Nazi era, as well as the practices surrounding restitution in the post-war period. The focus is on individuals and institutions active in Austria between 1930 and 1960 in the museum sector, cultural policy, the field of collecting and the art trade. The Lexicon is not a static project, but is continually being expanded and updated."@en ;
+    dcterms:identifier "HU19AA" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Lexikon der österreichischen Provenienzforschung"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.lexikon-provenienzforschung.org> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175> .
+

@@ -1,0 +1,26 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/CGHQCS> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Minimaldatensatz-Empfehlung"@de ;
+    dcterms:description "Die Minimaldatensatz-Empfehlung soll kleineren und größeren Museen und Sammlungen den Weg zur Online-Veröffentlichung ihrer Daten ebnen und relevante Standards in leicht verständlicher, niedrigschwelliger Form vermitteln. Ziel ist es, das Bewusstsein für Datenqualität in den Kultureinrichtungen zu schärfen und sie bei der Online-Publikation zu unterstützen. Die Empfehlung ist für eine praxisnahe Anwendung im Museumsalltag gedacht. Die Minimaldatensatz-Empfehlung soll Museen dabei unterstützen, bereits an der Basis die Weichen für konsistentere und qualitativ hochwertigere Daten zu stellen, kontrollierte Vokabulare nach und nach in ihre Dokumentations- und Publikationspraxis zu integrieren und so ihre wertvollen Datenbestände für zeitgemäße Nutzungsszenarien mit Linked Open Data vorzubereiten."@de,
+        "The Minimaldatensatz-Empfehlung (Minimum Data Set Recommendation) aims to pave the way for museums and collections—both large and small—to publish their data online, while conveying relevant standards in an easily understandable and accessible format. The objective is to raise awareness regarding data quality within cultural institutions and to support them in their online publishing efforts. The recommendation is designed for practical application in day-to-day museum operations. The Minimum Data Set Recommendation is intended to assist museums in laying the groundwork for more consistent and higher-quality data right from the start, in gradually integrating controlled vocabularies into their documentation and publication practices, and thereby in preparing their valuable data holdings for contemporary use cases involving Linked Open Data."@en ;
+    dcterms:identifier "CGHQCS" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Minimaldatensatz-Empfehlung"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q17637604> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://wiki.deutsche-digitale-bibliothek.de/pages/viewpage.action?pageId=120422678> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181>,
+        <http://www.wikidata.org/entity/Q7991> .
+

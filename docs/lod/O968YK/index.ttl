@@ -1,0 +1,22 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/O968YK> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Looted Art WWII Belgien"@de ;
+    dcterms:description "Die auf dieser Website zugängliche Datenbank enthält Informationen zu nicht wiedergefundenen Kunstwerken, die während des Zweiten Weltkriegs während der Besatzung Belgiens von Privatpersonen und öffentlichen Einrichtungen geplündert wurden."@de,
+        "The database accessible on this website contains information on unrecovered artworks that were looted from private individuals and public institutions during the Second World War, during the occupation of Belgium."@en ;
+    dcterms:identifier "O968YK" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Looted Art WWII Belgien"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://lootedart.belgium.be/en> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493181> .
+

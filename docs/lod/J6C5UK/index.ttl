@@ -1,0 +1,26 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/J6C5UK> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Sensibles Sammlungsgut in Universitätssammlungen. Handreichung für einen Einstieg in die Provenienzforschung (2024)"@de ;
+    dcterms:description "Die Handreichung \"Sensibles Sammlungsgut in Universitätssammlungen. Handreichung für einen Einstieg in die Provenienzforschung\" wurde im Sommersemester 2019 in einem Seminar zum Thema Provenienzforschung in wissenschaftlichen Sammlungen, Museen und Archiven an der Justus-Liebig-Universität Gießen erarbeitet, um einen ersten Einstieg in die Thematik zu sensiblem Sammlungsgut zu ermöglichen. Seitdem wurde sie mehrfach aktualisiert, zuletzt im Dezember 2024. Zitiervorschlag: Theiß, A., & Weber, C. (2024). Sensibles Sammlungsgut in Universitätssammlungen. Handreichung für einen Einstieg in die Provenienzforschung. Koordinierungsstelle für wissenschaftliche Universitätssammlungen in Deutschland. https://wissenschaftliche-sammlungen.de/de/service-material/materialien/handreichung-fuer-einen-einstieg-die-provenienzforschung"@de,
+        "The guide \"Sensibles Sammlungsgut in Universitätssammlungen. Handreichung für einen Einstieg in die Provenienzforschung (Sensitive Collection Holdings in University Collections: A Guide to Getting Started in Provenance Research)\" was developed during the summer semester of 2019 as part of a seminar on provenance research in academic collections, museums, and archives at Justus Liebig University Giessen, with the aim of providing an initial introduction to the subject of sensitive collection holdings. Since then, it has been updated several times, most recently in December 2024. Suggested Citation: Theiß, A., & Weber, C. (2024). Sensibles Sammlungsgut in Universitätssammlungen. Handreichung für einen Einstieg in die Provenienzforschung. Koordinierungsstelle für wissenschaftliche Universitätssammlungen in Deutschland. https://wissenschaftliche-sammlungen.de/de/service-material/materialien/handreichung-fuer-einen-einstieg-die-provenienzforschung"@en ;
+    dcterms:identifier "J6C5UK" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Sensibles Sammlungsgut in Universitätssammlungen. Handreichung für einen Einstieg in die Provenienzforschung (2024)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q17637604>,
+        <http://www.wikidata.org/entity/Q9465> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://wissenschaftliche-sammlungen.de/de/service-material/materialien/handreichung-fuer-einen-einstieg-die-provenienzforschung> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181> .
+

@@ -1,0 +1,22 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/QNERDH> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "AmaniStadeProject"@de ;
+    dcterms:description "Im Mai 2022 starteten die Museen Stade das Provenienzforschungsprojekt „Die Karl-Braun-Sammlung und die Rolle des Amani-Instituts während der deutschen Kolonialzeit in Tansania“, das in Zusammenarbeit mit dem National Institute for Medical Research (NIMR) durchgeführt und vom Deutschen Zentrum Kulturgutverluste gefördert wird. Gegenstand der Forschung ist eine Sammlung von fast 600 Kulturgütern, die dem heutigen Tansania zugeordnet werden. Ziel des Projekts ist es, das Netzwerk des Objekttransfers im Kontext des Amani-Instituts zu erarbeiten und sich den Geschichten der Herrschaft und Ausbeutung durch die Kolonialinstitution zu nähern. Das Wiki dient dazu, verschiedene Forschungsergebnisse zusammenzuführen und Einblicke in den laufenden Forschungsprozess zu gewähren. Die Plattform wird bewusst als „Work in Progress“ veröffentlicht, mit dem Ziel, externe Impulse anzuregen und aufzunehmen."@de,
+        "In May 2022, the Museen Stade launched the provenance research project „The Karl Braun collection and the role of the Amani Institute during the German colonial period in Tanzania“, which is being realised in cooperation with the National Institute for Medical Research (NIMR) and funded by the German Lost Art Foundation. Research is being conducted on a collection of almost 600 cultural objects that are attributed to present-day Tanzania. The aim of the project is to work out the network of object transfer in the context of the Amani Institute and to approach the histories of domination and exploitation of the colonial institution. The wiki serves to bring together different research results and provides insights into the ongoing research process. The platform is deliberately published as a “work in progress”, with the aim of stimulating and absorbing external impulses."@en ;
+    dcterms:identifier "QNERDH" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "AmaniStadeProject"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://sammlung-braun.museen-stade.de/doku.php?id=start> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493176> .
+

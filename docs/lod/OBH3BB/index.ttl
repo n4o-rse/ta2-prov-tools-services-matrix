@@ -1,0 +1,22 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/OBH3BB> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Görlitzer Adreßbuch ... einschließend die Vororte Groß- und Klein-Biesnitz und Weinhübel von 1949/50 (1949)"@de ;
+    dcterms:description "Görlitzer Adressbuch 1949/1950 einschließlich der Vororte Grog und Klein Biesnitz digitalisiert und bereitgestellt von der SLUB Dresden."@de,
+        "Görlitz Directory 1949/1950, including the suburbs of Grog and Klein Biesnitz, digitized and provided by the SLUB Dresden."@en ;
+    dcterms:identifier "OBH3BB" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Görlitzer Adreßbuch ... einschließend die Vororte Groß- und Klein-Biesnitz und Weinhübel von 1949/50 (1949)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <http://digital.slub-dresden.de/id414906306-19490000/1> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181> .
+

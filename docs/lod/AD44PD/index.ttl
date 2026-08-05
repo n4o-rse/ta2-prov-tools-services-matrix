@@ -1,0 +1,21 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/AD44PD> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Große Deutsche Kunstausstellungen 1937 – 1944"@de ;
+    dcterms:description "GDK Research – Bildbasierte Forschungsplattform zu den Großen Deutschen Kunstausstellungen 1937-1944 in München. GDK Research publiziert unbekannte fotografische Dokumente zur staatlich geförderten Kunst der NS-Zeit, um die kritische Auseinandersetzung mit der Kunst- und Kulturpolitik des nationalsozialistischen Regimes auf eine breitere, quellengestützte Grundlage zu stellen."@de,
+        "GDK Research – An image-based research platform dedicated to the Great German Art Exhibitions (Große Deutsche Kunstausstellungen) held in Munich from 1937 to 1944. GDK Research publishes previously unknown photographic documents regarding state-sponsored art of the Nazi era, aiming to place the critical examination of the art and cultural policies of the National Socialist regime on a broader, source-based foundation."@en ;
+    dcterms:identifier "AD44PD" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Große Deutsche Kunstausstellungen 1937 – 1944"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.gdk-research.de/db/apsisa.dll/ete> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175> .
+

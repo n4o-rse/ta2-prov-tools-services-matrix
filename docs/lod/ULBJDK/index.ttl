@@ -1,0 +1,23 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/ULBJDK> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Empfehlungen zum Umgang mit Objekten aus kolonialen Kontexten in den Bundesmuseen Österreichs (2023)"@de ;
+    dcterms:description "Das Ziel der Empfehlung des Beratungsgremiums für Handlungsrahmen zu Beständen österreichischer Bundesmuseen aus kolonialen Kontexten ist es, die historischen Unrechtmäßigkeiten, die durch das Sammeln von Kulturgütern mit kolonialen Kontexten entstanden sind, zu beheben, die Interessen der unterschiedlichen involvierten Seiten besser zu verstehen und sich mit dem Erbe des Kolonialismus auseinander zu setzen. Zitiervorschlag: Bundesministerium für Kunst, Kultur, öffentlichen Dienst und Sport, Sektion IV – Kunst und Kultur (Hrsg.). (2023). Empfehlungen zum Umgang mit Objekten aus kolonialen Kontexten in den Bundesmuseen Österreichs. https://www.bmwkms.gv.at/themen/kunst-und-kultur/service-kunst-und-kultur/beiraete-und-gremien/beratungsgremium-zu-bestaenden-bundesmuseen-aus-kolonialen-kontexten.html"@de,
+        "The objective of the recommendations issued by the Advisory Board on Frameworks for Action regarding Collections from Colonial Contexts in Austrian Federal Museums is to redress the historical injustices resulting from the acquisition of cultural property within colonial contexts, to foster a better understanding of the interests of the various parties involved, and to engage with the legacy of colonialism. Suggested Citation: Bundesministerium für Kunst, Kultur, öffentlichen Dienst und Sport, Sektion IV – Kunst und Kultur (Hrsg.). (2023). Empfehlungen zum Umgang mit Objekten aus kolonialen Kontexten in den Bundesmuseen Österreichs. https://www.bmwkms.gv.at/themen/kunst-und-kultur/service-kunst-und-kultur/beiraete-und-gremien/beratungsgremium-zu-bestaenden-bundesmuseen-aus-kolonialen-kontexten.html"@en ;
+    dcterms:identifier "ULBJDK" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Empfehlungen zum Umgang mit Objekten aus kolonialen Kontexten in den Bundesmuseen Österreichs (2023)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q17637604> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.bmkoes.gv.at/kunst-und-kultur/service-kunst-und-kultur/beiraete-und-gremien/beratungsgremium-zu-bestaenden-bundesmuseen-aus-kolonialen-kontexten.html> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q7991> .
+

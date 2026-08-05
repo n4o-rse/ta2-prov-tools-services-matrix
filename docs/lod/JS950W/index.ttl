@@ -1,0 +1,25 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/JS950W> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Deutsche Digitale Bibliothek (DDB)"@de ;
+    dcterms:description "Die Deutsche Digitale Bibliothek (DDB) ermöglicht den Zugang zum digitalisierten kulturellen und wissenschaftlichen Erbe Deutschlands. Sie verzeichnet neben Büchern und Texten auch Archivalien, Bilder und Fotografien, Skulpturen, Musikstücke und andere Tondokumente, Filme und Noten, Gemälde, Handschriften und vieles mehr. Die Objekte können angesehen und häufig auch heruntergeladen werden können."@de,
+        "The Deutsche Digitale Bibliothek (DDB) provides access to Germany’s digitised cultural and academic heritage. In addition to books and texts, it also includes archival materials, images and photographs, sculptures, musical works and other audio recordings, films and sheet music, paintings, manuscripts and much more. The items can be viewed and, in many cases, downloaded."@en ;
+    dcterms:identifier "JS950W" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Deutsche Digitale Bibliothek (DDB)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.deutsche-digitale-bibliothek.de> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181> .
+

@@ -1,0 +1,21 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/LWBAS6> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Arolsen Archives"@de ;
+    dcterms:description "Auf der Webseite sind 30 Millionen Original-Dokumente online verfügbar. Dazu gehören Bestände aus der Nachkriegszeit über Displaced Persons – etwa Fragebögen der International Refugee Organization (IRO), oft mit Fotos der Menschen. Millionen individuelle Unterlagen zu einzelnen Häftlingen aus den Konzentrationslagern, Ghettos, Gefängnissen und anderen NS-Haftanstalten oder auch Listen zu Deportationen dokumentieren die Verfolgungswege der NS-Opfer."@de,
+        "There are 30 million original documents available online on the website. These include postwar records on displaced persons—such as questionnaires from the International Refugee Organization (IRO), often accompanied by photographs of the individuals. Millions of individual records on prisoners from concentration camps, ghettos, prisons, and other Nazi detention facilities, as well as lists of deportations, document the paths of persecution taken by Nazi victims."@en ;
+    dcterms:identifier "LWBAS6" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Arolsen Archives"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://arolsen-archives.org/suchen-erkunden/suche-online-archiv/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175> .
+

@@ -1,0 +1,24 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/WZX1A6> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Quellen zur Kolonialgeschichte"@de ;
+    dcterms:description "Das Bundesarchiv verwahrt eine Vielzahl authentischer Quellen zur deutschen Kolonialzeit (1884-1918), die einen differenzierten Blick auf das damalige Geschehen erlauben. Eine zentrale Stellung nimmt die Überlieferung des Reichskolonialamts ein, das von Berlin aus die Verwaltung der deutschen Kolonien in Afrika und dem Pazifik steuerte. Die erhaltenen über 10.000 Akten des zentralen Bundesarchiv-Bestands Reichskolonialamt können nahezu vollständig online genutzt werden. Sie geben Einblick in die Entstehung grundlegender politischer Entscheidungen und rechtlicher Regelungen, den Verwaltungsaufbau in den Kolonien, Wirtschafts- und Verkehrsinfrastrukturen, Beziehungen zu den Einheimischen, bewaffnete Auseinandersetzungen, Forschungsexpeditionen, Missions- und Schulwesen und mehr."@de,
+        "The German Federal Archives hold a wealth of authentic sources relating to the German colonial era (1884–1918), which provide a nuanced perspective on the events of that time. Of particular significance is the collection of records from the Reichskolonialamt, which oversaw the administration of the German colonies in Africa and the Pacific from Berlin. The more than 10,000 files preserved in the Federal Archives’ central collection on the Reichskolonialamt are almost entirely available online. They provide insight into the development of fundamental political decisions and legal regulations, the administrative structure in the colonies, economic and transport infrastructure, relations with the local population, armed conflicts, research expeditions, missionary and educational activities, and more."@en ;
+    dcterms:identifier "WZX1A6" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Quellen zur Kolonialgeschichte"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.bundesarchiv.de/im-archiv-recherchieren/archivgut-recherchieren/nach-themen/kolonialgeschichte/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q7991> .
+

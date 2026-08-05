@@ -1,0 +1,21 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/RB4P76> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Handbuch zur Judaica Provenienzforschung: Zeremonialobjekte (2019)"@de ;
+    dcterms:description "Das Handbuch soll ein wesentlicher Schritt sein, Museums- oder Synagogen-Kuratoren, Auktionäre, Forscher, Überlebende oder deren Erben in ihren Forschungen zu unterstützen. Konkret soll es dazu führen, die Geschichte ritueller Objekte aus eigenen Sammlungen zu bestimmen und mehr über das Schicksal wichtiger Objekte zu erfahren, die vielleicht wähend des Holocaust verloren gingen. Zitiervorschlag: Cohen, V. J.-M., Heimann-Jelinek, F., & Weinberger, R. J. (2019). Handbuch zur Judaica Provenienzforschung: Zeremonialobjekte. https://art.claimscon.org/wp-content/uploads/2019/09/Judaica-Handbook-DE_17-Sep-2019.pdf"@de,
+        "This handbook is intended to serve as a crucial step in supporting museum or synagogue curators, auctioneers, researchers, survivors, and their heirs in their research. Specifically, it aims to enable them to determine the history of ritual objects within their own collections and to learn more about the fate of significant objects that may have been lost during the Holocaust. Suggested Citation: Cohen, V. J.-M., Heimann-Jelinek, F., & Weinberger, R. J. (2019). Handbuch zur Judaica Provenienzforschung: Zeremonialobjekte. https://art.claimscon.org/wp-content/uploads/2019/09/Judaica-Handbook-DE_17-Sep-2019.pdf"@en ;
+    dcterms:identifier "RB4P76" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Handbuch zur Judaica Provenienzforschung: Zeremonialobjekte (2019)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q17637604> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://art.claimscon.org/wp-content/uploads/2019/09/Judaica-Handbook-DE_17-Sep-2019.pdf> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175> .
+

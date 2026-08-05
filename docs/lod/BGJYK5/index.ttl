@@ -1,0 +1,21 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/BGJYK5> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Galerie Heinemann"@de ;
+    dcterms:description "Die Datenbank zur Galerie Heinemann, München, erschließt Informationen zu den Kunstwerken, die von der Galerie Heinemann gehandelt wurden. Grundlage für die Datenbank sind verschiedene Karteien und Geschäftsbücher der Galerie sowie weitere Kataloge und Fotografien."@de,
+        "The database for Galerie Heinemann in Munich provides information on the artworks that were sold by Galerie Heinemann. The database is based on various files and ledgers from the gallery, as well as additional catalogs and photographs."@en ;
+    dcterms:identifier "BGJYK5" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Galerie Heinemann"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://heinemann.gnm.de/de/willkommen.html> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175> .
+

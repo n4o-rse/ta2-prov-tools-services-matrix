@@ -1,0 +1,22 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/Q8CDIR> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Übersicht zu postkolonialen Provenienzforschungsprojekten im deutschsprachigen Raum"@de ;
+    dcterms:description "Die Liste umfasst Projekte zur Provenienzforschung zu Kultur- und Sammlungsgut aus kolonialen Kontexten an ethnologischen Museen und ethnografischen Sammlungen im deutschsprachigen Raum. Sie wurde von den Mitgliedern der AG Koloniale Provenienzen des Arbeitskreises Provenienzforschung e.V. erstellt, um einen Überblick über vorhandene Forschung und Kooperationen zu bieten und so mehr Transparenz in einem diversen Forschungsfeld zu schaffen. Die Liste umfasst Projekte seit 2012, erhebt keinen Anspruch auf Vollständigkeit und wird laufend ergänzt und aktualisiert."@de,
+        "The list includes projects for provenance research on cultural and collection items from colonial contexts at ethnological museums and ethnographic collections in German-speaking countries. It was created by the members of the AG (working group) Colonial Provenances of the Arbeitskreis Provenienzforschung e.V. in order to provide an overview of existing research and collaborations and thus create more transparency in a diverse research field. The list includes projects since 2012, does not claim to be complete and is constantly being supplemented and updated."@en ;
+    dcterms:identifier "Q8CDIR" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Übersicht zu postkolonialen Provenienzforschungsprojekten im deutschsprachigen Raum"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q17637604> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.postcolonial-provenance-research.com/ag-projekte/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493176> .
+

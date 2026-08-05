@@ -1,0 +1,24 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/RC5RQ2> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "CCC-Portal - Sammlungsgut aus kolonialen Kontexten"@de ;
+    dcterms:description "Die endgültige Version des von der DDB betriebenen CCC-Portals ging im Jahr 2024 online. Es gewährt Zugang zu Sammlungsgut aus kolonialen Kontexten in deutschen Kulturerbeeinrichtungen. Die ethnologischen, naturkundlichen, historischen sowie kunst- und kulturhistorischen Gegenstände stammen aus formalen Kolonialherrschaften sowie aus Gebieten, in denen informelle koloniale Strukturen herrschten oder die unter informellem Einfluss von Kolonialmächten standen. Der Fokus liegt auf Museumssammlungen, wobei auch Bestände anderer Kultursparten im Portal veröffentlicht werden, wenn sie diesen Kriterien entsprechen. Das Angebot richtet sich vorrangig an Personen und Organisationen aus Herkunftsstaaten und -gesellschaften, Vertreter*innen diasporischer Gemeinschaften, Akteur:innen der Zivilgesellschaft und Forschenden weltweit."@de,
+        "The final version of the CCC portal, operated by the DDB, went live in 2024. It provides access to collection items from colonial contexts held in German cultural heritage institutions. The ethnological, natural history, historical, and art and cultural history objects originate from formal colonial rule as well as from areas where informal colonial structures prevailed or that were under the informal influence of colonial powers. The focus is on museum collections, although holdings from other cultural sectors are also published on the portal if they meet these criteria. The resource is primarily aimed at individuals and organizations from countries and societies of origin, representatives of diaspora communities, civil society actors, and researchers worldwide."@en ;
+    dcterms:identifier "RC5RQ2" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "CCC-Portal - Sammlungsgut aus kolonialen Kontexten"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://ccc.deutsche-digitale-bibliothek.de/de> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q7991> .
+

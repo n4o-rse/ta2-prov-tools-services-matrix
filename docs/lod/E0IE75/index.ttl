@@ -1,0 +1,25 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/E0IE75> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Linked Art Data Model"@de ;
+    dcterms:description "Linked Art ist eine Anwendungsontologie, die auf CIDOC CRM basiert; der Anwendungsbereich des Datenmodells ist enger, da es sich im Besonderen auf Fallbeispiele aus Kunstmuseen bezieht und nicht auf den gesamten Kulturerbebereich. Die Getty Vokabulare dienen zudem als Hauptquelle für die domänenspezifische Terminologie. Linked Art ist ein Community-Projekt, das u.a. folgende Institutionen umfasst: ETH Zurich, Europeana, The Louvre, Met, MoMA, NY oder das Rijksmuseum."@de,
+        "Linked Art is an application ontology based on CIDOC CRM; the scope of the data model is narrower, as it specifically refers to use cases from art museums rather than the entire cultural heritage sector. The Getty Vocabularies also serve as the primary source for domain-specific terminology. Linked Art is a community project that includes the following institutions, among others: ETH Zurich, Europeana, The Louvre, the Met, MoMA, NY, and the Rijksmuseum."@en ;
+    dcterms:identifier "E0IE75" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Linked Art Data Model"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q1172480> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://linked.art/model/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181> .
+

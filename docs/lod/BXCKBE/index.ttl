@@ -1,0 +1,22 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/BXCKBE> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "PAESE - Provenienzforschung in außereuropäischen Sammlungen und der Ethnologie in Niedersachsen"@de ;
+    dcterms:description "Die PAESE-Verbunddatenbank versammelte von 2020 bis 2022 Objektkonvolute, die im Fokus der Forschung der am Projekt „Provenienzforschung in außereuropäischen Sammlungen und der Ethnologie in Niedersachsen“ beteiligten Institutionen standen. Seitdem die Datenbank ab 2022 vom Netzwerk Provenienzforschung in Niedersachsen weitergeführt wird, werden weitere Objektkonvolute dieser und anderer Institutionen in Niedersachsen eingespeist, die Sammlungsgut aus kolonialen Kontexten erforschen. Der Schwerpunkt liegt auf der Dokumentation der Herkunft der Objekte. Die ausgespielten Informationen bilden jeweils den aktuellen oder letzten Stand der Forschung ab und werden laufend ergänzt."@de,
+        "From 2020 to 2022, the PAESE consortium database compiled collections of objects that were the focus of research by the institutions participating in the project “Provenance Research in Non-European Collections and Ethnology in Lower Saxony.” Since the database has been maintained by the Provenance Research Network in Lower Saxony starting in 2022, additional collections from this and other institutions in Lower Saxony that research collection items from colonial contexts have been added. The focus is on documenting the provenance of the objects. The information provided reflects the current or most recent state of research and is continuously updated."@en ;
+    dcterms:identifier "BXCKBE" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "PAESE - Provenienzforschung in außereuropäischen Sammlungen und der Ethnologie in Niedersachsen"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.postcolonial-provenance-research.com/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493176> .
+

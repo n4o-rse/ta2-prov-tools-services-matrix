@@ -1,0 +1,21 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/BFFSF7> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Sonderarchiv Moskau beim Staatlichen Militärarchiv Moskau"@de ;
+    dcterms:description "Die privatgeführte Webseite gibt einen ersten Einblick in das „Sonderarchiv“ Moskau, das 1946 gegründet wurde. Neben dem „Sonderarchiv Moskau“ informiert die Website über die dortigen Arbeitsbedingungen und Archivbestände, zu denen unter anderem Akten und Archivgut aus Deutschland gehört, das von der Roten Armee in die Sowjetunion gebracht wurden."@de,
+        "This privately run website offers an initial insight into the ‘Sonderarchiv Moskau' which was founded in 1946. In addition to information about the 'Sonderarchiv Moskau' in Moscow, the website provides details of the working conditions there and the archive holdings, which among others include files and archival material from Germany that were brought to the Soviet Union by the Red Army."@en ;
+    dcterms:identifier "BFFSF7" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Sonderarchiv Moskau beim Staatlichen Militärarchiv Moskau"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <http://www.sonderarchiv.de/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493181> .
+

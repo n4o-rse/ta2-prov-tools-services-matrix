@@ -1,0 +1,22 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/VIAXCT> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Hinweise zu Quellen Stolpersteine Berlin"@de ;
+    dcterms:description "Die Berliner Koordinierungsstelle des von Gunter Demnig initiierten Kunstprojekts Stolpersteine stellt auf ihrer Website Hinweise zur Recherche von Informationen zu durch den Nationalsozialismus Verfolgten in relevanten Quellenbeständen gebündelt zusammen. Darunter befindet sich auch ein mehrseitiger Leitfaden, der mit Anlaufstellen, Beschreibung der Recherchemöglichkeiten, einer Übersicht zu Beständen und Benutzerhinweisen auf nationaler und internationaler Ebene versehenen ist."@de,
+        "The Berlin coordination office of the Stolpersteine art project, initiated by Gunter Demnig, has compiled on its website a collection of resources for researching information about victims of Nazi persecution in relevant archives. This includes a guide that provides contact information, descriptions of research options, an overview of collections, and user guidelines at both the national and international levels."@en ;
+    dcterms:identifier "VIAXCT" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Hinweise zu Quellen Stolpersteine Berlin"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493107>,
+        <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.stolpersteine-berlin.de/de/biografie/hinweise-zu-quellen> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175> .
+
