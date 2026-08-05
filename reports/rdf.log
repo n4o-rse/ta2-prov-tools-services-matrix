@@ -1,15 +1,14 @@
 # build_rdf — CSV to Turtle
 
-Started 2026-08-05 07:45:34 UTC
+Started 2026-08-05 08:51:48 UTC
 
 
 == Graph =======================================================
 
 == Definitions =================================================
-   WARN  [missing-definition] no definition for terminologien (Terminologien)
-   14 of 15 terms have a definition
+   15 of 15 terms have a definition
    276 entries, 15 vocabulary terms, 1 withdrawn entr(y|ies)
-   4631 triples
+   4681 triples
 
 == Validation ==================================================
    WARN  [shacl] 2 violation(s)
@@ -19,4 +18,4 @@ Started 2026-08-05 07:45:34 UTC
 == Output ======================================================
    wrote dist\matrix-v2.ttl
 
-Finished 2026-08-05 07:45:35 UTC
+Finished 2026-08-05 08:51:49 UTC

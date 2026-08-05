@@ -52,9 +52,12 @@
           "de": "Terminologien",
           "en": "Terminologies"
         },
-        "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XS9N8Q",
-        "provisional": true,
-        "definition": {}
+        "uri": "http://www.wikidata.org/entity/Q1725664",
+        "provisional": false,
+        "definition": {
+          "de": "In dieser Kategorie sind kontrollierte Vokabulare, Thesauri, Normdaten, Ontologien und Klassifikationen zusammengefasst, die zur einheitlichen Beschreibung von Objekten und Provenienzen dienen.",
+          "en": "This category encompasses controlled vocabularies, thesauri, authority data, ontologies, and classifications used for the standardized description of objects and provenances."
+        }
       },
       {
         "slug": "datenmodelle",
@@ -62,8 +65,8 @@
           "de": "Datenmodelle",
           "en": "Data Models"
         },
-        "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XNPMP7",
-        "provisional": true,
+        "uri": "http://www.wikidata.org/entity/Q1172480",
+        "provisional": false,
         "definition": {
           "de": "In dieser Kategorie sind Informationen zur Datenmodelierung zu finden, die zur Repräsentation der realen Welt in maschinenlesbarer Form beitragen. Dazu zählen Metadatenstandards, Metadatenschemas oder Datenmodelle.",
           "en": "In dieser Kategorie sind Informationen zur Datenmodelierung zu finden, die zur Repräsentation der realen Welt in maschinenlesbarer Form beitragen. Dazu zählen Metadatenstandards, Metadatenschemas oder Datenmodelle."
@@ -75,8 +78,8 @@
           "de": "Tools",
           "en": "Tools"
         },
-        "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XDHL7Q",
-        "provisional": true,
+        "uri": "http://www.wikidata.org/entity/Q107894005",
+        "provisional": false,
         "definition": {
           "de": "Chatbots, Apps/Software, Programme, die für Provenienzforschung und das Sammlungsmangement relevant sind bzw. benutzt werden können. Es handelt sich um technische Anwendungen, Angebote oder Lösungen, weshalb bei einer nicht eindeutigen Zuordnung zu einem spezifischen Entzugskontext alle Kontexte verknüpft/ausgewählt werden.",
           "en": "Chatbots, apps/software and programmes that are relevant to or can be used for provenance research and collection management. As these are technical applications, services or solutions, all contexts are linked or selected where there is no clear association with a specific context of removal."
@@ -88,8 +91,8 @@
           "de": "Datenmanagement-Systeme",
           "en": "Data Management Systems"
         },
-        "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/X27Z0Q",
-        "provisional": true,
+        "uri": "http://www.wikidata.org/entity/Q122900864",
+        "provisional": false,
         "definition": {
           "de": "In dieser Kategorie sind Forschungsumgebungen, relationale Datenbanken, Graph-Datenbanken zusammengefasst, die zur Verwaltung von Objektdaten benutzt werden können.",
           "en": "This category covers research environments, relational databases and graph databases that can be used to manage object data."
@@ -101,8 +104,8 @@
           "de": "Ethik",
           "en": "Ethics"
         },
-        "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XKD4LL",
-        "provisional": true,
+        "uri": "http://www.wikidata.org/entity/Q9465",
+        "provisional": false,
         "definition": {
           "de": "Handreichungen, Empfehlungen, Workbooks, Leitfäden etc. für diskriminierungssensible Umgänge mit Objekten, historischen Quellen und Daten.",
           "en": "Guidelines, recommendations, workbooks, handbooks, etc. for dealing with artefacts, historical sources and data in a way that is sensitive to issues of discrimination."
@@ -533,8 +536,8 @@
             "de": "Terminologien",
             "en": "Terminologies"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XS9N8Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q1725664",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -619,8 +622,8 @@
             "de": "Terminologien",
             "en": "Terminologies"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XS9N8Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q1725664",
+          "provisional": false
         },
         {
           "slug": "tools",
@@ -628,8 +631,8 @@
             "de": "Tools",
             "en": "Tools"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XDHL7Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q107894005",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -687,8 +690,8 @@
             "de": "Terminologien",
             "en": "Terminologies"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XS9N8Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q1725664",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -737,8 +740,8 @@
             "de": "Terminologien",
             "en": "Terminologies"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XS9N8Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q1725664",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -814,8 +817,8 @@
             "de": "Terminologien",
             "en": "Terminologies"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XS9N8Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q1725664",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -900,8 +903,8 @@
             "de": "Terminologien",
             "en": "Terminologies"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XS9N8Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q1725664",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -986,8 +989,8 @@
             "de": "Terminologien",
             "en": "Terminologies"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XS9N8Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q1725664",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -1072,8 +1075,8 @@
             "de": "Terminologien",
             "en": "Terminologies"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XS9N8Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q1725664",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -1158,8 +1161,8 @@
             "de": "Terminologien",
             "en": "Terminologies"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XS9N8Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q1725664",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -1217,8 +1220,8 @@
             "de": "Terminologien",
             "en": "Terminologies"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XS9N8Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q1725664",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -1353,8 +1356,8 @@
             "de": "Terminologien",
             "en": "Terminologies"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XS9N8Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q1725664",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -1439,8 +1442,8 @@
             "de": "Terminologien",
             "en": "Terminologies"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XS9N8Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q1725664",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -1516,8 +1519,8 @@
             "de": "Terminologien",
             "en": "Terminologies"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XS9N8Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q1725664",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -1593,8 +1596,8 @@
             "de": "Terminologien",
             "en": "Terminologies"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XS9N8Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q1725664",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -1679,8 +1682,8 @@
             "de": "Terminologien",
             "en": "Terminologies"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XS9N8Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q1725664",
+          "provisional": false
         },
         {
           "slug": "datenmodelle",
@@ -1688,8 +1691,8 @@
             "de": "Datenmodelle",
             "en": "Data Models"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XNPMP7",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q1172480",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -1774,8 +1777,8 @@
             "de": "Terminologien",
             "en": "Terminologies"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XS9N8Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q1725664",
+          "provisional": false
         },
         {
           "slug": "datenmodelle",
@@ -1783,8 +1786,8 @@
             "de": "Datenmodelle",
             "en": "Data Models"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XNPMP7",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q1172480",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -1869,8 +1872,8 @@
             "de": "Terminologien",
             "en": "Terminologies"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XS9N8Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q1725664",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -1928,8 +1931,8 @@
             "de": "Terminologien",
             "en": "Terminologies"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XS9N8Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q1725664",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -1969,8 +1972,8 @@
             "de": "Terminologien",
             "en": "Terminologies"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XS9N8Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q1725664",
+          "provisional": false
         },
         {
           "slug": "tools",
@@ -1978,8 +1981,8 @@
             "de": "Tools",
             "en": "Tools"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XDHL7Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q107894005",
+          "provisional": false
         },
         {
           "slug": "ethik",
@@ -1987,8 +1990,8 @@
             "de": "Ethik",
             "en": "Ethics"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XKD4LL",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q9465",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -2046,8 +2049,8 @@
             "de": "Terminologien",
             "en": "Terminologies"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XS9N8Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q1725664",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -2132,8 +2135,8 @@
             "de": "Datenmodelle",
             "en": "Data Models"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XNPMP7",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q1172480",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -2209,8 +2212,8 @@
             "de": "Terminologien",
             "en": "Terminologies"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XS9N8Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q1725664",
+          "provisional": false
         },
         {
           "slug": "datenmodelle",
@@ -2218,8 +2221,8 @@
             "de": "Datenmodelle",
             "en": "Data Models"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XNPMP7",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q1172480",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -2499,8 +2502,8 @@
             "de": "Tools",
             "en": "Tools"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XDHL7Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q107894005",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -2585,8 +2588,8 @@
             "de": "Terminologien",
             "en": "Terminologies"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XS9N8Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q1725664",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -2680,8 +2683,8 @@
             "de": "Ethik",
             "en": "Ethics"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XKD4LL",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q9465",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -3777,8 +3780,8 @@
             "de": "Terminologien",
             "en": "Terminologies"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XS9N8Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q1725664",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -4190,8 +4193,8 @@
             "de": "Datenmanagement-Systeme",
             "en": "Data Management Systems"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/X27Z0Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q122900864",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -6987,8 +6990,8 @@
             "de": "Terminologien",
             "en": "Terminologies"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XS9N8Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q1725664",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -8173,8 +8176,8 @@
             "de": "Ethik",
             "en": "Ethics"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XKD4LL",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q9465",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -8404,8 +8407,8 @@
             "de": "Ethik",
             "en": "Ethics"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XKD4LL",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q9465",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -8822,8 +8825,8 @@
             "de": "Ethik",
             "en": "Ethics"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XKD4LL",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q9465",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -9027,8 +9030,8 @@
             "de": "Ethik",
             "en": "Ethics"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XKD4LL",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q9465",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -10720,8 +10723,8 @@
             "de": "Tools",
             "en": "Tools"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XDHL7Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q107894005",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -11302,8 +11305,8 @@
             "de": "Terminologien",
             "en": "Terminologies"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XS9N8Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q1725664",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -11447,8 +11450,8 @@
             "de": "Tools",
             "en": "Tools"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XDHL7Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q107894005",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -11533,8 +11536,8 @@
             "de": "Tools",
             "en": "Tools"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XDHL7Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q107894005",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -11619,8 +11622,8 @@
             "de": "Tools",
             "en": "Tools"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XDHL7Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q107894005",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -11705,8 +11708,8 @@
             "de": "Terminologien",
             "en": "Terminologies"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XS9N8Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q1725664",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -11782,8 +11785,8 @@
             "de": "Terminologien",
             "en": "Terminologies"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XS9N8Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q1725664",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -11868,8 +11871,8 @@
             "de": "Terminologien",
             "en": "Terminologies"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XS9N8Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q1725664",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -12145,8 +12148,8 @@
             "de": "Tools",
             "en": "Tools"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XDHL7Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q107894005",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -12231,8 +12234,8 @@
             "de": "Tools",
             "en": "Tools"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XDHL7Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q107894005",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -12317,8 +12320,8 @@
             "de": "Tools",
             "en": "Tools"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XDHL7Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q107894005",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -12403,8 +12406,8 @@
             "de": "Datenmodelle",
             "en": "Data Models"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XNPMP7",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q1172480",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -12975,8 +12978,8 @@
             "de": "Ethik",
             "en": "Ethics"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XKD4LL",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q9465",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -13016,8 +13019,8 @@
             "de": "Ethik",
             "en": "Ethics"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XKD4LL",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q9465",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -13057,8 +13060,8 @@
             "de": "Ethik",
             "en": "Ethics"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XKD4LL",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q9465",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -13362,8 +13365,8 @@
             "de": "Ethik",
             "en": "Ethics"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XKD4LL",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q9465",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -13453,8 +13456,8 @@
             "de": "Terminologien",
             "en": "Terminologies"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XS9N8Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q1725664",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -13571,8 +13574,8 @@
             "de": "Tools",
             "en": "Tools"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XDHL7Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q107894005",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -13689,8 +13692,8 @@
             "de": "Tools",
             "en": "Tools"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XDHL7Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q107894005",
+          "provisional": false
         },
         {
           "slug": "ethik",
@@ -13698,8 +13701,8 @@
             "de": "Ethik",
             "en": "Ethics"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XKD4LL",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q9465",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -13784,8 +13787,8 @@
             "de": "Terminologien",
             "en": "Terminologies"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XS9N8Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q1725664",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -14211,8 +14214,8 @@
             "de": "Tools",
             "en": "Tools"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XDHL7Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q107894005",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -14243,8 +14246,8 @@
             "de": "Datenmodelle",
             "en": "Data Models"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XNPMP7",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q1172480",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -14311,8 +14314,8 @@
             "de": "Ethik",
             "en": "Ethics"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XKD4LL",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q9465",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -14466,8 +14469,8 @@
             "de": "Terminologien",
             "en": "Terminologies"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XS9N8Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q1725664",
+          "provisional": false
         }
       ],
       "contexts": []
@@ -14583,8 +14586,8 @@
             "de": "Terminologien",
             "en": "Terminologies"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XS9N8Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q1725664",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -14669,8 +14672,8 @@
             "de": "Terminologien",
             "en": "Terminologies"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XS9N8Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q1725664",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -14764,8 +14767,8 @@
             "de": "Datenmodelle",
             "en": "Data Models"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XNPMP7",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q1172480",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -14805,8 +14808,8 @@
             "de": "Datenmanagement-Systeme",
             "en": "Data Management Systems"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/X27Z0Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q122900864",
+          "provisional": false
         }
       ],
       "contexts": []
@@ -14827,8 +14830,8 @@
             "de": "Datenmanagement-Systeme",
             "en": "Data Management Systems"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/X27Z0Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q122900864",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -14913,8 +14916,8 @@
             "de": "Datenmanagement-Systeme",
             "en": "Data Management Systems"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/X27Z0Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q122900864",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -14999,8 +15002,8 @@
             "de": "Datenmanagement-Systeme",
             "en": "Data Management Systems"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/X27Z0Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q122900864",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -15085,8 +15088,8 @@
             "de": "Datenmanagement-Systeme",
             "en": "Data Management Systems"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/X27Z0Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q122900864",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -15171,8 +15174,8 @@
             "de": "Datenmanagement-Systeme",
             "en": "Data Management Systems"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/X27Z0Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q122900864",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -15257,8 +15260,8 @@
             "de": "Datenmanagement-Systeme",
             "en": "Data Management Systems"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/X27Z0Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q122900864",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -15343,8 +15346,8 @@
             "de": "Datenmanagement-Systeme",
             "en": "Data Management Systems"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/X27Z0Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q122900864",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -15538,8 +15541,8 @@
             "de": "Ethik",
             "en": "Ethics"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XKD4LL",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q9465",
+          "provisional": false
         }
       ],
       "contexts": [
@@ -15570,8 +15573,8 @@
             "de": "Tools",
             "en": "Tools"
           },
-          "uri": "https://w3id.org/n4o-metadata/prov-matrix/term/XDHL7Q",
-          "provisional": true
+          "uri": "http://www.wikidata.org/entity/Q107894005",
+          "provisional": false
         }
       ],
       "contexts": [

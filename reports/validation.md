@@ -3,7 +3,7 @@
 276 entries read from `data\raw\Matrix_Slg_V2.xlsx`.
 
 - errors: **0**
-- warnings: 10
+- warnings: 6
 - normalisation findings: 5 (each covers several cells — see the log)
 
 ## Findings by code
@@ -14,8 +14,6 @@
 | FIX | normalised | 4 |
 | WARN | duplicate-label | 1 |
 | WARN | duplicate-url | 1 |
-| WARN | header-drift | 3 |
-| WARN | missing-definition | 1 |
 | WARN | no-context | 2 |
 | WARN | url-scheme | 1 |
 | WARN | url-space | 1 |

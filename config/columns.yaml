@@ -110,7 +110,6 @@ types:
 
   - slug: recherche-ressourcen
     xlsx: "Recherche und Ressourcen"
-    xlsx_definitions: "Recherche und Ressource"   # the sheets disagree; plural wins
     label: {de: "Recherche und Ressourcen", en: "Research and Resources"}
     wikidata: "Q135493136"
     dcat_class: "dcat:Dataset"
@@ -126,16 +125,17 @@ types:
   - slug: terminologien
     xlsx: "Terminologien"
     label: {de: "Terminologien", en: "Terminologies"}
-    wikidata: null
-    dcat_class: "dcat:Resource"
+    wikidata: "Q1725664"        # terminology
+    # Controlled vocabularies, thesauri and authority files are curated data
+    # that can be downloaded — the one new type that really is a dataset.
+    dcat_class: "dcat:Dataset"
     since: v2
     supersedes: [digitale-anwendungen]
-    missing_definition: true      # absent from the definitions sheet entirely
 
   - slug: datenmodelle
     xlsx: "Datenmodelle"
     label: {de: "Datenmodelle", en: "Data Models"}
-    wikidata: null
+    wikidata: "Q1172480"        # data model
     dcat_class: "dcat:Resource"
     since: v2
     supersedes: [digitale-anwendungen]
@@ -143,7 +143,7 @@ types:
   - slug: tools
     xlsx: "Tools"
     label: {de: "Tools", en: "Tools"}
-    wikidata: null
+    wikidata: "Q107894005"      # digital tool
     dcat_class: "dcat:Resource"
     since: v2
     supersedes: [digitale-anwendungen]
@@ -151,7 +151,7 @@ types:
   - slug: datenmanagement-systeme
     xlsx: "Datenmanagement-Systeme"
     label: {de: "Datenmanagement-Systeme", en: "Data Management Systems"}
-    wikidata: null
+    wikidata: "Q122900864"      # not resolvable via search — please confirm
     dcat_class: "dcat:Resource"
     since: v2
     supersedes: [digitale-anwendungen]
@@ -159,7 +159,10 @@ types:
   - slug: ethik
     xlsx: "Ethik"
     label: {de: "Ethik", en: "Ethics"}
-    wikidata: null
+    # wd:Q9465 is the discipline of ethics rather than a kind of resource. That
+    # is acceptable for dcterms:type, which takes a category concept, but it is
+    # the one type that reads more like a theme than a type.
+    wikidata: "Q9465"           # ethics
     dcat_class: "dcat:Resource"
     since: v2
 
@@ -218,7 +221,6 @@ contexts:
 
   - slug: secret-sacred
     xlsx: "Secret / Sacred Objects"
-    xlsx_definitions: "Secret/Sacred Objects"
     # Spaced on purpose: the slash separates two distinct concepts rather than
     # joining them into one, and the spacing is what makes that readable.
     label: {de: "Secret / Sacred Objects", en: "Secret / Sacred Objects"}
@@ -227,7 +229,6 @@ contexts:
 
   - slug: naturkunde
     xlsx: "Naturkunde / Naturwissenschaft"
-    xlsx_definitions: "Naturkunde/Naturwissenschaft"
     label:
       de: "Naturkunde / Naturwissenschaft"
       en: "Natural History / Natural Sciences"

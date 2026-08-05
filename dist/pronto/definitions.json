@@ -35,7 +35,10 @@
         "de": "Terminologien",
         "en": "Terminologies"
       },
-      "definition": {}
+      "definition": {
+        "de": "In dieser Kategorie sind kontrollierte Vokabulare, Thesauri, Normdaten, Ontologien und Klassifikationen zusammengefasst, die zur einheitlichen Beschreibung von Objekten und Provenienzen dienen.",
+        "en": "This category encompasses controlled vocabularies, thesauri, authority data, ontologies, and classifications used for the standardized description of objects and provenances."
+      }
     },
     {
       "term": {

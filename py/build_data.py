@@ -387,6 +387,105 @@ def read_definitions(config: dict, log: Log,
     return definitions
 
 
+def check_vocabulary_alignment(config: dict, log: Log) -> None:
+    """Compare the term mappings in the sheet with the ones in columns.yaml.
+
+    Both now carry the same statements — a Wikidata item and a DCAT class per
+    term. That is duplication, and duplication drifts. The modelling decision
+    stays in the configuration, because it is not editorial content and has to
+    survive a spreadsheet being re-sorted; the sheet is the place where the
+    working group records and discusses it. Checking one against the other means
+    an edit in either is noticed on the next build instead of being silently
+    ignored, which is what would happen otherwise: the pipeline never reads
+    those two columns.
+    """
+    log.section("Vocabulary alignment")
+    workbook = openpyxl.load_workbook(paths.SOURCE_XLSX, data_only=True)
+    sheet = workbook[config["source"]["sheets"]["definitions"]]
+
+    rows = list(sheet.iter_rows(values_only=True))
+    header = [clean(cell, config) for cell in rows[0]]
+    column = {name: index for index, name in enumerate(header) if name}
+    for required in ("Spaltenüberschrift", "ID (Wikidata)", "DCAT-ID"):
+        if required not in column:
+            log.info(f"column {required!r} not in the definitions sheet — "
+                     f"skipping the comparison")
+            return
+
+    def cell(row, name):
+        value = clean(row[column[name]], config)
+        return "" if value in ("-", "TODO") else value
+
+    in_sheet = {clean(row[column["Spaltenüberschrift"]], config): row
+                for row in rows[1:] if row and row[column["Spaltenüberschrift"]]}
+    by_key = {header_key(name): name for name in in_sheet}
+
+    checked = mismatches = 0
+
+    def compare(what: str, sheet_value: str, config_value: str, term: str) -> None:
+        nonlocal checked, mismatches
+        if not sheet_value:
+            return                       # still TODO in the sheet: not a conflict
+        checked += 1
+        if sheet_value == config_value:
+            return
+        mismatches += 1
+        log.issue("WARN", "mapping-drift",
+                  f"{term}: sheet says {what} = {sheet_value!r}, "
+                  f"columns.yaml says {config_value!r}")
+        log.task("Abweichungen Sheet ↔ Konfiguration",
+                 f"**{term}**: im Blatt "
+                 f"{config['source']['sheets']['definitions']} steht "
+                 f"{what} = `{sheet_value}`, in `config/columns.yaml` "
+                 f"`{config_value}`. Eine der beiden Angaben muss angepasst "
+                 f"werden — publiziert wird die aus der Konfiguration.")
+
+    # --- the text fields: which DCAT property carries them ---------------
+    for field in config["fields"]:
+        row = in_sheet.get(by_key.get(header_key(field["xlsx"]), ""))
+        if row is not None:
+            compare("DCAT-ID", cell(row, "DCAT-ID"), field["dcat"], field["xlsx"])
+
+    # --- the two facets: which property connects them --------------------
+    for kind, sheet_row in (("types", "type"), ("contexts", "category")):
+        row = in_sheet.get(sheet_row)
+        if row is not None:
+            compare("DCAT-ID", cell(row, "DCAT-ID"),
+                    config["facets"][kind]["term_property"], sheet_row)
+
+    # --- the terms themselves --------------------------------------------
+    for kind in ("types", "contexts"):
+        for entry in active_terms(config, kind):
+            name = by_key.get(header_key(entry["xlsx"]))
+            if not name:
+                continue                 # already reported as a missing definition
+            row = in_sheet[name]
+            item = cell(row, "ID (Wikidata)")
+            # The sheet writes the prefixed form, the configuration the bare
+            # Q-number; comparing them raw would report a difference every time.
+            item = item[3:] if item.startswith("wd:") else item
+            compare("Wikidata", item, entry.get("wikidata") or "", name)
+            if kind == "types":
+                compare("DCAT-ID", cell(row, "DCAT-ID"),
+                        entry.get("dcat_class") or "", name)
+            else:
+                compare("DCAT-ID", cell(row, "DCAT-ID"),
+                        config["facets"]["contexts"]["term_property"], name)
+
+    # --- terms in the sheet that the configuration does not know ---------
+    known = {header_key(entry["xlsx"])
+             for kind in ("types", "contexts") for entry in config[kind]}
+    known |= {header_key(field["xlsx"]) for field in config["fields"]}
+    known |= {header_key(name) for name in ("type", "category")}
+    for name in in_sheet:
+        if header_key(name) not in known:
+            log.issue("WARN", "unknown-term",
+                      f"the definitions sheet describes {name!r}, which is not "
+                      f"in columns.yaml and therefore not published")
+
+    log.info(f"{checked} mapping(s) compared, {mismatches} mismatch(es)")
+
+
 # ---------------------------------------------------------------------------
 # Fingerprint: what changed in the export since last time
 # ---------------------------------------------------------------------------
@@ -1068,6 +1167,7 @@ def main() -> int:
     seed_registry_from_v1(log)
     records, shape = read_workbook(config, log)
     definitions = read_definitions(config, log, shape["headers"])
+    check_vocabulary_alignment(config, log)
     registry = assign_identifiers(records, config, log)
     settled = sum(1 for record in records
                   if record["id"] == record["_sheet_id"])

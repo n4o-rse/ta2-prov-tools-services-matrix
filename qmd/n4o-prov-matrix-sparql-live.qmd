@@ -138,7 +138,7 @@ print(f"\n{len(rows)} rows")
 
 ## Step 4 — Terminologien für koloniale Kontexte
 
-Zwei Facetten kombiniert — das, was die Filteransicht mit Häkchen macht, hier als Abfrage. Beide Bedingungen im selben Muster bedeuten UND.
+Zwei Facetten kombiniert — das, was die Filteransicht mit Häkchen macht, hier als Abfrage. Beide Bedingungen im selben Muster bedeuten UND. Die Begriffe werden absichtlich über ihr Label angesteuert und nicht über ihre URI: bekommt ein Begriff später ein anderes Wikidata-Item, bleibt die Abfrage gültig.
 
 ```{pyodide}
 #| autorun: false
@@ -150,8 +150,11 @@ g = base
 rows = show(g, """
 SELECT ?titel ?beschreibung
 WHERE {
-  ?eintrag dct:type    term:XS9N8Q ;
-           dcat:theme  wd:Q135493176 ;
+  ?typ     skos:prefLabel "Terminologien"@de .
+  ?kontext skos:prefLabel
+           "Kultur- und Sammlungsgut aus kolonialen Kontexten"@de .
+  ?eintrag dct:type    ?typ ;
+           dcat:theme  ?kontext ;
            dct:title   ?titel ;
            dct:description ?beschreibung .
   FILTER (lang(?titel) = "de")
@@ -250,25 +253,28 @@ for r in rows:
 print(f"\n{len(rows)} rows")
 ```
 
-## Step 8 — Welche Begriffe warten noch auf ein Wikidata-Item?
+## Step 8 — Wie ist das Vokabular an Wikidata angebunden?
 
-Die in Version 2 neu hinzugekommenen Typen haben noch keine Q-ID und tragen deshalb eine vorläufige URI im eigenen Namensraum. Der Graph sagt das selbst, statt es einer Konfigurationsdatei zu überlassen — diese Abfrage ist die To-do-Liste für das Vokabular.
+Jeder Begriff mit seiner URI und seinem Status. Begriffe ohne Q-ID tragen eine vorläufige URI im eigenen Namensraum und sind im Graphen mit <code>adms:status "provisional"</code> markiert — die Spalte <code>?status</code> ist damit die To-do-Liste für das Vokabular, direkt aus den Daten statt aus einer Konfigurationsdatei. Steht dort überall <code>—</code>, ist die Anbindung vollständig.
 
 ```{pyodide}
 #| autorun: false
-#| label: query-provisorische-begriffe
+#| label: query-vokabular-anbindung
 assert "base" in dir(), "Run the 'load-graph' cell first."
 
 g = base
 
 rows = show(g, """
-SELECT ?begriff ?uri
+SELECT ?schema ?begriff ?uri ?status
 WHERE {
-  ?uri adms:status "provisional" ;
+  ?uri skos:inScheme ?s ;
        skos:prefLabel ?begriff .
+  ?s skos:prefLabel ?schema .
+  OPTIONAL { ?uri adms:status ?status }
   FILTER (lang(?begriff) = "de")
+  FILTER (lang(?schema) = "de")
 }
-ORDER BY ?begriff""")
+ORDER BY ?schema ?begriff""")
 
 for r in rows:
     print(" | ".join(f"{k}={v}" for k, v in r.items() if v is not None))

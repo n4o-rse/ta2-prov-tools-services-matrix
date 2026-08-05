@@ -1,11 +1,10 @@
 # build_pronto — the front-end export
 
-Started 2026-08-05 07:45:35 UTC
+Started 2026-08-05 08:51:49 UTC
 
 
 == Definitions =================================================
-   WARN  [missing-definition] no definition for terminologien (Terminologien)
-   14 of 15 terms have a definition
+   15 of 15 terms have a definition
 
 == Outputs =====================================================
    wrote dist\pronto\data.csv
@@ -15,4 +14,4 @@ Started 2026-08-05 07:45:35 UTC
    wrote dist\pronto\README.md
    276 entries, 20 columns
 
-Finished 2026-08-05 07:45:36 UTC
+Finished 2026-08-05 08:51:49 UTC

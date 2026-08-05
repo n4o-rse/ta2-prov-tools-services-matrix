@@ -52,11 +52,11 @@ URIs are persistent and citable, and emitted in the graph with
 
 | type | change | Wikidata |
 |---|---|---|
-| Terminologien | added in v2 | **missing** — provisional URI minted |
-| Datenmodelle | added in v2 | **missing** — provisional URI minted |
-| Tools | added in v2 | **missing** — provisional URI minted |
-| Datenmanagement-Systeme | added in v2 | **missing** — provisional URI minted |
-| Ethik | added in v2 | **missing** — provisional URI minted |
+| Terminologien | added in v2 | Q1725664 |
+| Datenmodelle | added in v2 | Q1172480 |
+| Tools | added in v2 | Q107894005 |
+| Datenmanagement-Systeme | added in v2 | Q122900864 |
+| Ethik | added in v2 | Q9465 |
 | Digitale Anwendungen | retired, split into terminologien, datenmodelle, tools, datenmanagement-systeme | — |
 
 Types without a Wikidata item are published under a provisional

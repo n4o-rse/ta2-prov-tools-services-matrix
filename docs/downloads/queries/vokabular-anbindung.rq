@@ -1,0 +1,29 @@
+# Wie ist das Vokabular an Wikidata angebunden?
+# Jeder Begriff mit seiner URI und seinem Status. Begriffe ohne Q-ID tragen
+# eine vorläufige URI im eigenen Namensraum und sind im Graphen mit
+# <code>adms:status "provisional"</code> markiert — die Spalte
+# <code>?status</code> ist damit die To-do-Liste für das Vokabular, direkt aus
+# den Daten statt aus einer Konfigurationsdatei. Steht dort überall
+# <code>—</code>, ist die Anbindung vollständig.
+
+PREFIX base: <https://w3id.org/n4o-metadata/prov-matrix/>
+PREFIX term: <https://w3id.org/n4o-metadata/prov-matrix/term/>
+PREFIX dcat: <http://www.w3.org/ns/dcat#>
+PREFIX dct:  <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX adms: <http://www.w3.org/ns/adms#>
+PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX wd:   <http://www.wikidata.org/entity/>
+
+SELECT ?schema ?begriff ?uri ?status
+WHERE {
+  ?uri skos:inScheme ?s ;
+       skos:prefLabel ?begriff .
+  ?s skos:prefLabel ?schema .
+  OPTIONAL { ?uri adms:status ?status }
+  FILTER (lang(?begriff) = "de")
+  FILTER (lang(?schema) = "de")
+}
+ORDER BY ?schema ?begriff

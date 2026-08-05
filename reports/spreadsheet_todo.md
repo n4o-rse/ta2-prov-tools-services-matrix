@@ -4,16 +4,6 @@ Automatisch erzeugt von `py/build_data.py`. Die Pipeline ändert das
 Tabellenblatt nie selbst — alles hier ist ein Vorschlag an die
 Redaktion. Nichts davon blockiert den Build.
 
-## Definitionen ergänzen
-
-- Blatt **Definitionen**: Zeile für **Terminologien** fehlt vollständig. Benötigt werden `Spaltenüberschrift` = `Terminologien`, `Colum Titel` = `Terminologies`, `Definition_de`, `Definition_en`, `Feldtyp` = `Boolean`.
-
-## Schreibweisen vereinheitlichen
-
-- `Recherche und Ressource` (Definitionen) und `Recherche und Ressourcen` (Matrix) meinen denselben Begriff. Verbindlich ist **Recherche und Ressourcen**.
-- `Secret/Sacred Objects` (Definitionen) und `Secret / Sacred Objects` (Matrix) meinen denselben Begriff. Verbindlich ist **Secret / Sacred Objects**.
-- `Naturkunde/Naturwissenschaft` (Definitionen) und `Naturkunde / Naturwissenschaft` (Matrix) meinen denselben Begriff. Verbindlich ist **Naturkunde / Naturwissenschaft**.
-
 ## Inhaltliche Lücken
 
 - `SRM7R8` — **Biodiversity Heritage Library** hat ein Leerzeichen mitten in der URL (`https://www. biodiversitylibrary.org/`, Zeile 229). Die Zeile wird ohne Link veröffentlicht, bis das korrigiert ist.

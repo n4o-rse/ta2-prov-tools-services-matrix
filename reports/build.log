@@ -1,6 +1,6 @@
 # build_data — workbook to CSV/JSON
 
-Started 2026-08-05 07:45:34 UTC
+Started 2026-08-05 08:51:47 UTC
 
 
 == Source workbook =============================================
@@ -20,18 +20,19 @@ Started 2026-08-05 07:45:34 UTC
    FIX   [mark-case] 35 facet cell(s) marked with an upper-case 'X' read as 'x'
 
 == Definitions =================================================
-   WARN  [missing-definition] no definition for terminologien (Terminologien)
-   14 of 15 terms have a definition
-   WARN  [header-drift] recherche-ressourcen: matrix says 'Recherche und Ressourcen', definitions say 'Recherche und Ressource'
-   WARN  [header-drift] secret-sacred: matrix says 'Secret / Sacred Objects', definitions say 'Secret/Sacred Objects'
-   WARN  [header-drift] naturkunde: matrix says 'Naturkunde / Naturwissenschaft', definitions say 'Naturkunde/Naturwissenschaft'
+   15 of 15 terms have a definition
+
+== Vocabulary alignment ========================================
+   36 mapping(s) compared, 0 mismatch(es)
 
 == Identifiers =================================================
    276 of 276 rows arrived with a pool ID
    registry: 276 active, 1 deprecated
 
 == Change check against the previous export ====================
-   workbook is byte-identical to the previous run
+   workbook has changed since the previous run:
+   rows 276 -> 276 (+0)
+   column set unchanged; only cell values differ
 
 == Content checks ==============================================
    WARN  [url-space] SRM7R8: URL contains a space: https://www. biodiversitylibrary.org/
@@ -68,8 +69,8 @@ Started 2026-08-05 07:45:34 UTC
    wrote reports\diff_v1_v2.md
 
 == Summary =====================================================
-   276 entries, 0 error(s), 10 warning(s), 5 fix(es)
+   276 entries, 0 error(s), 6 warning(s), 5 fix(es)
    wrote reports\id_column.csv (276 IDs, rows 2-277)
    wrote reports\spreadsheet_todo.md
 
-Finished 2026-08-05 07:45:34 UTC
+Finished 2026-08-05 08:51:48 UTC

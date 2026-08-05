@@ -98,12 +98,18 @@ queries:
     title: "Terminologien für koloniale Kontexte"
     intro: >-
       Zwei Facetten kombiniert — das, was die Filteransicht mit Häkchen macht,
-      hier als Abfrage. Beide Bedingungen im selben Muster bedeuten UND.
+      hier als Abfrage. Beide Bedingungen im selben Muster bedeuten UND. Die
+      Begriffe werden absichtlich über ihr Label angesteuert und nicht über
+      ihre URI: bekommt ein Begriff später ein anderes Wikidata-Item, bleibt
+      die Abfrage gültig.
     sparql: |
       SELECT ?titel ?beschreibung
       WHERE {
-        ?eintrag dct:type    term:XS9N8Q ;
-                 dcat:theme  wd:Q135493176 ;
+        ?typ     skos:prefLabel "Terminologien"@de .
+        ?kontext skos:prefLabel
+                 "Kultur- und Sammlungsgut aus kolonialen Kontexten"@de .
+        ?eintrag dct:type    ?typ ;
+                 dcat:theme  ?kontext ;
                  dct:title   ?titel ;
                  dct:description ?beschreibung .
         FILTER (lang(?titel) = "de")
@@ -166,21 +172,26 @@ queries:
       }
       ORDER BY ?schema ?begriff
 
-  - id: provisorische-begriffe
-    title: "Welche Begriffe warten noch auf ein Wikidata-Item?"
+  - id: vokabular-anbindung
+    title: "Wie ist das Vokabular an Wikidata angebunden?"
     intro: >-
-      Die in Version 2 neu hinzugekommenen Typen haben noch keine Q-ID und
-      tragen deshalb eine vorläufige URI im eigenen Namensraum. Der Graph sagt
-      das selbst, statt es einer Konfigurationsdatei zu überlassen — diese
-      Abfrage ist die To-do-Liste für das Vokabular.
+      Jeder Begriff mit seiner URI und seinem Status. Begriffe ohne Q-ID tragen
+      eine vorläufige URI im eigenen Namensraum und sind im Graphen mit
+      <code>adms:status "provisional"</code> markiert — die Spalte
+      <code>?status</code> ist damit die To-do-Liste für das Vokabular, direkt
+      aus den Daten statt aus einer Konfigurationsdatei. Steht dort überall
+      <code>—</code>, ist die Anbindung vollständig.
     sparql: |
-      SELECT ?begriff ?uri
+      SELECT ?schema ?begriff ?uri ?status
       WHERE {
-        ?uri adms:status "provisional" ;
+        ?uri skos:inScheme ?s ;
              skos:prefLabel ?begriff .
+        ?s skos:prefLabel ?schema .
+        OPTIONAL { ?uri adms:status ?status }
         FILTER (lang(?begriff) = "de")
+        FILTER (lang(?schema) = "de")
       }
-      ORDER BY ?begriff
+      ORDER BY ?schema ?begriff
 
   - id: zurueckgezogen
     title: "Zurückgezogene Einträge"

@@ -94,13 +94,16 @@ ORDER BY ?titel</textarea>
   
   <section class="query" id="q-facetten-schnitt">
     <h2>3. Terminologien für koloniale Kontexte</h2>
-    <p class="intro">Zwei Facetten kombiniert — das, was die Filteransicht mit Häkchen macht, hier als Abfrage. Beide Bedingungen im selben Muster bedeuten UND.</p>
+    <p class="intro">Zwei Facetten kombiniert — das, was die Filteransicht mit Häkchen macht, hier als Abfrage. Beide Bedingungen im selben Muster bedeuten UND. Die Begriffe werden absichtlich über ihr Label angesteuert und nicht über ihre URI: bekommt ein Begriff später ein anderes Wikidata-Item, bleibt die Abfrage gültig.</p>
     
     <textarea class="sparql" id="src-facetten-schnitt" spellcheck="false"
-              rows="11">SELECT ?titel ?beschreibung
+              rows="14">SELECT ?titel ?beschreibung
 WHERE {
-  ?eintrag dct:type    term:XS9N8Q ;
-           dcat:theme  wd:Q135493176 ;
+  ?typ     skos:prefLabel "Terminologien"@de .
+  ?kontext skos:prefLabel
+           "Kultur- und Sammlungsgut aus kolonialen Kontexten"@de .
+  ?eintrag dct:type    ?typ ;
+           dcat:theme  ?kontext ;
            dct:title   ?titel ;
            dct:description ?beschreibung .
   FILTER (lang(?titel) = "de")
@@ -186,24 +189,27 @@ ORDER BY ?schema ?begriff</textarea>
     <div class="result" id="out-vokabular"></div>
   </section>
   
-  <section class="query" id="q-provisorische-begriffe">
-    <h2>7. Welche Begriffe warten noch auf ein Wikidata-Item?</h2>
-    <p class="intro">Die in Version 2 neu hinzugekommenen Typen haben noch keine Q-ID und tragen deshalb eine vorläufige URI im eigenen Namensraum. Der Graph sagt das selbst, statt es einer Konfigurationsdatei zu überlassen — diese Abfrage ist die To-do-Liste für das Vokabular.</p>
+  <section class="query" id="q-vokabular-anbindung">
+    <h2>7. Wie ist das Vokabular an Wikidata angebunden?</h2>
+    <p class="intro">Jeder Begriff mit seiner URI und seinem Status. Begriffe ohne Q-ID tragen eine vorläufige URI im eigenen Namensraum und sind im Graphen mit <code>adms:status "provisional"</code> markiert — die Spalte <code>?status</code> ist damit die To-do-Liste für das Vokabular, direkt aus den Daten statt aus einer Konfigurationsdatei. Steht dort überall <code>—</code>, ist die Anbindung vollständig.</p>
     
-    <textarea class="sparql" id="src-provisorische-begriffe" spellcheck="false"
-              rows="8">SELECT ?begriff ?uri
+    <textarea class="sparql" id="src-vokabular-anbindung" spellcheck="false"
+              rows="11">SELECT ?schema ?begriff ?uri ?status
 WHERE {
-  ?uri adms:status "provisional" ;
+  ?uri skos:inScheme ?s ;
        skos:prefLabel ?begriff .
+  ?s skos:prefLabel ?schema .
+  OPTIONAL { ?uri adms:status ?status }
   FILTER (lang(?begriff) = "de")
+  FILTER (lang(?schema) = "de")
 }
-ORDER BY ?begriff</textarea>
+ORDER BY ?schema ?begriff</textarea>
     <div class="query-bar">
-      <button class="run" data-q="provisorische-begriffe" data-needs="" disabled>Ausführen</button>
-      <button class="reset" data-q="provisorische-begriffe">Zurücksetzen</button>
-      <span class="timing" id="time-provisorische-begriffe"></span>
+      <button class="run" data-q="vokabular-anbindung" data-needs="" disabled>Ausführen</button>
+      <button class="reset" data-q="vokabular-anbindung">Zurücksetzen</button>
+      <span class="timing" id="time-vokabular-anbindung"></span>
     </div>
-    <div class="result" id="out-provisorische-begriffe"></div>
+    <div class="result" id="out-vokabular-anbindung"></div>
   </section>
   
   <section class="query" id="q-zurueckgezogen">
@@ -267,7 +273,7 @@ WHERE {
 /* Query definitions, written from queries.yaml by py/build_sparql.py, so this
    page and the quarto-live variant cannot drift apart. */
 const PREFIXES = "PREFIX base: <https://w3id.org/n4o-metadata/prov-matrix/>\nPREFIX term: <https://w3id.org/n4o-metadata/prov-matrix/term/>\nPREFIX dcat: <http://www.w3.org/ns/dcat#>\nPREFIX dct:  <http://purl.org/dc/terms/>\nPREFIX skos: <http://www.w3.org/2004/02/skos/core#>\nPREFIX prov: <http://www.w3.org/ns/prov#>\nPREFIX adms: <http://www.w3.org/ns/adms#>\nPREFIX owl:  <http://www.w3.org/2002/07/owl#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX wd:   <http://www.wikidata.org/entity/>\n";
-const QUERIES  = {"typen-verteilung": "SELECT ?typ (COUNT(?eintrag) AS ?anzahl)\nWHERE {\n  ?eintrag dct:type ?begriff .\n  ?begriff skos:prefLabel ?typ .\n  FILTER (lang(?typ) = \"de\")\n}\nGROUP BY ?typ\nORDER BY DESC(?anzahl)", "kontext-human-remains": "SELECT ?titel ?link\nWHERE {\n  ?eintrag dcat:theme wd:Q105525662 ;\n           dct:title ?titel ;\n           dcat:landingPage ?link .\n  FILTER (lang(?titel) = \"de\")\n}\nORDER BY ?titel", "facetten-schnitt": "SELECT ?titel ?beschreibung\nWHERE {\n  ?eintrag dct:type    term:XS9N8Q ;\n           dcat:theme  wd:Q135493176 ;\n           dct:title   ?titel ;\n           dct:description ?beschreibung .\n  FILTER (lang(?titel) = \"de\")\n  FILTER (lang(?beschreibung) = \"de\")\n}\nORDER BY ?titel", "breit-einsetzbar": "SELECT ?titel (COUNT(?kontext) AS ?kontexte)\nWHERE {\n  ?eintrag dcat:theme ?kontext ;\n           dct:title  ?titel .\n  FILTER (lang(?titel) = \"de\")\n}\nGROUP BY ?titel\nHAVING (COUNT(?kontext) >= 6)\nORDER BY DESC(?kontexte) ?titel", "volltext": "SELECT ?titel ?link\nWHERE {\n  ?eintrag dct:description ?text ;\n           dct:title       ?titel ;\n           dcat:landingPage ?link .\n  FILTER (lang(?text) = \"de\")\n  FILTER (lang(?titel) = \"de\")\n  FILTER (CONTAINS(lcase(str(?text)), \"datenbank\"))\n}\nORDER BY ?titel", "vokabular": "SELECT ?schema ?begriff ?definition\nWHERE {\n  ?uri skos:inScheme ?s ;\n       skos:prefLabel ?begriff .\n  ?s skos:prefLabel ?schema .\n  OPTIONAL {\n    ?uri skos:definition ?definition .\n    FILTER (lang(?definition) = \"de\")\n  }\n  FILTER (lang(?begriff) = \"de\")\n  FILTER (lang(?schema) = \"de\")\n}\nORDER BY ?schema ?begriff", "provisorische-begriffe": "SELECT ?begriff ?uri\nWHERE {\n  ?uri adms:status \"provisional\" ;\n       skos:prefLabel ?begriff .\n  FILTER (lang(?begriff) = \"de\")\n}\nORDER BY ?begriff", "zurueckgezogen": "SELECT ?id ?titel ?erklaerung\nWHERE {\n  ?eintrag owl:deprecated true ;\n           dct:identifier ?id ;\n           dct:title      ?titel ;\n           rdfs:comment   ?erklaerung .\n}", "herkunft": "SELECT ?praedikat ?wert\nWHERE {\n  base: ?praedikat ?wert .\n  FILTER (?praedikat IN (\n    dct:issued, dct:modified, dcat:version, dct:license,\n    dct:isVersionOf, prov:wasRevisionOf, prov:wasGeneratedBy,\n    dct:publisher, dcat:landingPage))\n}"};
+const QUERIES  = {"typen-verteilung": "SELECT ?typ (COUNT(?eintrag) AS ?anzahl)\nWHERE {\n  ?eintrag dct:type ?begriff .\n  ?begriff skos:prefLabel ?typ .\n  FILTER (lang(?typ) = \"de\")\n}\nGROUP BY ?typ\nORDER BY DESC(?anzahl)", "kontext-human-remains": "SELECT ?titel ?link\nWHERE {\n  ?eintrag dcat:theme wd:Q105525662 ;\n           dct:title ?titel ;\n           dcat:landingPage ?link .\n  FILTER (lang(?titel) = \"de\")\n}\nORDER BY ?titel", "facetten-schnitt": "SELECT ?titel ?beschreibung\nWHERE {\n  ?typ     skos:prefLabel \"Terminologien\"@de .\n  ?kontext skos:prefLabel\n           \"Kultur- und Sammlungsgut aus kolonialen Kontexten\"@de .\n  ?eintrag dct:type    ?typ ;\n           dcat:theme  ?kontext ;\n           dct:title   ?titel ;\n           dct:description ?beschreibung .\n  FILTER (lang(?titel) = \"de\")\n  FILTER (lang(?beschreibung) = \"de\")\n}\nORDER BY ?titel", "breit-einsetzbar": "SELECT ?titel (COUNT(?kontext) AS ?kontexte)\nWHERE {\n  ?eintrag dcat:theme ?kontext ;\n           dct:title  ?titel .\n  FILTER (lang(?titel) = \"de\")\n}\nGROUP BY ?titel\nHAVING (COUNT(?kontext) >= 6)\nORDER BY DESC(?kontexte) ?titel", "volltext": "SELECT ?titel ?link\nWHERE {\n  ?eintrag dct:description ?text ;\n           dct:title       ?titel ;\n           dcat:landingPage ?link .\n  FILTER (lang(?text) = \"de\")\n  FILTER (lang(?titel) = \"de\")\n  FILTER (CONTAINS(lcase(str(?text)), \"datenbank\"))\n}\nORDER BY ?titel", "vokabular": "SELECT ?schema ?begriff ?definition\nWHERE {\n  ?uri skos:inScheme ?s ;\n       skos:prefLabel ?begriff .\n  ?s skos:prefLabel ?schema .\n  OPTIONAL {\n    ?uri skos:definition ?definition .\n    FILTER (lang(?definition) = \"de\")\n  }\n  FILTER (lang(?begriff) = \"de\")\n  FILTER (lang(?schema) = \"de\")\n}\nORDER BY ?schema ?begriff", "vokabular-anbindung": "SELECT ?schema ?begriff ?uri ?status\nWHERE {\n  ?uri skos:inScheme ?s ;\n       skos:prefLabel ?begriff .\n  ?s skos:prefLabel ?schema .\n  OPTIONAL { ?uri adms:status ?status }\n  FILTER (lang(?begriff) = \"de\")\n  FILTER (lang(?schema) = \"de\")\n}\nORDER BY ?schema ?begriff", "zurueckgezogen": "SELECT ?id ?titel ?erklaerung\nWHERE {\n  ?eintrag owl:deprecated true ;\n           dct:identifier ?id ;\n           dct:title      ?titel ;\n           rdfs:comment   ?erklaerung .\n}", "herkunft": "SELECT ?praedikat ?wert\nWHERE {\n  base: ?praedikat ?wert .\n  FILTER (?praedikat IN (\n    dct:issued, dct:modified, dcat:version, dct:license,\n    dct:isVersionOf, prov:wasRevisionOf, prov:wasGeneratedBy,\n    dct:publisher, dcat:landingPage))\n}"};
 const GRAPH    = {"file": "dist/matrix-v2.ttl", "url": "matrix-v2.ttl", "publish": true, "megabytes": "0.5"};
 const MAX_ROWS = 500;
 

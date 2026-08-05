@@ -45,24 +45,6 @@ base:QDSZAZ a dcat:Resource ;
     foaf:mbox <mailto:a.berthold@smb.spk-berlin.de> ;
     foaf:name "Angela Berthold" .
 
-base:A0FPIT a dcat:Resource ;
-    rdfs:label "R:hovono: Register historischer und objektbezogener Vokabulare und Normdaten"@de ;
-    dct:description "Das Register historischer und objektbezogener Vokabulare und Normdaten (R:hovono) des Konsortiums NFDI4Memory bietet einen vertieften Überblick über Vokabulare und Normdaten, die für die historisch arbeitende Community von Relevanz sind."@de,
-        "The Register historischer und objektbezogener Vokabulare und Normdaten (R:hovono) of the NFDI4Memory consortium provides an in-depth overview of vocabularies and standard data that are relevant to the historical research community."@en ;
-    dct:identifier "A0FPIT" ;
-    dct:isPartOf base: ;
-    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dct:title "R:hovono: Register historischer und objektbezogener Vokabulare und Normdaten"@de ;
-    dct:type term:XS9N8Q ;
-    dcat:landingPage <https://vokabulare.geschichte.uni-halle.de> ;
-    dcat:theme wd:Q105525662,
-        wd:Q135493162,
-        wd:Q135493175,
-        wd:Q135493176,
-        wd:Q135493179,
-        wd:Q135493181,
-        wd:Q7991 .
-
 base:APADYR a dcat:Resource ;
     rdfs:label "Leitfaden Provenienzforschung. Zur Identifizierung von Kulturgut, das während der nationalsozialistischen Herrschaft verfolgungsbedingt entzogen wurde (2019)"@de ;
     dct:description "Der Leitfaden Provenienzforschung versteht sich als ein Kompendium mit praktischen Hinweisen, Fallbeispielen, Adressen und (Internet-) Quellen. Er ist zusammengestellt für alle in der Provenienzforschung Tätigen, für Leiter:innen und Mitarbeitende von Museen, Bibliotheken und Archiven, für den Kunst- und Antiquariatshandel sowie für Privatsammler:innen. Allen, die sich mit der Herkunft ihrer Sammlungsobjekte oder Bestände auseinandersetzen wollen, soll dieser Leitfaden Anregung und Hilfe bieten. Thematisch liegt der Fokus auf die Suche nach und der Identifizierung von Kulturgütern, die ihren – meist jüdischen – Eigentümer:innen zwischen 1933 und 1945 entzogen oder geraubt wurden. Zitiervorschlag: Deutsches Zentrum Kulturgutverluste, Arbeitskreis Provenienzforschung e.V, Deutscher Bibliotheksverband, Deutscher Museumsbund, & ICOM Deutschland (Hrsg.). (2019). Leitfaden Provenienzforschung: Zur Identifizierung von Kulturgut, das während der nationalsozialistischen Herrschaft verfolgungsbedingt entzogen wurde. Deutsches Zentrum Kulturgutverluste. https://kulturgutverluste.de/sites/default/files/2023-04/Leitfaden-Anlage-Download.pdf"@de,
@@ -100,7 +82,7 @@ base:AXAL69 a dcat:Resource ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dct:title "Recommendations/Guidelines for the Handling of Future Discoveries of Remains of Human Victims of Nazi Terror. \"Vienna Protocol\" for when Jewish or Possibly-Jewish Human Remains are Discovered (2017)"@de ;
     dct:type wd:Q17637604,
-        term:XKD4LL ;
+        wd:Q9465 ;
     dcat:landingPage <https://www.bu.edu/jewishstudies/files/2018/06/Final-How-to-Deal-with-Holocaust-Era-Human-Remains.pdf> ;
     dcat:theme wd:Q105525662,
         wd:Q135493175 .
@@ -113,7 +95,7 @@ base:B07WEJ a dcat:Resource ;
     dct:isPartOf base: ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dct:title "MuseumPlus"@de ;
-    dct:type term:X27Z0Q ;
+    dct:type wd:Q122900864 ;
     dcat:landingPage <https://www.zetcom.com/museumplus-de/> ;
     dcat:theme wd:Q105525662,
         wd:Q135493162,
@@ -145,7 +127,7 @@ base:C73G16 a dcat:Resource ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dct:title "Dekolonialisierung der Sammlungen und Archive der ETH Zürich – ein Leitfaden aus der Praxis"@de ;
     dct:type wd:Q17637604,
-        term:XKD4LL ;
+        wd:Q9465 ;
     dcat:landingPage <https://www.research-collection.ethz.ch/server/api/core/bitstreams/8f92639f-656e-4799-aae2-05ab45805dd0/content> ;
     dcat:theme wd:Q135493176 .
 
@@ -157,7 +139,7 @@ base:CBF5S4 a dcat:Resource ;
     dct:isPartOf base: ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dct:title "Provenienz-Explorer"@de ;
-    dct:type term:XDHL7Q ;
+    dct:type wd:Q107894005 ;
     dcat:landingPage <https://github.com/StabiBerlin/Provenienz_SRU> ;
     dcat:theme wd:Q135493162,
         wd:Q135493175,
@@ -204,7 +186,7 @@ base:CK7PIB a dcat:Resource ;
     dct:isPartOf base: ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dct:title "Axiell Collections"@de ;
-    dct:type term:X27Z0Q ;
+    dct:type wd:Q122900864 ;
     dcat:landingPage <https://www.axiell.com/de/loesungen/produkt/axiell-collections/> ;
     dcat:theme wd:Q105525662,
         wd:Q135493162,
@@ -250,43 +232,6 @@ base:DAGKBV a dcat:Resource ;
         wd:Q135493181,
         wd:Q7991 .
 
-base:DAOQKE a dcat:Resource ;
-    rdfs:label "CMOA Digital Provenance Standard"@de ;
-    dct:description "Digitales Modell für die Speicherung und Erfassung der Daten der Provenienz in einem maschinenlesbaren Format. Dieses Dokument enthält unser bestes Verständnis dieses Modells, zusammen mit unterstützenden Informationen und Beispielen. Es gibt drei Ausprägungen dieses Standards. Die eine ist ein Textmodell, das als Erweiterung des von der AAM empfohlenen Provenance-Textes fungiert. Die zweite Form ist ein abstraktes Datenmodell in JSON. Die dritte ist als Linked Open Data, als RDF-Modell unter Verwendung des CIDOC-CRM verfügbar. Alle drei sind kompatibel und können ineinander umgewandelt werden."@de,
-        "A digital model for storing and recording provenance data in a machine-readable format. This document presents our current understanding of this model, along with supporting information and examples. There are three versions of this standard. One is a text model that serves as an extension of the provenance text recommended by the AAM. The second form is an abstract data model in JSON. The third is available as Linked Open Data, in the form of an RDF model using CIDOC-CRM. All three are compatible and can be converted into one another."@en ;
-    dct:identifier "DAOQKE" ;
-    dct:isPartOf base: ;
-    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dct:title "CMOA Digital Provenance Standard"@de ;
-    dct:type term:XNPMP7,
-        term:XS9N8Q ;
-    dcat:landingPage <http://www.museumprovenance.org/reference/standard/> ;
-    dcat:theme wd:Q105525662,
-        wd:Q135493162,
-        wd:Q135493175,
-        wd:Q135493176,
-        wd:Q135493179,
-        wd:Q135493181,
-        wd:Q7991 .
-
-base:DLCN7T a dcat:Resource ;
-    rdfs:label "Art & Architecture Thesaurus ® (AAT)"@de ;
-    dct:description "Der Art & Architecture Thesaurus ® (AAT) ist eine strukturierte Ressource vom Getty Research Institute, das zur Verbesserung des Zugangs zu Informationen über Kunst, Architektur und andere materielle Kultur genutzt werden kannn. Die Getty Vocabularies sind keine einfachen „Wertvokabulare“, sondern Wissensdatenbanken. Durch reichhaltige Metadaten und Links bieten die Getty Vocabularies leistungsstarke Kanäle für die Schaffung von Wissen, komplexe Forschung und Entdeckung für die digitale Kunstgeschichte und verwandte Disziplinen."@de,
-        "The Art & Architecture Thesaurus® (AAT) is a structured resource from the Getty Research Institute that can be used to improve access to information about art, architecture, and other material culture. The Getty Vocabularies are not merely “value vocabularies,” but knowledge databases. Through rich metadata and links, the Getty Vocabularies provide powerful channels for knowledge creation, complex research, and discovery in digital art history and related disciplines."@en ;
-    dct:identifier "DLCN7T" ;
-    dct:isPartOf base: ;
-    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dct:title "Art & Architecture Thesaurus ® (AAT)"@de ;
-    dct:type term:XS9N8Q ;
-    dcat:landingPage <https://www.getty.edu/research/tools/vocabularies/aat/> ;
-    dcat:theme wd:Q105525662,
-        wd:Q135493162,
-        wd:Q135493175,
-        wd:Q135493176,
-        wd:Q135493179,
-        wd:Q135493181,
-        wd:Q7991 .
-
 base:DOF1Y0 a dcat:Resource ;
     rdfs:label "nodegoat"@de ;
     dct:description "nodegoat ist eine webbasierte Forschungsumgebung für die Geisteswissenschaften. Es kann sowohl als ein Werkzeug zur Datenverwaltung sowie zur Analyse und Visualisierungbenutzt werden."@de,
@@ -295,7 +240,7 @@ base:DOF1Y0 a dcat:Resource ;
     dct:isPartOf base: ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dct:title "nodegoat"@de ;
-    dct:type term:XDHL7Q ;
+    dct:type wd:Q107894005 ;
     dcat:landingPage <https://nodegoat.net> ;
     dcat:theme wd:Q105525662,
         wd:Q135493162,
@@ -313,7 +258,7 @@ base:DTSHQ3 a dcat:Resource ;
     dct:isPartOf base: ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dct:title "APS"@de ;
-    dct:type term:X27Z0Q ;
+    dct:type wd:Q122900864 ;
     dcat:landingPage <https://www.aps-info.de/de/> ;
     dcat:theme wd:Q105525662,
         wd:Q135493162,
@@ -331,7 +276,7 @@ base:E0IE75 a dcat:Resource ;
     dct:isPartOf base: ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dct:title "Linked Art Data Model"@de ;
-    dct:type term:XNPMP7 ;
+    dct:type wd:Q1172480 ;
     dcat:landingPage <https://linked.art/model/> ;
     dcat:theme wd:Q105525662,
         wd:Q135493162,
@@ -349,43 +294,11 @@ base:E0P693 a dcat:Resource ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dct:title "Coloniality, Collections and the Responsible Use of AI in Museums and Heritage. A Toolkit and Workbook"@de ;
     dct:type wd:Q17637604,
-        term:XKD4LL ;
+        wd:Q9465 ;
     dcat:landingPage <https://sites.google.com/sheffield.ac.uk/museums-ai-toolkit/> ;
     dcat:theme wd:Q135493162,
         wd:Q135493176,
         wd:Q7991 .
-
-base:EL52VD a dcat:Resource ;
-    rdfs:label "Cultural Objects Name Authority® Online (CONA)"@de ;
-    dct:description "Die Cultural Objects Name Authority (CONA) ist eines von fünf Getty-Vokabularien, die vom Getty Research Institute entwickelt wurden, um Begriffe und Uniform Resource Identifiers (URIs) für Konzepte und Objekte im Zusammenhang mit den Künsten bereitzustellen. CONA ist eine Implementierung von CDWA (Categories for the Description of Works of Art). Seit vielen Jahren haben Fachleute für visuelle Ressourcen und andere, die in ihren Materialien auf Kunstwerke verweisen, vorgeschlagen, das Getty Vocabulary Program eine Ressource mit eindeutigen numerischen Identifikatoren und kurzen Einträgen für Kunst und Architektur, einschließlich der Variationen von Titel- und kontextbezogenen Metadaten, zusammenzustellen."@de,
-        "The Cultural Objects Name Authority (CONA) is one of five Getty Vocabularies developed by the Getty Research Institute to provide terms and Uniform Resource Identifiers (URIs) for concepts and objects related to the arts. CONA is an implementation of CDWA (Categories for the Description of Works of Art). For many years, visual resources specialists and others who reference works of art in their materials have suggested that the Getty Vocabulary Program compile a resource containing unique numerical identifiers and brief entries for art and architecture, including variations in title and context-related metadata."@en ;
-    dct:identifier "EL52VD" ;
-    dct:isPartOf base: ;
-    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dct:title "Cultural Objects Name Authority® Online (CONA)"@de ;
-    dct:type term:XS9N8Q ;
-    dcat:landingPage <https://www.getty.edu/research/tools/vocabularies/cona/> ;
-    dcat:theme wd:Q105525662,
-        wd:Q135493162,
-        wd:Q135493175,
-        wd:Q135493176,
-        wd:Q135493179,
-        wd:Q135493181 .
-
-base:EVHJ63 a dcat:Resource ;
-    rdfs:label "Historischer Thesaurus (HIT)"@de ;
-    dct:description "Der „Historische Thesaurus“ (HIT) ist ein neuer, im Aufbau befindlicher Information-Retrieval-Thesaurus für die historisch arbeitenden Geistes- und Kulturwissenschaften. Als komplexes kontrolliertes Vokabular verwaltet er normierte Sachbegriffe für den Einsatz in historischen Sammlungen oder der historischen Forschung."@de,
-        "The “Historical Thesaurus” (HIT) is a new information retrieval thesaurus currently under development for the humanities and cultural studies with a historical focus. As a complex controlled vocabulary, it manages standardized subject terms for use in historical collections and historical research."@en ;
-    dct:identifier "EVHJ63" ;
-    dct:isPartOf base: ;
-    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dct:title "Historischer Thesaurus (HIT)"@de ;
-    dct:type term:XS9N8Q ;
-    dcat:landingPage <https://historischer-thesaurus.de> ;
-    dcat:theme wd:Q135493175,
-        wd:Q135493176,
-        wd:Q135493179,
-        wd:Q135493181 .
 
 base:F593UE a dcat:Resource ;
     rdfs:label "Arbeitskreis Provenienzforschung e. V."@de ;
@@ -414,7 +327,7 @@ base:F6XOKY a dcat:Resource ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dct:title "Handbuch zur Erstellung diskriminierungsfreier Metadaten für historische Quellen und Forschungsdaten (2025)"@de ;
     dct:type wd:Q17637604,
-        term:XKD4LL ;
+        wd:Q9465 ;
     dcat:landingPage <https://doi.org/10.5281/zenodo.11124720> ;
     dcat:theme wd:Q105525662,
         wd:Q135493162,
@@ -424,19 +337,6 @@ base:F6XOKY a dcat:Resource ;
         wd:Q135493181,
         wd:Q7991 .
 
-base:FBOY2E a dcat:Resource ;
-    rdfs:label "Thesaurus WW2 (1940-1945, NL)"@de ;
-    dct:description "Der WW2 Thesaurus ist eine validierte, hierarchisch organisierte Schlagwortliste für die thematische Erschließung von (digitalen) Quellen aus dem Zeitraum 1940-1945. Der Thesaurus enthält Begriffe zu Ereignissen, Orten, Konzepten und Objekten des Zweiten Weltkriegs. Die Schlagwörter sind in eine Reihe von Hauptbereichen unterteilt, wie z. B. Verfolgung, Verwaltung, Alltagsleben, Recht usw. Außerdem enthält der Thesaurus zum Zweiten Weltkrieg eine umfassende Liste von Lagern und Ghettos in Europa und Niederländisch-Ostindien, einschließlich GPS-Koordinaten."@de,
-        "The WW2 Thesaurus is a validated, hierarchically organized list of keywords for the thematic cataloging of (digital) sources from the period 1940–1945. The thesaurus contains terms related to events, places, concepts, and objects from World War II. The keywords are divided into a number of main categories, such as persecution, administration, daily life, law, etc. In addition, the World War II thesaurus includes a comprehensive list of camps and ghettos in Europe and the Dutch East Indies, including GPS coordinates."@en ;
-    dct:identifier "FBOY2E" ;
-    dct:isPartOf base: ;
-    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dct:title "Thesaurus WW2 (1940-1945, NL)"@de ;
-    dct:type term:XS9N8Q ;
-    dcat:landingPage <https://data.niod.nl/WO2_Thesaurus.html> ;
-    dcat:theme wd:Q135493175,
-        wd:Q135493181 .
-
 base:G51RXW a dcat:Resource ;
     rdfs:label "imdas pro"@de ;
     dct:description "Das proprietäre Sammlungsmanagement-System imdas pro von der JOANNEUM RESEARCH Forschungsgesellschaft mbH unterstützt Institutionen bei Arbeitsprozessen im musealen Bereich, von der Registrierung und Katalogisierung der Objekte über wissenschaftliche Auswertungen bis hin zur Planung von Ausstellungen und der Erstellung von Web-Sites und Katalogen. Im System ist es möglich, Provenienzdaten verteilt über mehrere Eingabemastekn aufzunehmen, sensible Inforamtionen können für das Frontend geblindet werden."@de,
@@ -445,7 +345,7 @@ base:G51RXW a dcat:Resource ;
     dct:isPartOf base: ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dct:title "imdas pro"@de ;
-    dct:type term:X27Z0Q ;
+    dct:type wd:Q122900864 ;
     dcat:landingPage <https://www.joanneum.at/digital/produkte/digital-culture/> ;
     dcat:theme wd:Q105525662,
         wd:Q135493162,
@@ -463,7 +363,7 @@ base:GGVQLG a dcat:Resource ;
     dct:isPartOf base: ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dct:title "BeeCollect"@de ;
-    dct:type term:X27Z0Q ;
+    dct:type wd:Q122900864 ;
     dcat:landingPage <https://www.solvatec.com/produkte_beecollect.html> ;
     dcat:theme wd:Q105525662,
         wd:Q135493162,
@@ -481,24 +381,11 @@ base:GUD81T a dcat:Resource ;
     dct:isPartOf base: ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dct:title "Reciprocal Research Network (RRN)"@de ;
-    dct:type term:XDHL7Q ;
+    dct:type wd:Q107894005 ;
     dcat:landingPage <https://www.rrncommunity.org> ;
     dcat:theme wd:Q105525662,
         wd:Q135493162,
         wd:Q135493176 .
-
-base:GVN0JQ a dcat:Resource ;
-    rdfs:label "Normdatenportal des Münzkabinetts, Staatliche Museen zu Berlin"@de ;
-    dct:description "Das Portal definiert und verwaltet vielfältige Konzepte, die mit Münzen und Medaillen in Verbindung stehen (de/en); dazu gehören u.a. Personen, die an der Konzeption oder Herstellung beteiligt waren, sowie Personen und Körperschaften, in deren Besitz sich numismatische Objekte befunden haben. Das Normdatenportal des Münzkabinetts Berlin (NDP) ist mit einer Schnittstelle ausgestattet, die ein Auslesen der für die Dokumentation numismatischer Objekte benötigten Konzepte, Definitionen und Linked Open Data ermöglicht. Die Einträge sind mit weiteren numismatischen (nomisma.org), geografischen (geonames u.a.) oder Personen-Normdaten (GND, VIAF) verlinkt, seit 10/2024 sind die NDP-IDs auch bei Wikidata gelistet und werden in unregelmäßigen Abständen zu DANTE (dante.gbv.de) ausgespielt."@de,
-        "\"The portal defines and manages a wide range of concepts related to coins and medals (de/en); these include, among others, individuals involved in their design or production, as well as individuals and organizations that have owned numismatic objects. The Berlin Coin Cabinet’s Authority Data Portal (NDP) is equipped with an interface that enables the extraction of the concepts, definitions, and Linked Open Data required for the documentation of numismatic objects. The entries are linked to additional numismatic (nomisma.org), geographic (Geonames, etc.), or personal authority data (GND, VIAF); since October 2024, the NDP IDs have also been listed on Wikidata and are exported to DANTE (dante.gbv.de) at irregular intervals.\""@en ;
-    dct:identifier "GVN0JQ" ;
-    dct:isPartOf base: ;
-    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dct:title "Normdatenportal des Münzkabinetts, Staatliche Museen zu Berlin"@de ;
-    dct:type term:XS9N8Q ;
-    dcat:landingPage <https://ikmk.smb.museum/ndp> ;
-    dcat:theme wd:Q135493175,
-        wd:Q135493179 .
 
 base:H2822O a dcat:Resource ;
     rdfs:label "Empfehlungen zum Umgang mit menschlichen Überresten in Museen und Sammlungen (2013)"@de ;
@@ -540,40 +427,6 @@ base:HQPUHX a dcat:Resource ;
         wd:Q135493176,
         wd:Q7991 .
 
-base:HZUO1H a dcat:Resource ;
-    rdfs:label "DDB Rollen: Ausgewähltes Vokabular"@de ;
-    dct:description "Die Deutsche Digitale Bibliothek (DDB) verwendet eigene Vokabulare in ihren Datensätzen. Synonyme sollen vermieden werden, daher besitzt jeder Begriff eine präferierte Benennung pro Sprache innerhalb der DDB. Die Vokabulare haben einen eindeutigen Namensraum und damit weltweit Unikatcharakter. Bei dem Rollenvokabular handelt es sich um eine definierte Liste von Rollen, die Akteure im Kontext von Objekten und Ressourcen besitzen."@de,
-        "The Deutsche Digitale Bibliothek (German Digital Library, DDB) uses its own vocabularies in its datasets. To avoid synonyms, each term has a preferred designation for each language within the DDB. The vocabularies have a unique namespace and are therefore globally unique. The role vocabulary is a defined list of roles that actors hold in the context of objects and resources."@en ;
-    dct:identifier "HZUO1H" ;
-    dct:isPartOf base: ;
-    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dct:title "DDB Rollen: Ausgewähltes Vokabular"@de ;
-    dct:type term:XS9N8Q ;
-    dcat:landingPage <https://xtree-public.digicult-verbund.de/vocnet/?uriVocItem=http://ddb.vocnet.org/rolle/&startNode=r0028&lang=de&d=n> ;
-    dcat:theme wd:Q105525662,
-        wd:Q135493175,
-        wd:Q135493176,
-        wd:Q135493179,
-        wd:Q135493181 .
-
-base:I86PSN a dcat:Resource ;
-    rdfs:label "LIDO-Terminologie - Event type Provenance"@de ;
-    dct:description "Dieses LIDO-Vokabular dient der standardisierten Beschreibung von Provenienzinformationen im Kontext des XML-Metadatenaustauschformats LIDO. Datengebende werden so bei der Erfassung und Bereitstellung ihrer Proveniezinformationen unterstützt und es ist eine bestandsübergreifende Suche nach diesen Informationen möglich."@de,
-        "This LIDO vocabulary is designed to provide a standardized description of provenance information within the context of the LIDO XML metadata exchange format. It assists data providers in recording and sharing their provenance information and enables cross-collection searches for this information."@en ;
-    dct:identifier "I86PSN" ;
-    dct:isPartOf base: ;
-    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dct:title "LIDO-Terminologie - Event type Provenance"@de ;
-    dct:type term:XS9N8Q ;
-    dcat:landingPage <http://terminology-view.lido-schema.org/vocnet/?startNode=lido00409&lang=en&uriVocItem=http://terminology.lido-schema.org/lido00227> ;
-    dcat:theme wd:Q105525662,
-        wd:Q135493162,
-        wd:Q135493175,
-        wd:Q135493176,
-        wd:Q135493179,
-        wd:Q135493181,
-        wd:Q7991 .
-
 base:IIA9LB a dcat:Resource ;
     rdfs:label "Kontaktstelle für Sammlungsgut aus kolonialen Kontexten in Deutschland"@de ;
     dct:description "Die Kontaktstelle für Sammlungsgut aus kolonialen Kontexten in Deutschland richtet sich insbesondere an Personen und Institutionen aus Herkunftsstaaten und Herkunftsgesellschaften. Sie ist die erste Anlaufstelle für alle Fragen zu Sammlungsgut aus kolonialen Kontexten in Deutschland. Zu den Aufgaben gehören: Vernetzung, Vermittlung sowie Sammlung, Strukturierung, Dokumentation, Veröffentlichung und statistische Auswertung von Daten und Informationen."@de,
@@ -589,25 +442,6 @@ base:IIA9LB a dcat:Resource ;
         wd:Q135493176,
         wd:Q7991 .
 
-base:IJR6I0 a dcat:Resource ;
-    rdfs:label "FAIRe Vokabulare und Normdaten für Museen und Sammlungen"@de ;
-    dct:description "Dieser Report stellt eine Reihe von einschlägigen Vokabularen für die Sammlungsdokumentation vor und bezieht dabei auch Angebote ein, die sich für bestimmte Dokumentationsschwerpunkte und Disziplinen eignen. Neben einer Kurzbeschreibung der jeweiligen inhaltlichen Schwerpunkte und dem technischen Implementierungsstand der Webangebote erfolgt jeweils eine Einstufung nach den Kriterien der international anerkannten FAIR-Prinzipien. Dies ermöglicht Mitarbeiter:innen in Museen und Sammlungen wie auch den Nachnutzenden der so ausgestatteten Datenbestände eine fundierte Beurteilung der Nachhaltigkeit der beschriebenen Vokabulare in Kontexten des vernetzten Publizierens und eines effektiven Forschungsdatenmanagements. Diese Arbeit wurde von einer Unter-AG der AG Minimaldatensatz der Fachgruppe Dokumentation im Deutschen Museumsbund (DMB) erstellt. Frech, A., Gerber, A., Gnyp, A., Götsch, S., von Hagel, F., Kailus, A., Reichert, R., Schäfer, D., & Schlösser, M. (2025). FAIRe Vokabulare und Normdaten für Museen und Sammlungen (v. 1.0). Zenodo. https://doi.org/10.5281/zenodo.17950403"@de,
-        "\"This report presents a range of relevant vocabularies for collection documentation, including resources suited to specific documentation priorities and disciplines. In addition to a brief description of each resource’s content focus and the technical implementation status of the web-based tools, each is rated according to the criteria of the internationally recognized FAIR principles. This enables staff at museums and collections, as well as users of the resulting datasets, to make an informed assessment of the sustainability of the described vocabularies in the contexts of linked publishing and effective research data management. This work was produced by a sub-working group of the Minimal Data Set Working Group within the Documentation Section of the German Museum Association (DMB). Frech, A., Gerber, A., Gnyp, A., Götsch, S., von Hagel, F., Kailus, A., Reichert, R., Schäfer, D., & Schlösser, M. (2025). FAIRe Vocabularies and Standard Data for Museums and Collections (v. 1.0). Zenodo. https://doi.org/10.5281/zenodo.17950403"@en ;
-    dct:identifier "IJR6I0" ;
-    dct:isPartOf base: ;
-    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dct:title "FAIRe Vokabulare und Normdaten für Museen und Sammlungen"@de ;
-    dct:type wd:Q17637604,
-        term:XS9N8Q ;
-    dcat:landingPage <https://doi.org/10.5281/zenodo.17950403> ;
-    dcat:theme wd:Q105525662,
-        wd:Q135493162,
-        wd:Q135493175,
-        wd:Q135493176,
-        wd:Q135493179,
-        wd:Q135493181,
-        wd:Q7991 .
-
 base:IQ3GP2 a dcat:Resource ;
     rdfs:label "PROV-A, the Provenance App"@de ;
     dct:description "Durch die Integration fachkundiger menschlicher Kuration in einen halbautomatisierten Arbeitsablauf ermöglicht PROV-A des Provenance Labs der Leuphana Universität Lüneburg Kunsthistoriker:innen, Freitext-Provenienzaufzeichnungen in Linked Open Data (LOD) umzuwandeln. Dieser Ansatz eröffnet neue Möglichkeiten für Analyse, Zusammenarbeit und Entdeckung, indem er sowohl menschliches Fachwissen als auch Technologie nutzt."@de,
@@ -616,7 +450,7 @@ base:IQ3GP2 a dcat:Resource ;
     dct:isPartOf base: ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dct:title "PROV-A, the Provenance App"@de ;
-    dct:type term:XDHL7Q ;
+    dct:type wd:Q107894005 ;
     dcat:landingPage <https://prov-a.github.io> ;
     dcat:theme wd:Q105525662,
         wd:Q135493162,
@@ -635,7 +469,7 @@ base:ITM7ZX a dcat:Resource ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dct:title "Rassismuskritische Dokumentation. Ein Handbuch für GLAM-Institutionen"@de ;
     dct:type wd:Q17637604,
-        term:XKD4LL ;
+        wd:Q9465 ;
     dcat:landingPage <https://criticalGLAM.ch> ;
     dcat:theme wd:Q135493176 .
 
@@ -683,7 +517,7 @@ base:J603A1 a dcat:Resource ;
     dct:isPartOf base: ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dct:title "Gephi"@de ;
-    dct:type term:XDHL7Q ;
+    dct:type wd:Q107894005 ;
     dcat:landingPage <https://gephi.org> ;
     dcat:theme wd:Q105525662,
         wd:Q135493162,
@@ -702,7 +536,7 @@ base:J6C5UK a dcat:Resource ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dct:title "Sensibles Sammlungsgut in Universitätssammlungen. Handreichung für einen Einstieg in die Provenienzforschung (2024)"@de ;
     dct:type wd:Q17637604,
-        term:XKD4LL ;
+        wd:Q9465 ;
     dcat:landingPage <https://wissenschaftliche-sammlungen.de/de/service-material/materialien/handreichung-fuer-einen-einstieg-die-provenienzforschung> ;
     dcat:theme wd:Q105525662,
         wd:Q135493162,
@@ -719,26 +553,8 @@ base:J9KMGB a dcat:Resource ;
     dct:isPartOf base: ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dct:title "Culture Knowledge Graph"@de ;
-    dct:type term:XNPMP7 ;
+    dct:type wd:Q1172480 ;
     dcat:landingPage <https://nfdi4culture.de/de/dienste/details/culture-knowledge-graph.html> ;
-    dcat:theme wd:Q105525662,
-        wd:Q135493162,
-        wd:Q135493175,
-        wd:Q135493176,
-        wd:Q135493179,
-        wd:Q135493181,
-        wd:Q7991 .
-
-base:JDSXZC a dcat:Resource ;
-    rdfs:label "Terminologien im Rahmen von NFDI4Objects (Übersicht)"@de ;
-    dct:description "Diese Liste ist derzeit noch im Aufbau und enthält eine Übersicht über Terminologien (Normdateien, Thesauri, Klassifikationen, Gazeteers, Ontologien...), die im Rahmen der Forschungsdateninfrastruktur NFDI4Objects relevant sind. Die hier aufgeführten Links stammen aus dem Bereich der Archäologie un objektbasierten Forschung. Sie wird in BARTOC verwaltet. Ein Snapshot der Daten in RDF ist unter https://graph.nfdi4objects.net/terminology/ verfügbar."@de,
-        "This list is currently under construction and provides an overview of terminologies (standard files, thesauri, classifications, gazetteers, ontologies...) that are relevant to the NFDI4Objects research data infrastructure. The links listed here are from the fields of archaeology and object-based research. It is managed in BARTOC. A snapshot of the data in RDF is available at https://graph.nfdi4objects.net/terminology/."@en ;
-    dct:identifier "JDSXZC" ;
-    dct:isPartOf base: ;
-    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dct:title "Terminologien im Rahmen von NFDI4Objects (Übersicht)"@de ;
-    dct:type term:XS9N8Q ;
-    dcat:landingPage <https://nfdi4objects.github.io/n4o-terminologies/> ;
     dcat:theme wd:Q105525662,
         wd:Q135493162,
         wd:Q135493175,
@@ -773,8 +589,8 @@ base:JNQ35F a dcat:Resource ;
     dct:isPartOf base: ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dct:title "Becaco Data Preparation for Collaborative Provenance Research"@de ;
-    dct:type wd:Q17637604,
-        term:XNPMP7 ;
+    dct:type wd:Q1172480,
+        wd:Q17637604 ;
     dcat:landingPage <https://github.com/Becaco/becaco-collaborative-provenance> ;
     dcat:theme wd:Q135493162,
         wd:Q135493176 .
@@ -817,23 +633,6 @@ base:KFHAK9 a dcat:Resource ;
     dcat:theme wd:Q135493175,
         wd:Q135493181 .
 
-base:KHXINC a dcat:Resource ;
-    rdfs:label "Categories for the Description of Works of Art (CDWA)"@de ;
-    dct:description "Die \"Categories for the Description of Works of Art\" (CDWA) umfassen eine Reihe von Richtlinien für best practice beim Katalogisieren und Beschreiben von Kunstwerken, Architektur, anderem materiellen Kulturerbe, Gruppen und Sammlungen von Werken sowie anderen Bildern. CDWA umfassen c. 540 Kategorien und Subkategorieren. Eine kleine Gruppe gilt als Kernkategorien, da sie die Mindestinformationen enthalten, die zur Identifizierung und Beschreibung eines Werks erforderlich sind."@de,
-        "The “Categories for the Description of Works of Art” (CDWA) comprise a set of best-practice guidelines for cataloging and describing works of art, architecture, other tangible cultural heritage, groups and collections of works, and other images. CDWA includes approximately 540 categories and subcategories. A small group is considered core categories, as they contain the minimum information required to identify and describe a work."@en ;
-    dct:identifier "KHXINC" ;
-    dct:isPartOf base: ;
-    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dct:title "Categories for the Description of Works of Art (CDWA)"@de ;
-    dct:type term:XS9N8Q ;
-    dcat:landingPage <https://www.getty.edu/research/publications/electronic_publications/cdwa/definitions.html> ;
-    dcat:theme wd:Q105525662,
-        wd:Q135493162,
-        wd:Q135493175,
-        wd:Q135493176,
-        wd:Q135493179,
-        wd:Q135493181 .
-
 base:KMIIUX a dcat:Resource ;
     rdfs:label "RETOUR. Freier Blog für Provenienzforschung / Ressourcenübersicht"@de ;
     dct:description "Der Blog RETOUR steht allen mit dem Thema Provenienzforschung befassten Menschen offen. Auf den Seiten werden Informationen angeboten, Forschungsergebnisse präsentiert und will allgemein zur besseren Vernetzung von Forschenden beitragen. Neben Beiträgen gibt es eine umfangreiche Unterseite zu Ressourcen für Provenienzforschung."@de,
@@ -865,59 +664,6 @@ base:KRZZHH a dcat:Resource ;
     dcat:theme wd:Q135493162,
         wd:Q135493176 .
 
-base:KUUBHA a dcat:Resource ;
-    rdfs:label "CIDOC-CRM"@de ;
-    dct:description "Das \"CIDOC Conceptual Reference Model\" (CRM) ist eine Ontologie für das Kulturerbe, die vom International Committee for Documentation des International Council of Museums (ICOM) entwickelt wurde. CIDOC-CRM soll bei der Integration, dem Austausch und Zugang zu heterogenen strukturierten Informationen helfen."@de,
-        "The “CIDOC Conceptual Reference Model” (CRM) is an ontology for cultural heritage developed by the International Committee for Documentation of the International Council of Museums (ICOM). CIDOC-CRM is designed to facilitate the integration, exchange, and access to heterogeneous structured information."@en ;
-    dct:identifier "KUUBHA" ;
-    dct:isPartOf base: ;
-    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dct:title "CIDOC-CRM"@de ;
-    dct:type term:XS9N8Q ;
-    dcat:landingPage <https://cidoc-crm.org> ;
-    dcat:theme wd:Q105525662,
-        wd:Q135493162,
-        wd:Q135493175,
-        wd:Q135493176,
-        wd:Q135493179,
-        wd:Q135493181,
-        wd:Q7991 .
-
-base:L1YTDU a dcat:Resource ;
-    rdfs:label "T-PRO Thesaurus der Provenienzbegriffe – ProvenienzWiki (GBV)"@de ;
-    dct:description "Provenienzbegriffe bezeichnen Merkmale von Spuren, die Vorbesitzer:innen (Personen und Institutionen) in und auf Büchern, Handschriften oder anderen Artefakten hinterlassen haben. Diese Merkmale kennzeichnen Besitz, Lesespuren oder Zensurabsichten. Der Thesaurus der Provenienzbegriffe dient zur Dokumentation und Recherche dieser Merkmale: (1) Die Alphabetische Liste enthält alle Begriffe, die für die Recherche von Provenienzmerkmalen eingesetzt werden können. Jeder Begriff ist definiert und in seinen Beziehungen zu den anderen Begriffen dargestellt. Die Deskriptoren sind die Begriffe, die bevorzugt für die Dokumentation der Provenienzmerkmale verwendet werden. Die Nicht-Deskriptoren dienen bei der Recherche oft als Sucheinstieg, sollen aber nicht für die Dokumentation verwendet werden. Daher wird von jedem Nicht-Deskriptor auf einen Deskriptor verwiesen. (2) Die Hierarchische Liste ordnet die Deskriptoren nach vier Aspekten, die bei der Beschreibung von Provenienzen berücksichtigt werden: Exemplartypen, rechtlichem Status, physischen Merkmalen und Zeitangaben. (3) Abkürzungsverzeichnis"@de,
-        "Provenance terms refer to characteristics of marks left by previous owners (individuals and institutions) in and on books, manuscripts, or other artifacts. These characteristics indicate ownership, signs of reading, or censorship. The Thesaurus of Provenance Terms is intended for the documentation and research of these characteristics: (1) The Alphabetical List contains all terms that can be used to search for provenance characteristics. Each term is defined and shown in relation to the other terms. The descriptors are the terms preferred for documenting provenance characteristics. The non-descriptors often serve as search entry points but should not be used for documentation. Therefore, each non-descriptor refers to a descriptor. (2) The hierarchical list organizes the descriptors according to four aspects considered in the description of provenances: specimen types, legal status, physical characteristics, and temporal information. (3) List of Abbreviations\""@en ;
-    dct:identifier "L1YTDU" ;
-    dct:isPartOf base: ;
-    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dct:title "T-PRO Thesaurus der Provenienzbegriffe – ProvenienzWiki (GBV)"@de ;
-    dct:type term:XS9N8Q ;
-    dcat:landingPage <https://provenienz.gbv.de/T-PRO_Thesaurus_der_Provenienzbegriffe#Alphabetische_Liste> ;
-    dcat:theme wd:Q105525662,
-        wd:Q135493162,
-        wd:Q135493175,
-        wd:Q135493176,
-        wd:Q135493179,
-        wd:Q135493181,
-        wd:Q7991 .
-
-base:LEL4KZ a dcat:Resource ;
-    rdfs:label "LIDO Terminology"@de ;
-    dct:description "Die LIDO-Terminologie bezieht sich auf das im XML-Format verfügbare Metadatenaustauschformat LIDO (Lightweight Information Describing Objects), welches im Bereich des Kulturerbes sehr etabliert ist. Mit der LIDO-Terminologie wird die LIDO-Spezifikation ergänzt und die Interoperabilität von LIDO-Daten aus verschiedenen Sammlungen ermöglicht, in dem kontrollierte Vokabulare für bestimmte LIDO-Elemente und -Attribute angeboten werden. Jeder LIDO-Term besitzt einen Uniform Resource Identifier (URI), so wird ein Referenzierbarkeit ermöglicht. Er kann auch bevorzugte Bezeichnungen in anderen Sprachen, alternative Bezeichnungen, semantische Beziehungen zu anderen LIDO-Begriffen und einen Hinweis zum Geltungsbereich haben. Datenanbieter werden so bei der Anpassung oder Abbildung ihrer Datenstrukturen auf LIDO unterstützt und können LIDO-Daten für Dritte, z. B. Portale, leichter aufbereiten. Die Interoperabilität von LIDO-Daten wird gleichzeitg erhöht und Daten können sammlungsübergrefend abgefragt werden."@de,
-        "LIDO terminology refers to the LIDO (Lightweight Information Describing Objects) metadata exchange format, which is available in XML and is widely established in the cultural heritage sector. LIDO Terminology complements the LIDO specification and enables the interoperability of LIDO data from different collections by providing controlled vocabularies for specific LIDO elements and attributes. Each LIDO term has a Uniform Resource Identifier (URI), enabling referentiality. It may also include preferred terms in other languages, alternative terms, semantic relationships to other LIDO terms, and a note on its scope. This supports data providers in adapting or mapping their data structures to LIDO and makes it easier for them to prepare LIDO data for third parties, such as portals. At the same time, the interoperability of LIDO data is enhanced, and data can be queried across collections."@en ;
-    dct:identifier "LEL4KZ" ;
-    dct:isPartOf base: ;
-    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dct:title "LIDO Terminology"@de ;
-    dct:type term:XS9N8Q ;
-    dcat:landingPage <http://terminology-view.lido-schema.org/vocnet/?uriVocItem=http://terminology.lido-schema.org/&startNode=lido00409&lang=en&d=n> ;
-    dcat:theme wd:Q105525662,
-        wd:Q135493162,
-        wd:Q135493175,
-        wd:Q135493176,
-        wd:Q135493179,
-        wd:Q135493181 .
-
 base:LL972U a dcat:Resource ;
     rdfs:label "UMAC Guidance for Restitution and Return of items from university museums and collections (2021)"@de ;
     dct:description "Die folgenden Leitlinien erläutern die Grundsätze des ICOM-Ethikkodex für Museen bezüglich der Rückgabe und Restitution von Gegenständen aus Museumssammlungen und in der Erklärung der Vereinten Erklärung der Vereinten Nationen über die Rechte indigener Völker (UNDRIP). Sie konzentriert sich speziell auf die Rückgabe und Restitution von Gegenständen aus Universitäten und deren Museen und Sammlungen. Die Gegenstände können aus den Heimatländern und aus anderen Teilen der Welt stammen. Der Begriff „Gegenstand“ bezieht sich auf Objekte, Proben und Muster, aber auch auf (menschliche) Überreste von Vorfahren und heilige Gegenstände: Die Verwendung des Begriffs Gegenstand' in diesem Leitfaden schmälert nicht ihre Bedeutung. Zitiervorschlag: International ICOM Committee for, University Museums and Collections, & International ICOM Committee for University Museums and Collections (Hrsg.). (2021, Dezember). UMAC Guidance for Restitution and Return of items from university museums and collections. http://umac.icom.museum/wp-content/uploads/2022/03/UMAC-Guidance-Restitution-2022.pdf"@de,
@@ -927,7 +673,7 @@ base:LL972U a dcat:Resource ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dct:title "UMAC Guidance for Restitution and Return of items from university museums and collections (2021)"@de ;
     dct:type wd:Q17637604,
-        term:XKD4LL ;
+        wd:Q9465 ;
     dcat:landingPage <http://umac.icom.museum/wp-content/uploads/2022/03/UMAC-Guidance-Restitution-2022.pdf> ;
     dcat:theme wd:Q105525662,
         wd:Q135493162,
@@ -942,7 +688,7 @@ base:LNYOFV a dcat:Resource ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dct:title "A repatriation handbook: a guide to repatriating Australian Aboriginal and Torres Strait Islander Ancestral Remains (2020)"@de ;
     dct:type wd:Q17637604,
-        term:XKD4LL ;
+        wd:Q9465 ;
     dcat:landingPage <https://www.nma.gov.au/__data/assets/pdf_file/0009/734796/NMA-Repatriation-handbook.pdf> ;
     dcat:theme wd:Q105525662,
         wd:Q135493176 .
@@ -974,42 +720,9 @@ base:LWPBD1 a dcat:Resource ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dct:title "Use of derogatory, racist and harmful language"@de ;
     dct:type wd:Q17637604,
-        term:XKD4LL ;
+        wd:Q9465 ;
     dcat:landingPage <https://digitalbenin.org/documentation/use-of-derogatory-racist-and-harmful-language> ;
     dcat:theme wd:Q135493176 .
-
-base:M5QXWC a dcat:Resource ;
-    rdfs:label "CERL Thesaurus"@de ;
-    dct:description "Die CERL Thesaurus-Datei enthält u.a. Personennamen und Firmennamen, wie sie in vor der Mitte des 19. Jahrhunderts gedrucktem Material vorkommen - einschließlich abweichender Schreibweisen, Formen in Latein und anderen Sprachen sowie fiktiver Namen. Normdaten, die von CERL-Mitgliedsbibliotheken und anderen Bibliotheken/Projekten, die sich auf die Geschichte des Buches konzentrieren, beigesteuert wurden, werden in einem einzigen System zusammengeführt und durchsuchbar gemacht."@de,
-        "The CERL Thesaurus file contains, among other things, personal and corporate names as they appear in material printed before the mid-19th century—including variant spellings, forms in Latin and other languages, and fictional names. Authority data contributed by CERL member libraries and other libraries/projects focused on the history of the book are consolidated into a single system and made searchable."@en ;
-    dct:identifier "M5QXWC" ;
-    dct:isPartOf base: ;
-    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dct:title "CERL Thesaurus"@de ;
-    dct:type term:XS9N8Q ;
-    dcat:landingPage <https://data.cerl.org/thesaurus/> ;
-    dcat:theme wd:Q135493175,
-        wd:Q135493176,
-        wd:Q135493179,
-        wd:Q135493181 .
-
-base:MGQD3K a dcat:Resource ;
-    rdfs:label "md:term (museum digital) - Vokabularbrowser"@de ;
-    dct:description "md:term ist der Zugang zu kontrollierten Begriffen bei museum-digital. Die Vokabulare sind gruppiert nach Sprache und Typ: Vokabulare werden in Deutsch und Ungarisch erarbeitet. In beiden Sprachen stehen Vokabulare für Akteure, Orte, Schlagworte und Zeiten zur verfügung. Darüber hinaus bietet md:term Zugang zu einigen externen Vokabularen. Die Informationen zu allen Begriffen stehen in JSON und SKOS zum Download bereit."@de,
-        "md:term provides access to controlled vocabularies on museum-digital. The vocabularies are grouped by language and type: vocabularies are developed in German and Hungarian. Vocabularies for people, places, keywords, and dates are available in both languages. In addition, md:term offers access to several external vocabularies. Information on all terms is available for download in JSON and SKOS formats."@en ;
-    dct:identifier "MGQD3K" ;
-    dct:isPartOf base: ;
-    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dct:title "md:term (museum digital) - Vokabularbrowser"@de ;
-    dct:type term:XS9N8Q ;
-    dcat:landingPage <https://term.museum-digital.de> ;
-    dcat:theme wd:Q105525662,
-        wd:Q135493162,
-        wd:Q135493175,
-        wd:Q135493176,
-        wd:Q135493179,
-        wd:Q135493181,
-        wd:Q7991 .
 
 base:MIISVM a dcat:Resource ;
     rdfs:label "tranScriptorium"@de ;
@@ -1019,7 +732,7 @@ base:MIISVM a dcat:Resource ;
     dct:isPartOf base: ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dct:title "tranScriptorium"@de ;
-    dct:type term:XDHL7Q ;
+    dct:type wd:Q107894005 ;
     dcat:landingPage <https://www.transkriptorium.com/> ;
     dcat:theme wd:Q105525662,
         wd:Q135493162,
@@ -1037,7 +750,7 @@ base:MSRCHE a dcat:Resource ;
     dct:isPartOf base: ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dct:title "museum-digital"@de ;
-    dct:type term:X27Z0Q ;
+    dct:type wd:Q122900864 ;
     dcat:landingPage <https://www.museum-digital.de> ;
     dcat:theme wd:Q105525662,
         wd:Q135493162,
@@ -1155,7 +868,7 @@ base:O601JD a dcat:Resource ;
     dct:isPartOf base: ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dct:title "Wissenschaftliche Kommunikationsinfrastruktur (WissKI)"@de ;
-    dct:type term:X27Z0Q ;
+    dct:type wd:Q122900864 ;
     dcat:landingPage <https://wiss-ki.eu/de> .
 
 base:P81F6G a dcat:Resource ;
@@ -1166,7 +879,7 @@ base:P81F6G a dcat:Resource ;
     dct:isPartOf base: ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dct:title "Transkribus"@de ;
-    dct:type term:XDHL7Q ;
+    dct:type wd:Q107894005 ;
     dcat:landingPage <https://www.transkribus.org/> ;
     dcat:theme wd:Q105525662,
         wd:Q135493162,
@@ -1189,23 +902,6 @@ base:PA3709 a dcat:Resource ;
     dcat:theme wd:Q135493175,
         wd:Q135493181 .
 
-base:PAL6KH a dcat:Resource ;
-    rdfs:label "Provenance Evidence Terms"@de ;
-    dct:description "Ein Thesaurus zur Katalogisierung seltener Bücher und Sondersammlungen."@de,
-        "A thesaurus for cataloging rare books and special collections."@en ;
-    dct:identifier "PAL6KH" ;
-    dct:isPartOf base: ;
-    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dct:title "Provenance Evidence Terms"@de ;
-    dct:type term:XS9N8Q ;
-    dcat:landingPage <https://rbms.info/vocabularies/provenance/alphabetical_list.htm> ;
-    dcat:theme wd:Q135493162,
-        wd:Q135493175,
-        wd:Q135493176,
-        wd:Q135493179,
-        wd:Q135493181,
-        wd:Q7991 .
-
 base:PCL7J8 a dcat:Resource ;
     rdfs:label "Kommission für Provenienzforschung (AT)"@de ;
     dct:description "Die Kommission für Provenienzforschung (AT) nutzt Archive im In- und Ausland, um entzogene Objekte in den Bundessammlungen aufzufinden und ihre Geschichte möglichst genau darzustellen. Die wichtigsten österreichischen Quellenbestände befinden sich im Österreichischen Staatsarchiv, im Wiener Stadt- und Landesarchiv und in den Archiven des Bundesdenkmalamts und der Bundesmuseen. Sie finden auf dieser Website weiterführende Informationen und Links zu relevanten Archivbeständen und Institutionen im In- und Ausland sowie digitale Tools zur Online-Recherche. Darüber hinaus leisten die Mitglieder der Kommission wesentliche Beiträge zur Grundlagenforschung im Bereich des Vermögensentzugs im Nationalsozialismus. Das Online-Lexikon der österreichischen Provenienzforschung dient zur Sichtbarmachung von Akteur:innen und Geschädigten des NS-verfolgungsbedingten Kulturgüterentzugs in Österreich."@de,
@@ -1218,39 +914,6 @@ base:PCL7J8 a dcat:Resource ;
         wd:Q17637604 ;
     dcat:landingPage <https://provenienzforschung.gv.at/> ;
     dcat:theme wd:Q135493175 .
-
-base:PFP0QT a dcat:Resource ;
-    rdfs:label "DDB Provenienz: Ausgewähltes Vokabular"@de ;
-    dct:description "Entwickelt im Projekt \"Sammlungsgut aus kolonialen Kontexten\", dient das Vokabular dazu, den Objekterwerb in Unrechtskontexten digital zu dokumentieren. Kontexte beziehen sich sowohl auf den NS-Kontext, koloniale Kontexte sowie SBZ und DDR. Das Vokabular wird nicht als geschlossen gedacht, sondern steht für Erweiterungen offen. Die im Vokabular gelisteten Begriffe sind zudem Werte für \"Event Methode\", eines Elements von Lightweight Information Describing Objects (LIDO)."@de,
-        "Developed as part of the project \"Sammlungsgut aus kolonialen Kontexten\" (Collection Items from Colonial Contexts) this vocabulary is designed to digitally document the acquisition of objects in contexts of injustice. These contexts include the Nazi era, colonial contexts, as well as the Soviet Occupation Zone and the GDR. The vocabulary is not intended to be closed but is open to expansion. The terms listed in the vocabulary also serve as values for the “Event Method,” an element of Lightweight Information Describing Objects (LIDO)."@en ;
-    dct:identifier "PFP0QT" ;
-    dct:isPartOf base: ;
-    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dct:title "DDB Provenienz: Ausgewähltes Vokabular"@de ;
-    dct:type term:XS9N8Q ;
-    dcat:landingPage <https://xtree-public.digicult-verbund.de/vocnet/?uriVocItem=http://ddb.vocnet.org/provenance/&startNode=p0030&lang=de&d=n> ;
-    dcat:theme wd:Q135493175,
-        wd:Q135493176,
-        wd:Q135493179,
-        wd:Q135493181 .
-
-base:PI046O a dcat:Resource ;
-    rdfs:label "Linked Open Vocabularies (LOV)"@de ;
-    dct:description "Linked Open Vocabularies (LOV) ist eine Sammlung von Linked Open Data-Vokabularen, die online zur Nachnutzung angeboten werden. Die Vokabulare stammen aus verschiedenen Fachbereichen."@de,
-        "Linked Open Vocabularies (LOV) is a collection of Linked Open Data vocabularies made available online for reuse. The vocabularies come from various fields."@en ;
-    dct:identifier "PI046O" ;
-    dct:isPartOf base: ;
-    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dct:title "Linked Open Vocabularies (LOV)"@de ;
-    dct:type term:XS9N8Q ;
-    dcat:landingPage <https://lov.linkeddata.es/dataset/lov/> ;
-    dcat:theme wd:Q105525662,
-        wd:Q135493162,
-        wd:Q135493175,
-        wd:Q135493176,
-        wd:Q135493179,
-        wd:Q135493181,
-        wd:Q7991 .
 
 base:PPIVKC a dcat:Resource ;
     rdfs:label "Deutscher Bibliotheksverbund - AG Provenienzforschung und Provenienzerschließung"@de ;
@@ -1373,7 +1036,7 @@ base:R3ZKT2 a dcat:Resource ;
     dct:isPartOf base: ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dct:title "LexiQamus"@de ;
-    dct:type term:XDHL7Q ;
+    dct:type wd:Q107894005 ;
     dcat:landingPage <https://www.lexiqamus.com/en> ;
     dcat:theme wd:Q135493176 .
 
@@ -1385,7 +1048,7 @@ base:R58WY8 a dcat:Resource ;
     dct:isPartOf base: ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dct:title "robotron/Daphne"@de ;
-    dct:type term:X27Z0Q ;
+    dct:type wd:Q122900864 ;
     dcat:landingPage <https://www.robotron-daphne.de> ;
     dcat:theme wd:Q105525662,
         wd:Q135493162,
@@ -1404,7 +1067,7 @@ base:R75OS8 a dcat:Resource ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dct:title "Words Matter. An unfinished Guide to Word Choices in the Cultural Sector"@de ;
     dct:type wd:Q17637604,
-        term:XKD4LL ;
+        wd:Q9465 ;
     dcat:landingPage <https://amsterdam.wereldmuseum.nl/en/about-wereldmuseum-amsterdam/research/words-matter-publication> ;
     dcat:theme wd:Q135493176,
         wd:Q7991 .
@@ -1475,7 +1138,7 @@ base:SENDYJ a dcat:Resource ;
     dct:isPartOf base: ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dct:title "Network Workbench"@de ;
-    dct:type term:XDHL7Q ;
+    dct:type wd:Q107894005 ;
     dcat:landingPage <http://nwb.cns.iu.edu/about.html> ;
     dcat:theme wd:Q105525662,
         wd:Q135493162,
@@ -1511,8 +1174,8 @@ base:SUGUJI a dcat:Resource ;
     dct:isPartOf base: ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dct:title "DARCA - The Decision Aid for the Restitution of Cultural Artefacts"@de ;
-    dct:type term:XDHL7Q,
-        term:XKD4LL ;
+    dct:type wd:Q107894005,
+        wd:Q9465 ;
     dcat:landingPage <https://darca.uehiro.ox.ac.uk> ;
     dcat:theme wd:Q105525662,
         wd:Q135493162,
@@ -1554,41 +1217,6 @@ base:SYKA1M a dcat:Resource ;
         wd:Q135493181,
         wd:Q7991 .
 
-base:TJZBER a dcat:Resource ;
-    rdfs:label "Nomisma"@de ;
-    dct:description "Nomisma.org ist ein internationales kollaboratives Projekt, das nach den Grundsätzen von Linked Open Data (LOD) stabile digitale Datensätze numismatischer Konzepte in Form von URIs definiert mit verlinkt und der Community zur Weiternutzung bereitstellt (CC-BY). Es wird laufend erweitert. In verschiedenen Arbeitsgruppen (Griechen, Römer, Roman Provincials, Eisenzeit, Mittelalter & Neuzeit Europa, Medaillen, Ikonografie und Hortfunde) werden Desiderate festgelegt und entsprechende Datensätze erstellt. nomisma-URIs dienen als Bausteine und Datenaustauschformate für zahlreiche typologische Portale und Katalogprojekte. Bei den Personendaten besteht kein provenienzgeschichtlicher Fokus, z.B. über Sammlende oder Vorbesitzende."@de,
-        "Nomisma.org is an international collaborative project that, in accordance with the principles of Linked Open Data (LOD), defines and links stable digital records of numismatic concepts in the form of URIs and makes them available to the community for further use (CC-BY). It is continuously being expanded. In various working groups (Greeks, Romans, Roman Provincials, Iron Age, Medieval & Modern Europe, Medals, Iconography, and Hoards), data requirements are defined and corresponding datasets are created. Nomisma URIs serve as building blocks and data exchange formats for numerous typological portals and catalog projects. For personal data, there is no focus on provenance history, e.g., regarding collectors or previous owners."@en ;
-    dct:identifier "TJZBER" ;
-    dct:isPartOf base: ;
-    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dct:title "Nomisma"@de ;
-    dct:type wd:Q135493107,
-        term:XDHL7Q,
-        term:XS9N8Q ;
-    dcat:landingPage <https://nomisma.org/> ;
-    dcat:theme wd:Q135493175,
-        wd:Q135493176,
-        wd:Q135493179,
-        wd:Q135493181 .
-
-base:TMCK2I a dcat:Resource ;
-    rdfs:label "Proveana Glossar"@de ;
-    dct:description "Im Glossar der Datenbank Provena vom Deutschen Zentrum Kulturgutverluste sind Erklärungen zu Begriffen aus dem Bereich der Provenienzforschung und den vier Forschungskontexten von Proveana (NS, Koloniale Kontexte, SBZ/DDR, kreigsbedingt verlagertes Kulturgut) aufgeführt."@de,
-        "The glossary of the Provena database, maintained by the Deutsches Zentrum Kulturgutverluste, contains explanations of terms relating to provenance research and Provena’s four research contexts (Nazi era, colonial contexts, the Soviet Occupation Zone/GDR, and cultural property displaced as a result of the war)."@en ;
-    dct:identifier "TMCK2I" ;
-    dct:isPartOf base: ;
-    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dct:title "Proveana Glossar"@de ;
-    dct:type term:XS9N8Q ;
-    dcat:landingPage <https://www.proveana.de/de/glossar> ;
-    dcat:theme wd:Q105525662,
-        wd:Q135493162,
-        wd:Q135493175,
-        wd:Q135493176,
-        wd:Q135493179,
-        wd:Q135493181,
-        wd:Q7991 .
-
 base:TSCZL6 a dcat:Resource ;
     rdfs:label "Cataloging Cultural Objects. A Guide to Describing Cultural Works and Their Images (CCO) (2006)"@de ;
     dct:description "Cataloging Cultural Objects (CCO) ist ein Handbuch, das bei der Beschreibung, Dokumentation und Katalogisierung von kulturellen Artefakten (wie Kunst und Architektur) und visuellen Medien, die diese repräsentieren, unterstützt. Zitiervorschlag: Baca, M., Harpring, P., Lanzi, McRae, L., & Whiteside, A. (2006). Cataloging Cultural Objects: A Guide to Describing Cultural Works and Their Images. https://www.tandfonline.com/doi/full/10.1080/14649055.2007.10766172"@de,
@@ -1605,25 +1233,6 @@ base:TSCZL6 a dcat:Resource ;
         wd:Q135493179,
         wd:Q135493181 .
 
-base:TT5D9V a dcat:Resource ;
-    rdfs:label "PROV-O: The PROV Ontology"@de ;
-    dct:description "Die PROV-Ontologie bietet eine Reihe von Klassen, Eigenschaften und Einschränkungen zur Darstellung und zum Austausch von Provenienzinformationen, die in verschiedenen Systemen und in unterschiedlichen Kontexten generiert werden. Neue Klassen und Eigenschaften zur Modellierung von Provenienzinformationen können für verschiedene Anwendungen und Domänen erstellt werden."@de,
-        "The PROV ontology provides a set of classes, properties, and constraints for representing and exchanging provenance information generated in various systems and contexts. New classes and properties for modeling provenance information can be created for different applications and domains."@en ;
-    dct:identifier "TT5D9V" ;
-    dct:isPartOf base: ;
-    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dct:title "PROV-O: The PROV Ontology"@de ;
-    dct:type term:XNPMP7,
-        term:XS9N8Q ;
-    dcat:landingPage <https://www.w3.org/TR/prov-o/> ;
-    dcat:theme wd:Q105525662,
-        wd:Q135493162,
-        wd:Q135493175,
-        wd:Q135493176,
-        wd:Q135493179,
-        wd:Q135493181,
-        wd:Q7991 .
-
 base:TVQEUV a dcat:Resource ;
     rdfs:label "Provenienzforschung Hessen"@de ;
     dct:description "Im Jahr 2015 wurde auf Initiative des Hessischen Ministeriums für Wissenschaft und Kunst eine zentrale Stelle für Provenienzforschung eingerichtet, um die bereits bestehenden Maßnahmen zur Suche nach NS-verfolgungsbedingt entzogenem Kulturgut in Hessen institutionell zu festigen. Die mit zwei wissenschaftlichen Mitarbeitenden besetzte Zentralstelle ist am Museum Wiesbaden angesiedelt und bietet mit dem Schwerpunkt NS-verfolgungsbedingt entzogenem Kulturgut die Grundlage für die hessischen Landesmuseen den „Washingtoner Prinzipien“ und der „Gemeinsamen Erklärung“ nachzukommen. Sie berät über die drei Landesmuseen auch weitere Museen in Hessen. Auf der Webseite werden Ergebnisse der Forschung sichtbar gemacht und vereinzelt durch Führungen oder Veranstaltungen präsentiert. Das Thema Provenienzforschung wurde ebenfalls im Journal des Hessischen Museumsverbandes e. V. integriert."@de,
@@ -1634,24 +1243,6 @@ base:TVQEUV a dcat:Resource ;
     dct:title "Provenienzforschung Hessen"@de ;
     dct:type wd:Q135493107 ;
     dcat:landingPage <https://provenienzforschung.hessen.de/> ;
-    dcat:theme wd:Q105525662,
-        wd:Q135493162,
-        wd:Q135493175,
-        wd:Q135493176,
-        wd:Q135493179,
-        wd:Q135493181,
-        wd:Q7991 .
-
-base:TVZUXD a dcat:Resource ;
-    rdfs:label "NFDI4Culture Ontology (CTO)"@de ;
-    dct:description "CTO ist ein domänenspezifische Ontologie, die im Rahmen der Task Area 5 der NFDI4Culture-Initiative entwickelt wurde."@de,
-        "CTO is a domain-specific ontology developed as part of Task Area 5 of the NFDI4Culture initiative."@en ;
-    dct:identifier "TVZUXD" ;
-    dct:isPartOf base: ;
-    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dct:title "NFDI4Culture Ontology (CTO)"@de ;
-    dct:type term:XS9N8Q ;
-    dcat:landingPage <https://nfdi.fiz-karlsruhe.de/4culture/> ;
     dcat:theme wd:Q105525662,
         wd:Q135493162,
         wd:Q135493175,
@@ -1736,17 +1327,6 @@ base:UTW8G7 a dcat:Resource ;
         wd:Q135493181,
         wd:Q7991 .
 
-base:V0UTIW a dcat:Resource ;
-    rdfs:label "International Standard Name Identifier (ISNI)"@de ;
-    dct:description "ISNI ist die ISO-zertifizierte globale Standardnummer zur Identifizierung von Menschen, die an kreativen Werken mitwirken und an deren Verbreitung beteiligt sind, darunter Forschende, Erfinder:innen, Autor:innen, Künstler:innen, bildende Künstler:innen, darstellende Künstler:innen, Produzent:innen, Verleger:innen, Aggregator:innen und andere."@de,
-        "ISNI is the ISO certified global standard number for identifying the millions of contributors to creative works and those active in their distribution, including researchers, inventors, writers, artists, visual creators, performers, producers, publishers, aggregators, and more."@en ;
-    dct:identifier "V0UTIW" ;
-    dct:isPartOf base: ;
-    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dct:title "International Standard Name Identifier (ISNI)"@de ;
-    dct:type term:XS9N8Q ;
-    dcat:landingPage <https://isni.org> .
-
 base:V9NTAE a dcat:Resource ;
     rdfs:label "Restitutiecommissie - Restitution for Items of Cultural Value & World War II (NL)"@de ;
     dct:description "Seit 2001 berät das Advisory Committee on the Assessment of Restitution Applications for Items of Cultural Value and the Second World War – kurz: Restitutiecommissie / Restitutions Committee – zu Restitutionsanträgen im Zusammenhang mit nationalsozialistischer Raubkunst. Der Restitutionsausschuss wurde vom Ministry of Education, Culture and Science eingerichtet, arbeitet aber unabhängig. Sein Sitz ist in Den Haag."@de,
@@ -1771,25 +1351,6 @@ base:VNF97H a dcat:Resource ;
     dct:type wd:Q17637604 ;
     dcat:landingPage <https://nysarchaeology.org/nyac/nyac-nomenclature-committee/> ;
     dcat:theme wd:Q135493176 .
-
-base:VP1M97 a dcat:Resource ;
-    rdfs:label "Dublin Core: DCMI Metadata Terms"@de ;
-    dct:description "Unter den DCMI Metadata Terms werden die von der Dublin Core™ Metadata Initiative gepflegten und zusammengestellten Terme zur Nachnutzung angeboten. Hierbei handelt es sich um die fünfzehn Begriffe des originären Dublin Core™ Metadata Element Set (auch als „Dublin Core“ bekannt) sowie mehrere Dutzend Eigenschaften, Klassen, Datentypen und Vokabular-Kodierungsschemata zur Erweiterung von „Dublin Core“. Diese Begriffe können in Kombination mit Metadatenbegriffen aus anderen, kompatiblen Vokabularen als Anwendungsprofilen verwendet werden. Die DCMI-Metadatenbegriffe werden in RDF-Vokabularen für die Verwendung als Linked Open Data ausgedrückt. Die Teme werden jedoch auch als XML, JSON, UML angeboten oder können in relationalen Datenbanken verwendet werden."@de,
-        "The DCMI Metadata Terms provide terms maintained and compiled by the Dublin Core™ Metadata Initiative for reuse. These include the fifteen elements of the original Dublin Core™ Metadata Element Set (also known as “Dublin Core”), as well as several dozen properties, classes, data types, and vocabulary encoding schemes designed to extend “Dublin Core.” These terms can be used in combination with metadata terms from other compatible vocabularies as application profiles. The DCMI metadata terms are expressed in RDF vocabularies for use as Linked Open Data. However, the terms are also available in XML, JSON, and UML formats and can be used in relational databases."@en ;
-    dct:identifier "VP1M97" ;
-    dct:isPartOf base: ;
-    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dct:title "Dublin Core: DCMI Metadata Terms"@de ;
-    dct:type term:XNPMP7,
-        term:XS9N8Q ;
-    dcat:landingPage <https://www.dublincore.org/specifications/dublin-core/dcmi-terms/> ;
-    dcat:theme wd:Q105525662,
-        wd:Q135493162,
-        wd:Q135493175,
-        wd:Q135493176,
-        wd:Q135493179,
-        wd:Q135493181,
-        wd:Q7991 .
 
 base:W3PG9C a dcat:Resource ;
     rdfs:label "Kulturgutentzug in der Sowjetischen Besatzungszone und der DDR: historische Hintergründe, Praxisbeispiele und Rechercheansätze ; eine Handreichung für Museen (2024)"@de ;
@@ -1861,7 +1422,7 @@ base:WIZJJJ a dcat:Resource ;
     dct:isPartOf base: ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dct:title "Open Refine"@de ;
-    dct:type term:XDHL7Q ;
+    dct:type wd:Q107894005 ;
     dcat:landingPage <https://openrefine.org> ;
     dcat:theme wd:Q105525662,
         wd:Q135493162,
@@ -1895,62 +1456,9 @@ base:XC77OF a dcat:Resource ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dct:title "Koloniale Kontexte in Bibliotheken. Ein Leitfaden (2026)"@de ;
     dct:type wd:Q17637604,
-        term:XKD4LL ;
+        wd:Q9465 ;
     dcat:landingPage <https://doi.org/10.18452/37497> ;
     dcat:theme wd:Q135493176 .
-
-base:XCE8I2 a dcat:Resource ;
-    rdfs:label "Mapping GND - T-PRO"@de ;
-    dct:description "Die Crosskonkordanz zwischen dem Thesaurus der Provenienzbegriffe (T-PRO) und den passenden Sachschlagwörtern der Gemeinsamen Normdatei (GND) entstand 2021/2022 in der AG Provenienzerschließung beim Standardisierungsausschuss, die eng mit der für den T-PRO verantwortlichen dbv-Kommission Provenienzforschung und Provenienzerschließung verbunden ist. Die Mappings wurden im Rahmen des GND-mul-Projekts der Deutschen Nationalbibliotek (DNB) 2021/22 in die GND integriert. Die redaktionelle Verantwortung obliegt dem/der Vorsitzenden der dbv-Kommission."@de,
-        "The cross-reference between the Thesaurus of Provenance Terms (T-PRO) and the corresponding subject headings in the Gemeinsame Normdatei (GND) was developed in 2021–2022 by the Provenance Cataloging Working Group of the Standardization Committee, which works closely with the dbv Commission for Provenance Research and Provenance Cataloging, the body responsible for the T-PRO. The mappings were integrated into the GND in 2021–2022 as part of the GND-mul project of the German National Library (DNB). Editorial responsibility lies with the chair of the dbv Commission."@en ;
-    dct:identifier "XCE8I2" ;
-    dct:isPartOf base: ;
-    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dct:title "Mapping GND - T-PRO"@de ;
-    dct:type term:XS9N8Q ;
-    dcat:landingPage <https://wiki.dnb.de/display/GND/Mapping+GND+-+T-PRO> ;
-    dcat:theme wd:Q105525662,
-        wd:Q135493162,
-        wd:Q135493175,
-        wd:Q135493176,
-        wd:Q135493179,
-        wd:Q135493181,
-        wd:Q7991 .
-
-base:XMJIF0 a dcat:Resource ;
-    rdfs:label "DE-BIAS - Detecting and Cur(at)Ing Harmful Language in Cultural Heritage Collections"@de ;
-    dct:description "Das Projekt DE-BIAS hat das Ziel, einen integrativeren und respektvolleren Ansatz für die Beschreibung digitaler Sammlungen und die Erzählung von Geschichte und Geschichten von Minderheiten zu fördern. DE-BIAS verfolgte einen Bottom-up-Ansatz und arbeitete mit marginalisierten Gemeinschaften zusammen, um die Vertretung und Beteiligung von Menschen zu verbessern, die das Gefühl haben, dass Museen und Archive nicht über sie sprechen oder, schlimmer noch, nicht für sie da sind. DE-BIAS konzentriert sich auf die Themen Migration und Kolonialgeschichte, Geschlecht und sexuelle Identität sowie ethnische und ethnisch-religiöse Identität und hat eine Reihe von Ressourcen entwickelt, darunter eine Reihe von Empfehlungen zur Darstellung von Vielfalt in Metadaten des kulturellen Erbes, eine wiederholbare Methodik für Institutionen des kulturellen Erbes zur Einbindung von Gemeinschaften, verschiedene Materialien zum Aufbau von Kapazitäten, die Sie selbst anwenden oder auf Ihren eigenen Kontext übertragen können, das DE-BIAS-Vokabular (mit Begriffen in fünf Sprachen), das beleidigende Sprache mit kontextuellen Informationen und Vorschlägen für geeignete Begriffe kombiniert, sowie das KI-gestützte DE-BIAS-Tool zur Verwendung."@de,
-        "The DE-BIAS project aims to promote a more inclusive and respectful approach to describing digital collections and telling the history and stories of minority groups. DE-BIAS took a bottom-up approach and collaborated with marginalized communities to improve the representation and participation of people who feel that museums and archives do not speak about them or, worse still, are not there for them. DE-BIAS focuses on the themes of migration and colonial history, gender and sexual identity, as well as ethnic and ethno-religious identity, and has developed a range of resources, including a set of recommendations for representing diversity in cultural heritage metadata, a replicable methodology for cultural heritage institutions to engage communities, various capacity-building materials that you can apply yourself or adapt to your own context, the DE-BIAS Vocabulary (with terms in five languages), which combines offensive language with contextual information and suggestions for appropriate terms, as well as the AI-powered DE-BIAS Tool for use."@en ;
-    dct:identifier "XMJIF0" ;
-    dct:isPartOf base: ;
-    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dct:title "DE-BIAS - Detecting and Cur(at)Ing Harmful Language in Cultural Heritage Collections"@de ;
-    dct:type term:XDHL7Q,
-        term:XKD4LL,
-        term:XS9N8Q ;
-    dcat:landingPage <https://pro.europeana.eu/project/de-bias> ;
-    dcat:theme wd:Q105525662,
-        wd:Q135493162,
-        wd:Q135493176,
-        wd:Q7991 .
-
-base:Y08BPD a dcat:Resource ;
-    rdfs:label "Museumsvokabular (Übersicht)"@de ;
-    dct:description "Hier erhalten Sie Vokabulare, die digital verfügbar sind und von ihren Verantwortlichen zur Nutzung frei bereitgestellt werden. Hier finden Sie weiter verbreitete Werkzeuge für Museen (Systematiken, Wortlisten, Thesauri, ..), die von Museumsbetreuungs-Einrichtungen erarbeitet oder empfohlen sind. Aber auch spezielle Wortlisten, für ganz bestimmte Sammlungsbereiche zugeschnitten. Die hier angebotenen Vokabulare sollen Ihnen helfen, Ihren eigenen, schon vergebenen Wortschatz für Museumsobjekte prüfen und verifizieren, Fehlendes nachschauen und ergänzen zu können. Und wenn Sie Bestände zu inventarisieren und zu verzeichnen haben, finden Sie hier (auf fachkundiger Basis entwickelte) Instrumente, die Sie in Ihre Arbeit nutzen können. Neben den hier digital vorliegenden Vokabularen (download) verweisen wir auch auf Vokabulare, die Sie an anderer Stelle finden (extern)."@de,
-        "Here you will find vocabularies that are available in digital form and have been made freely available for use by their creators. You will also find widely used tools for museums (classification systems, word lists, thesauri, etc.) that have been developed or recommended by museum support organizations. You’ll also find specialized word lists tailored to very specific collection areas. The vocabularies offered here are designed to help you review and verify your own existing terminology for museum objects, identify any gaps, and fill them in. And if you need to inventory and catalog your collections, you’ll find tools here (developed by experts) that you can use in your work. In addition to the vocabularies available here in digital form (download), we also refer you to vocabularies that can be found elsewhere (external)."@en ;
-    dct:identifier "Y08BPD" ;
-    dct:isPartOf base: ;
-    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dct:title "Museumsvokabular (Übersicht)"@de ;
-    dct:type term:XS9N8Q ;
-    dcat:landingPage <http://www.museumsvokabular.de> ;
-    dcat:theme wd:Q105525662,
-        wd:Q135493162,
-        wd:Q135493175,
-        wd:Q135493176,
-        wd:Q135493179,
-        wd:Q135493181,
-        wd:Q7991 .
 
 base:Y2E9KZ a dcat:Resource ;
     rdfs:label "NS-Provenienzforschung und Restitution an Bibliotheken (2017)"@de ;
@@ -1999,7 +1507,7 @@ base:YAKDZ9 a dcat:Resource ;
     dct:isPartOf base: ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dct:title "Dokumentation des CCC-LIDO-Anwendungsprofils"@de ;
-    dct:type term:XNPMP7 ;
+    dct:type wd:Q1172480 ;
     dcat:landingPage <https://deutsche-digitale-bibliothek.atlassian.net/wiki/spaces/DFD/pages/263487538/Dokumentation+des+CCC-LIDO-Anwendungsprofils> ;
     dcat:theme wd:Q105525662,
         wd:Q135493162,
@@ -2156,6 +1664,25 @@ base:A0490U a dcat:Dataset,
         wd:Q135493175,
         wd:Q135493181 .
 
+base:A0FPIT a dcat:Dataset,
+        dcat:Resource ;
+    rdfs:label "R:hovono: Register historischer und objektbezogener Vokabulare und Normdaten"@de ;
+    dct:description "Das Register historischer und objektbezogener Vokabulare und Normdaten (R:hovono) des Konsortiums NFDI4Memory bietet einen vertieften Überblick über Vokabulare und Normdaten, die für die historisch arbeitende Community von Relevanz sind."@de,
+        "The Register historischer und objektbezogener Vokabulare und Normdaten (R:hovono) of the NFDI4Memory consortium provides an in-depth overview of vocabularies and standard data that are relevant to the historical research community."@en ;
+    dct:identifier "A0FPIT" ;
+    dct:isPartOf base: ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "R:hovono: Register historischer und objektbezogener Vokabulare und Normdaten"@de ;
+    dct:type wd:Q1725664 ;
+    dcat:landingPage <https://vokabulare.geschichte.uni-halle.de> ;
+    dcat:theme wd:Q105525662,
+        wd:Q135493162,
+        wd:Q135493175,
+        wd:Q135493176,
+        wd:Q135493179,
+        wd:Q135493181,
+        wd:Q7991 .
+
 base:A97Q6Z a dcat:Dataset,
         dcat:Resource ;
     rdfs:label "Deutsch-russisches Projekt zur Digitalisierung deutscher Dokumente in den Archiven der Russischen Föderation"@de ;
@@ -2262,7 +1789,7 @@ base:B7OLG6 a dcat:Dataset,
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dct:title "MfS-Lexikon (Ministerium für Staatssicherheit)"@de ;
     dct:type wd:Q135493136,
-        term:XS9N8Q ;
+        wd:Q1725664 ;
     dcat:landingPage <https://www.bundesarchiv.de/im-archiv-recherchieren/stasi-unterlagen-einsehen/hinweise-zum-mfs/mfs-lexikon/> ;
     dcat:theme wd:Q135493179 .
 
@@ -2439,11 +1966,50 @@ base:D6NTL3 a dcat:Dataset,
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dct:title "Kalliope-Verbund"@de ;
     dct:type wd:Q135493136,
-        term:XS9N8Q ;
+        wd:Q1725664 ;
     dcat:landingPage <https://kalliope-verbund.info/search> ;
     dcat:theme wd:Q135493175,
         wd:Q135493176,
         wd:Q135493179 .
+
+base:DAOQKE a dcat:Dataset,
+        dcat:Resource ;
+    rdfs:label "CMOA Digital Provenance Standard"@de ;
+    dct:description "Digitales Modell für die Speicherung und Erfassung der Daten der Provenienz in einem maschinenlesbaren Format. Dieses Dokument enthält unser bestes Verständnis dieses Modells, zusammen mit unterstützenden Informationen und Beispielen. Es gibt drei Ausprägungen dieses Standards. Die eine ist ein Textmodell, das als Erweiterung des von der AAM empfohlenen Provenance-Textes fungiert. Die zweite Form ist ein abstraktes Datenmodell in JSON. Die dritte ist als Linked Open Data, als RDF-Modell unter Verwendung des CIDOC-CRM verfügbar. Alle drei sind kompatibel und können ineinander umgewandelt werden."@de,
+        "A digital model for storing and recording provenance data in a machine-readable format. This document presents our current understanding of this model, along with supporting information and examples. There are three versions of this standard. One is a text model that serves as an extension of the provenance text recommended by the AAM. The second form is an abstract data model in JSON. The third is available as Linked Open Data, in the form of an RDF model using CIDOC-CRM. All three are compatible and can be converted into one another."@en ;
+    dct:identifier "DAOQKE" ;
+    dct:isPartOf base: ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "CMOA Digital Provenance Standard"@de ;
+    dct:type wd:Q1172480,
+        wd:Q1725664 ;
+    dcat:landingPage <http://www.museumprovenance.org/reference/standard/> ;
+    dcat:theme wd:Q105525662,
+        wd:Q135493162,
+        wd:Q135493175,
+        wd:Q135493176,
+        wd:Q135493179,
+        wd:Q135493181,
+        wd:Q7991 .
+
+base:DLCN7T a dcat:Dataset,
+        dcat:Resource ;
+    rdfs:label "Art & Architecture Thesaurus ® (AAT)"@de ;
+    dct:description "Der Art & Architecture Thesaurus ® (AAT) ist eine strukturierte Ressource vom Getty Research Institute, das zur Verbesserung des Zugangs zu Informationen über Kunst, Architektur und andere materielle Kultur genutzt werden kannn. Die Getty Vocabularies sind keine einfachen „Wertvokabulare“, sondern Wissensdatenbanken. Durch reichhaltige Metadaten und Links bieten die Getty Vocabularies leistungsstarke Kanäle für die Schaffung von Wissen, komplexe Forschung und Entdeckung für die digitale Kunstgeschichte und verwandte Disziplinen."@de,
+        "The Art & Architecture Thesaurus® (AAT) is a structured resource from the Getty Research Institute that can be used to improve access to information about art, architecture, and other material culture. The Getty Vocabularies are not merely “value vocabularies,” but knowledge databases. Through rich metadata and links, the Getty Vocabularies provide powerful channels for knowledge creation, complex research, and discovery in digital art history and related disciplines."@en ;
+    dct:identifier "DLCN7T" ;
+    dct:isPartOf base: ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "Art & Architecture Thesaurus ® (AAT)"@de ;
+    dct:type wd:Q1725664 ;
+    dcat:landingPage <https://www.getty.edu/research/tools/vocabularies/aat/> ;
+    dcat:theme wd:Q105525662,
+        wd:Q135493162,
+        wd:Q135493175,
+        wd:Q135493176,
+        wd:Q135493179,
+        wd:Q135493181,
+        wd:Q7991 .
 
 base:DLMWN1 a dcat:Dataset,
         dcat:Resource ;
@@ -2522,6 +2088,40 @@ base:EG6L98 a dcat:Dataset,
         wd:Q135493179,
         wd:Q135493181 .
 
+base:EL52VD a dcat:Dataset,
+        dcat:Resource ;
+    rdfs:label "Cultural Objects Name Authority® Online (CONA)"@de ;
+    dct:description "Die Cultural Objects Name Authority (CONA) ist eines von fünf Getty-Vokabularien, die vom Getty Research Institute entwickelt wurden, um Begriffe und Uniform Resource Identifiers (URIs) für Konzepte und Objekte im Zusammenhang mit den Künsten bereitzustellen. CONA ist eine Implementierung von CDWA (Categories for the Description of Works of Art). Seit vielen Jahren haben Fachleute für visuelle Ressourcen und andere, die in ihren Materialien auf Kunstwerke verweisen, vorgeschlagen, das Getty Vocabulary Program eine Ressource mit eindeutigen numerischen Identifikatoren und kurzen Einträgen für Kunst und Architektur, einschließlich der Variationen von Titel- und kontextbezogenen Metadaten, zusammenzustellen."@de,
+        "The Cultural Objects Name Authority (CONA) is one of five Getty Vocabularies developed by the Getty Research Institute to provide terms and Uniform Resource Identifiers (URIs) for concepts and objects related to the arts. CONA is an implementation of CDWA (Categories for the Description of Works of Art). For many years, visual resources specialists and others who reference works of art in their materials have suggested that the Getty Vocabulary Program compile a resource containing unique numerical identifiers and brief entries for art and architecture, including variations in title and context-related metadata."@en ;
+    dct:identifier "EL52VD" ;
+    dct:isPartOf base: ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "Cultural Objects Name Authority® Online (CONA)"@de ;
+    dct:type wd:Q1725664 ;
+    dcat:landingPage <https://www.getty.edu/research/tools/vocabularies/cona/> ;
+    dcat:theme wd:Q105525662,
+        wd:Q135493162,
+        wd:Q135493175,
+        wd:Q135493176,
+        wd:Q135493179,
+        wd:Q135493181 .
+
+base:EVHJ63 a dcat:Dataset,
+        dcat:Resource ;
+    rdfs:label "Historischer Thesaurus (HIT)"@de ;
+    dct:description "Der „Historische Thesaurus“ (HIT) ist ein neuer, im Aufbau befindlicher Information-Retrieval-Thesaurus für die historisch arbeitenden Geistes- und Kulturwissenschaften. Als komplexes kontrolliertes Vokabular verwaltet er normierte Sachbegriffe für den Einsatz in historischen Sammlungen oder der historischen Forschung."@de,
+        "The “Historical Thesaurus” (HIT) is a new information retrieval thesaurus currently under development for the humanities and cultural studies with a historical focus. As a complex controlled vocabulary, it manages standardized subject terms for use in historical collections and historical research."@en ;
+    dct:identifier "EVHJ63" ;
+    dct:isPartOf base: ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "Historischer Thesaurus (HIT)"@de ;
+    dct:type wd:Q1725664 ;
+    dcat:landingPage <https://historischer-thesaurus.de> ;
+    dcat:theme wd:Q135493175,
+        wd:Q135493176,
+        wd:Q135493179,
+        wd:Q135493181 .
+
 base:FBGGIF a dcat:Dataset,
         dcat:Resource ;
     rdfs:label "Provenienzdatenbank.Bund"@de ;
@@ -2533,6 +2133,20 @@ base:FBGGIF a dcat:Dataset,
     dct:title "Provenienzdatenbank.Bund"@de ;
     dct:type wd:Q135493136 ;
     dcat:landingPage <https://kunstverwaltung.bund.de/SiteGlobals/Forms/Suche/Provenienzrecherche/Provenienzrecherche_Formular.html> ;
+    dcat:theme wd:Q135493175,
+        wd:Q135493181 .
+
+base:FBOY2E a dcat:Dataset,
+        dcat:Resource ;
+    rdfs:label "Thesaurus WW2 (1940-1945, NL)"@de ;
+    dct:description "Der WW2 Thesaurus ist eine validierte, hierarchisch organisierte Schlagwortliste für die thematische Erschließung von (digitalen) Quellen aus dem Zeitraum 1940-1945. Der Thesaurus enthält Begriffe zu Ereignissen, Orten, Konzepten und Objekten des Zweiten Weltkriegs. Die Schlagwörter sind in eine Reihe von Hauptbereichen unterteilt, wie z. B. Verfolgung, Verwaltung, Alltagsleben, Recht usw. Außerdem enthält der Thesaurus zum Zweiten Weltkrieg eine umfassende Liste von Lagern und Ghettos in Europa und Niederländisch-Ostindien, einschließlich GPS-Koordinaten."@de,
+        "The WW2 Thesaurus is a validated, hierarchically organized list of keywords for the thematic cataloging of (digital) sources from the period 1940–1945. The thesaurus contains terms related to events, places, concepts, and objects from World War II. The keywords are divided into a number of main categories, such as persecution, administration, daily life, law, etc. In addition, the World War II thesaurus includes a comprehensive list of camps and ghettos in Europe and the Dutch East Indies, including GPS coordinates."@en ;
+    dct:identifier "FBOY2E" ;
+    dct:isPartOf base: ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "Thesaurus WW2 (1940-1945, NL)"@de ;
+    dct:type wd:Q1725664 ;
+    dcat:landingPage <https://data.niod.nl/WO2_Thesaurus.html> ;
     dcat:theme wd:Q135493175,
         wd:Q135493181 .
 
@@ -2578,7 +2192,7 @@ base:FXUH5B a dcat:Dataset,
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dct:title "Propylaeum-VITAE: Akteure - Netzwerke - Praktiken"@de ;
     dct:type wd:Q135493136,
-        term:XS9N8Q ;
+        wd:Q1725664 ;
     dcat:landingPage <https://sempub.ub.uni-heidelberg.de/propylaeum_vitae/> ;
     dcat:theme wd:Q105525662,
         wd:Q135493162,
@@ -2632,6 +2246,20 @@ base:GBU3JV a dcat:Dataset,
         wd:Q135493179,
         wd:Q135493181,
         wd:Q7991 .
+
+base:GVN0JQ a dcat:Dataset,
+        dcat:Resource ;
+    rdfs:label "Normdatenportal des Münzkabinetts, Staatliche Museen zu Berlin"@de ;
+    dct:description "Das Portal definiert und verwaltet vielfältige Konzepte, die mit Münzen und Medaillen in Verbindung stehen (de/en); dazu gehören u.a. Personen, die an der Konzeption oder Herstellung beteiligt waren, sowie Personen und Körperschaften, in deren Besitz sich numismatische Objekte befunden haben. Das Normdatenportal des Münzkabinetts Berlin (NDP) ist mit einer Schnittstelle ausgestattet, die ein Auslesen der für die Dokumentation numismatischer Objekte benötigten Konzepte, Definitionen und Linked Open Data ermöglicht. Die Einträge sind mit weiteren numismatischen (nomisma.org), geografischen (geonames u.a.) oder Personen-Normdaten (GND, VIAF) verlinkt, seit 10/2024 sind die NDP-IDs auch bei Wikidata gelistet und werden in unregelmäßigen Abständen zu DANTE (dante.gbv.de) ausgespielt."@de,
+        "\"The portal defines and manages a wide range of concepts related to coins and medals (de/en); these include, among others, individuals involved in their design or production, as well as individuals and organizations that have owned numismatic objects. The Berlin Coin Cabinet’s Authority Data Portal (NDP) is equipped with an interface that enables the extraction of the concepts, definitions, and Linked Open Data required for the documentation of numismatic objects. The entries are linked to additional numismatic (nomisma.org), geographic (Geonames, etc.), or personal authority data (GND, VIAF); since October 2024, the NDP IDs have also been listed on Wikidata and are exported to DANTE (dante.gbv.de) at irregular intervals.\""@en ;
+    dct:identifier "GVN0JQ" ;
+    dct:isPartOf base: ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "Normdatenportal des Münzkabinetts, Staatliche Museen zu Berlin"@de ;
+    dct:type wd:Q1725664 ;
+    dcat:landingPage <https://ikmk.smb.museum/ndp> ;
+    dcat:theme wd:Q135493175,
+        wd:Q135493179 .
 
 base:H16E7O a dcat:Dataset,
         dcat:Resource ;
@@ -2738,6 +2366,42 @@ base:HU19AA a dcat:Dataset,
     dcat:landingPage <https://www.lexikon-provenienzforschung.org> ;
     dcat:theme wd:Q135493175 .
 
+base:HZUO1H a dcat:Dataset,
+        dcat:Resource ;
+    rdfs:label "DDB Rollen: Ausgewähltes Vokabular"@de ;
+    dct:description "Die Deutsche Digitale Bibliothek (DDB) verwendet eigene Vokabulare in ihren Datensätzen. Synonyme sollen vermieden werden, daher besitzt jeder Begriff eine präferierte Benennung pro Sprache innerhalb der DDB. Die Vokabulare haben einen eindeutigen Namensraum und damit weltweit Unikatcharakter. Bei dem Rollenvokabular handelt es sich um eine definierte Liste von Rollen, die Akteure im Kontext von Objekten und Ressourcen besitzen."@de,
+        "The Deutsche Digitale Bibliothek (German Digital Library, DDB) uses its own vocabularies in its datasets. To avoid synonyms, each term has a preferred designation for each language within the DDB. The vocabularies have a unique namespace and are therefore globally unique. The role vocabulary is a defined list of roles that actors hold in the context of objects and resources."@en ;
+    dct:identifier "HZUO1H" ;
+    dct:isPartOf base: ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "DDB Rollen: Ausgewähltes Vokabular"@de ;
+    dct:type wd:Q1725664 ;
+    dcat:landingPage <https://xtree-public.digicult-verbund.de/vocnet/?uriVocItem=http://ddb.vocnet.org/rolle/&startNode=r0028&lang=de&d=n> ;
+    dcat:theme wd:Q105525662,
+        wd:Q135493175,
+        wd:Q135493176,
+        wd:Q135493179,
+        wd:Q135493181 .
+
+base:I86PSN a dcat:Dataset,
+        dcat:Resource ;
+    rdfs:label "LIDO-Terminologie - Event type Provenance"@de ;
+    dct:description "Dieses LIDO-Vokabular dient der standardisierten Beschreibung von Provenienzinformationen im Kontext des XML-Metadatenaustauschformats LIDO. Datengebende werden so bei der Erfassung und Bereitstellung ihrer Proveniezinformationen unterstützt und es ist eine bestandsübergreifende Suche nach diesen Informationen möglich."@de,
+        "This LIDO vocabulary is designed to provide a standardized description of provenance information within the context of the LIDO XML metadata exchange format. It assists data providers in recording and sharing their provenance information and enables cross-collection searches for this information."@en ;
+    dct:identifier "I86PSN" ;
+    dct:isPartOf base: ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "LIDO-Terminologie - Event type Provenance"@de ;
+    dct:type wd:Q1725664 ;
+    dcat:landingPage <http://terminology-view.lido-schema.org/vocnet/?startNode=lido00409&lang=en&uriVocItem=http://terminology.lido-schema.org/lido00227> ;
+    dcat:theme wd:Q105525662,
+        wd:Q135493162,
+        wd:Q135493175,
+        wd:Q135493176,
+        wd:Q135493179,
+        wd:Q135493181,
+        wd:Q7991 .
+
 base:IBUA1A a dcat:Dataset,
         dcat:Resource ;
     rdfs:label "Kulturgutschutz - Datenbank geschützter Kulturgüter"@de ;
@@ -2799,6 +2463,26 @@ base:II9Z6B a dcat:Dataset,
     dct:type wd:Q135493136 ;
     dcat:landingPage <https://www.mari-portal.de> ;
     dcat:theme wd:Q135493175 .
+
+base:IJR6I0 a dcat:Dataset,
+        dcat:Resource ;
+    rdfs:label "FAIRe Vokabulare und Normdaten für Museen und Sammlungen"@de ;
+    dct:description "Dieser Report stellt eine Reihe von einschlägigen Vokabularen für die Sammlungsdokumentation vor und bezieht dabei auch Angebote ein, die sich für bestimmte Dokumentationsschwerpunkte und Disziplinen eignen. Neben einer Kurzbeschreibung der jeweiligen inhaltlichen Schwerpunkte und dem technischen Implementierungsstand der Webangebote erfolgt jeweils eine Einstufung nach den Kriterien der international anerkannten FAIR-Prinzipien. Dies ermöglicht Mitarbeiter:innen in Museen und Sammlungen wie auch den Nachnutzenden der so ausgestatteten Datenbestände eine fundierte Beurteilung der Nachhaltigkeit der beschriebenen Vokabulare in Kontexten des vernetzten Publizierens und eines effektiven Forschungsdatenmanagements. Diese Arbeit wurde von einer Unter-AG der AG Minimaldatensatz der Fachgruppe Dokumentation im Deutschen Museumsbund (DMB) erstellt. Frech, A., Gerber, A., Gnyp, A., Götsch, S., von Hagel, F., Kailus, A., Reichert, R., Schäfer, D., & Schlösser, M. (2025). FAIRe Vokabulare und Normdaten für Museen und Sammlungen (v. 1.0). Zenodo. https://doi.org/10.5281/zenodo.17950403"@de,
+        "\"This report presents a range of relevant vocabularies for collection documentation, including resources suited to specific documentation priorities and disciplines. In addition to a brief description of each resource’s content focus and the technical implementation status of the web-based tools, each is rated according to the criteria of the internationally recognized FAIR principles. This enables staff at museums and collections, as well as users of the resulting datasets, to make an informed assessment of the sustainability of the described vocabularies in the contexts of linked publishing and effective research data management. This work was produced by a sub-working group of the Minimal Data Set Working Group within the Documentation Section of the German Museum Association (DMB). Frech, A., Gerber, A., Gnyp, A., Götsch, S., von Hagel, F., Kailus, A., Reichert, R., Schäfer, D., & Schlösser, M. (2025). FAIRe Vocabularies and Standard Data for Museums and Collections (v. 1.0). Zenodo. https://doi.org/10.5281/zenodo.17950403"@en ;
+    dct:identifier "IJR6I0" ;
+    dct:isPartOf base: ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "FAIRe Vokabulare und Normdaten für Museen und Sammlungen"@de ;
+    dct:type wd:Q1725664,
+        wd:Q17637604 ;
+    dcat:landingPage <https://doi.org/10.5281/zenodo.17950403> ;
+    dcat:theme wd:Q105525662,
+        wd:Q135493162,
+        wd:Q135493175,
+        wd:Q135493176,
+        wd:Q135493179,
+        wd:Q135493181,
+        wd:Q7991 .
 
 base:ILBUPS a dcat:Dataset,
         dcat:Resource ;
@@ -2868,6 +2552,25 @@ base:IZMSKQ a dcat:Dataset,
     dcat:theme wd:Q135493162,
         wd:Q135493175,
         wd:Q135493181 .
+
+base:JDSXZC a dcat:Dataset,
+        dcat:Resource ;
+    rdfs:label "Terminologien im Rahmen von NFDI4Objects (Übersicht)"@de ;
+    dct:description "Diese Liste ist derzeit noch im Aufbau und enthält eine Übersicht über Terminologien (Normdateien, Thesauri, Klassifikationen, Gazeteers, Ontologien...), die im Rahmen der Forschungsdateninfrastruktur NFDI4Objects relevant sind. Die hier aufgeführten Links stammen aus dem Bereich der Archäologie un objektbasierten Forschung. Sie wird in BARTOC verwaltet. Ein Snapshot der Daten in RDF ist unter https://graph.nfdi4objects.net/terminology/ verfügbar."@de,
+        "This list is currently under construction and provides an overview of terminologies (standard files, thesauri, classifications, gazetteers, ontologies...) that are relevant to the NFDI4Objects research data infrastructure. The links listed here are from the fields of archaeology and object-based research. It is managed in BARTOC. A snapshot of the data in RDF is available at https://graph.nfdi4objects.net/terminology/."@en ;
+    dct:identifier "JDSXZC" ;
+    dct:isPartOf base: ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "Terminologien im Rahmen von NFDI4Objects (Übersicht)"@de ;
+    dct:type wd:Q1725664 ;
+    dcat:landingPage <https://nfdi4objects.github.io/n4o-terminologies/> ;
+    dcat:theme wd:Q105525662,
+        wd:Q135493162,
+        wd:Q135493175,
+        wd:Q135493176,
+        wd:Q135493179,
+        wd:Q135493181,
+        wd:Q7991 .
 
 base:JREAD3 a dcat:Dataset,
         dcat:Resource ;
@@ -2967,6 +2670,24 @@ base:KGIKGS a dcat:Dataset,
     dcat:landingPage <https://lacarinfo.de> ;
     dcat:theme wd:Q135493176 .
 
+base:KHXINC a dcat:Dataset,
+        dcat:Resource ;
+    rdfs:label "Categories for the Description of Works of Art (CDWA)"@de ;
+    dct:description "Die \"Categories for the Description of Works of Art\" (CDWA) umfassen eine Reihe von Richtlinien für best practice beim Katalogisieren und Beschreiben von Kunstwerken, Architektur, anderem materiellen Kulturerbe, Gruppen und Sammlungen von Werken sowie anderen Bildern. CDWA umfassen c. 540 Kategorien und Subkategorieren. Eine kleine Gruppe gilt als Kernkategorien, da sie die Mindestinformationen enthalten, die zur Identifizierung und Beschreibung eines Werks erforderlich sind."@de,
+        "The “Categories for the Description of Works of Art” (CDWA) comprise a set of best-practice guidelines for cataloging and describing works of art, architecture, other tangible cultural heritage, groups and collections of works, and other images. CDWA includes approximately 540 categories and subcategories. A small group is considered core categories, as they contain the minimum information required to identify and describe a work."@en ;
+    dct:identifier "KHXINC" ;
+    dct:isPartOf base: ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "Categories for the Description of Works of Art (CDWA)"@de ;
+    dct:type wd:Q1725664 ;
+    dcat:landingPage <https://www.getty.edu/research/publications/electronic_publications/cdwa/definitions.html> ;
+    dcat:theme wd:Q105525662,
+        wd:Q135493162,
+        wd:Q135493175,
+        wd:Q135493176,
+        wd:Q135493179,
+        wd:Q135493181 .
+
 base:KK8KZ5 a dcat:Dataset,
         dcat:Resource ;
     rdfs:label "Looted Art"@de ;
@@ -3023,6 +2744,25 @@ base:KUO3J7 a dcat:Dataset,
     dcat:theme wd:Q135493162,
         wd:Q135493175 .
 
+base:KUUBHA a dcat:Dataset,
+        dcat:Resource ;
+    rdfs:label "CIDOC-CRM"@de ;
+    dct:description "Das \"CIDOC Conceptual Reference Model\" (CRM) ist eine Ontologie für das Kulturerbe, die vom International Committee for Documentation des International Council of Museums (ICOM) entwickelt wurde. CIDOC-CRM soll bei der Integration, dem Austausch und Zugang zu heterogenen strukturierten Informationen helfen."@de,
+        "The “CIDOC Conceptual Reference Model” (CRM) is an ontology for cultural heritage developed by the International Committee for Documentation of the International Council of Museums (ICOM). CIDOC-CRM is designed to facilitate the integration, exchange, and access to heterogeneous structured information."@en ;
+    dct:identifier "KUUBHA" ;
+    dct:isPartOf base: ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "CIDOC-CRM"@de ;
+    dct:type wd:Q1725664 ;
+    dcat:landingPage <https://cidoc-crm.org> ;
+    dcat:theme wd:Q105525662,
+        wd:Q135493162,
+        wd:Q135493175,
+        wd:Q135493176,
+        wd:Q135493179,
+        wd:Q135493181,
+        wd:Q7991 .
+
 base:KUV8ZV a dcat:Dataset,
         dcat:Resource ;
     rdfs:label "Blumenbach online"@de ;
@@ -3037,6 +2777,25 @@ base:KUV8ZV a dcat:Dataset,
     dcat:theme wd:Q105525662,
         wd:Q135493162,
         wd:Q135493176,
+        wd:Q7991 .
+
+base:L1YTDU a dcat:Dataset,
+        dcat:Resource ;
+    rdfs:label "T-PRO Thesaurus der Provenienzbegriffe – ProvenienzWiki (GBV)"@de ;
+    dct:description "Provenienzbegriffe bezeichnen Merkmale von Spuren, die Vorbesitzer:innen (Personen und Institutionen) in und auf Büchern, Handschriften oder anderen Artefakten hinterlassen haben. Diese Merkmale kennzeichnen Besitz, Lesespuren oder Zensurabsichten. Der Thesaurus der Provenienzbegriffe dient zur Dokumentation und Recherche dieser Merkmale: (1) Die Alphabetische Liste enthält alle Begriffe, die für die Recherche von Provenienzmerkmalen eingesetzt werden können. Jeder Begriff ist definiert und in seinen Beziehungen zu den anderen Begriffen dargestellt. Die Deskriptoren sind die Begriffe, die bevorzugt für die Dokumentation der Provenienzmerkmale verwendet werden. Die Nicht-Deskriptoren dienen bei der Recherche oft als Sucheinstieg, sollen aber nicht für die Dokumentation verwendet werden. Daher wird von jedem Nicht-Deskriptor auf einen Deskriptor verwiesen. (2) Die Hierarchische Liste ordnet die Deskriptoren nach vier Aspekten, die bei der Beschreibung von Provenienzen berücksichtigt werden: Exemplartypen, rechtlichem Status, physischen Merkmalen und Zeitangaben. (3) Abkürzungsverzeichnis"@de,
+        "Provenance terms refer to characteristics of marks left by previous owners (individuals and institutions) in and on books, manuscripts, or other artifacts. These characteristics indicate ownership, signs of reading, or censorship. The Thesaurus of Provenance Terms is intended for the documentation and research of these characteristics: (1) The Alphabetical List contains all terms that can be used to search for provenance characteristics. Each term is defined and shown in relation to the other terms. The descriptors are the terms preferred for documenting provenance characteristics. The non-descriptors often serve as search entry points but should not be used for documentation. Therefore, each non-descriptor refers to a descriptor. (2) The hierarchical list organizes the descriptors according to four aspects considered in the description of provenances: specimen types, legal status, physical characteristics, and temporal information. (3) List of Abbreviations\""@en ;
+    dct:identifier "L1YTDU" ;
+    dct:isPartOf base: ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "T-PRO Thesaurus der Provenienzbegriffe – ProvenienzWiki (GBV)"@de ;
+    dct:type wd:Q1725664 ;
+    dcat:landingPage <https://provenienz.gbv.de/T-PRO_Thesaurus_der_Provenienzbegriffe#Alphabetische_Liste> ;
+    dcat:theme wd:Q105525662,
+        wd:Q135493162,
+        wd:Q135493175,
+        wd:Q135493176,
+        wd:Q135493179,
+        wd:Q135493181,
         wd:Q7991 .
 
 base:L2C65C a dcat:Dataset,
@@ -3062,8 +2821,8 @@ base:L5A6H9 a dcat:Dataset,
     dct:isPartOf base: ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dct:title "museum-digital"@de ;
-    dct:type wd:Q135493136,
-        term:X27Z0Q ;
+    dct:type wd:Q122900864,
+        wd:Q135493136 ;
     dcat:landingPage <https://www.museum-digital.de/> ;
     dcat:theme wd:Q105525662,
         wd:Q135493162,
@@ -3086,6 +2845,24 @@ base:LCP1O1 a dcat:Dataset,
     dcat:landingPage <https://enquete-online.de/recherche/> ;
     dcat:theme wd:Q135493179 .
 
+base:LEL4KZ a dcat:Dataset,
+        dcat:Resource ;
+    rdfs:label "LIDO Terminology"@de ;
+    dct:description "Die LIDO-Terminologie bezieht sich auf das im XML-Format verfügbare Metadatenaustauschformat LIDO (Lightweight Information Describing Objects), welches im Bereich des Kulturerbes sehr etabliert ist. Mit der LIDO-Terminologie wird die LIDO-Spezifikation ergänzt und die Interoperabilität von LIDO-Daten aus verschiedenen Sammlungen ermöglicht, in dem kontrollierte Vokabulare für bestimmte LIDO-Elemente und -Attribute angeboten werden. Jeder LIDO-Term besitzt einen Uniform Resource Identifier (URI), so wird ein Referenzierbarkeit ermöglicht. Er kann auch bevorzugte Bezeichnungen in anderen Sprachen, alternative Bezeichnungen, semantische Beziehungen zu anderen LIDO-Begriffen und einen Hinweis zum Geltungsbereich haben. Datenanbieter werden so bei der Anpassung oder Abbildung ihrer Datenstrukturen auf LIDO unterstützt und können LIDO-Daten für Dritte, z. B. Portale, leichter aufbereiten. Die Interoperabilität von LIDO-Daten wird gleichzeitg erhöht und Daten können sammlungsübergrefend abgefragt werden."@de,
+        "LIDO terminology refers to the LIDO (Lightweight Information Describing Objects) metadata exchange format, which is available in XML and is widely established in the cultural heritage sector. LIDO Terminology complements the LIDO specification and enables the interoperability of LIDO data from different collections by providing controlled vocabularies for specific LIDO elements and attributes. Each LIDO term has a Uniform Resource Identifier (URI), enabling referentiality. It may also include preferred terms in other languages, alternative terms, semantic relationships to other LIDO terms, and a note on its scope. This supports data providers in adapting or mapping their data structures to LIDO and makes it easier for them to prepare LIDO data for third parties, such as portals. At the same time, the interoperability of LIDO data is enhanced, and data can be queried across collections."@en ;
+    dct:identifier "LEL4KZ" ;
+    dct:isPartOf base: ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "LIDO Terminology"@de ;
+    dct:type wd:Q1725664 ;
+    dcat:landingPage <http://terminology-view.lido-schema.org/vocnet/?uriVocItem=http://terminology.lido-schema.org/&startNode=lido00409&lang=en&d=n> ;
+    dcat:theme wd:Q105525662,
+        wd:Q135493162,
+        wd:Q135493175,
+        wd:Q135493176,
+        wd:Q135493179,
+        wd:Q135493181 .
+
 base:LWBAS6 a dcat:Dataset,
         dcat:Resource ;
     rdfs:label "Arolsen Archives"@de ;
@@ -3098,6 +2875,22 @@ base:LWBAS6 a dcat:Dataset,
     dct:type wd:Q135493136 ;
     dcat:landingPage <https://arolsen-archives.org/suchen-erkunden/suche-online-archiv/> ;
     dcat:theme wd:Q135493175 .
+
+base:M5QXWC a dcat:Dataset,
+        dcat:Resource ;
+    rdfs:label "CERL Thesaurus"@de ;
+    dct:description "Die CERL Thesaurus-Datei enthält u.a. Personennamen und Firmennamen, wie sie in vor der Mitte des 19. Jahrhunderts gedrucktem Material vorkommen - einschließlich abweichender Schreibweisen, Formen in Latein und anderen Sprachen sowie fiktiver Namen. Normdaten, die von CERL-Mitgliedsbibliotheken und anderen Bibliotheken/Projekten, die sich auf die Geschichte des Buches konzentrieren, beigesteuert wurden, werden in einem einzigen System zusammengeführt und durchsuchbar gemacht."@de,
+        "The CERL Thesaurus file contains, among other things, personal and corporate names as they appear in material printed before the mid-19th century—including variant spellings, forms in Latin and other languages, and fictional names. Authority data contributed by CERL member libraries and other libraries/projects focused on the history of the book are consolidated into a single system and made searchable."@en ;
+    dct:identifier "M5QXWC" ;
+    dct:isPartOf base: ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "CERL Thesaurus"@de ;
+    dct:type wd:Q1725664 ;
+    dcat:landingPage <https://data.cerl.org/thesaurus/> ;
+    dcat:theme wd:Q135493175,
+        wd:Q135493176,
+        wd:Q135493179,
+        wd:Q135493181 .
 
 base:M5VK4G a dcat:Dataset,
         dcat:Resource ;
@@ -3125,6 +2918,25 @@ base:M6K4JV a dcat:Dataset,
     dct:type wd:Q135493136 ;
     dcat:landingPage <https://gotha.digital/projekte/projekte-detail/content/139/2?cHash=52fc4523274c6c68fcc3ce4a353dd76c> ;
     dcat:theme wd:Q135493176 .
+
+base:MGQD3K a dcat:Dataset,
+        dcat:Resource ;
+    rdfs:label "md:term (museum digital) - Vokabularbrowser"@de ;
+    dct:description "md:term ist der Zugang zu kontrollierten Begriffen bei museum-digital. Die Vokabulare sind gruppiert nach Sprache und Typ: Vokabulare werden in Deutsch und Ungarisch erarbeitet. In beiden Sprachen stehen Vokabulare für Akteure, Orte, Schlagworte und Zeiten zur verfügung. Darüber hinaus bietet md:term Zugang zu einigen externen Vokabularen. Die Informationen zu allen Begriffen stehen in JSON und SKOS zum Download bereit."@de,
+        "md:term provides access to controlled vocabularies on museum-digital. The vocabularies are grouped by language and type: vocabularies are developed in German and Hungarian. Vocabularies for people, places, keywords, and dates are available in both languages. In addition, md:term offers access to several external vocabularies. Information on all terms is available for download in JSON and SKOS formats."@en ;
+    dct:identifier "MGQD3K" ;
+    dct:isPartOf base: ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "md:term (museum digital) - Vokabularbrowser"@de ;
+    dct:type wd:Q1725664 ;
+    dcat:landingPage <https://term.museum-digital.de> ;
+    dcat:theme wd:Q105525662,
+        wd:Q135493162,
+        wd:Q135493175,
+        wd:Q135493176,
+        wd:Q135493179,
+        wd:Q135493181,
+        wd:Q7991 .
 
 base:MII4VK a dcat:Dataset,
         dcat:Resource ;
@@ -3400,6 +3212,24 @@ base:ONLV6W a dcat:Dataset,
     dcat:theme wd:Q135493162,
         wd:Q135493175 .
 
+base:PAL6KH a dcat:Dataset,
+        dcat:Resource ;
+    rdfs:label "Provenance Evidence Terms"@de ;
+    dct:description "Ein Thesaurus zur Katalogisierung seltener Bücher und Sondersammlungen."@de,
+        "A thesaurus for cataloging rare books and special collections."@en ;
+    dct:identifier "PAL6KH" ;
+    dct:isPartOf base: ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "Provenance Evidence Terms"@de ;
+    dct:type wd:Q1725664 ;
+    dcat:landingPage <https://rbms.info/vocabularies/provenance/alphabetical_list.htm> ;
+    dcat:theme wd:Q135493162,
+        wd:Q135493175,
+        wd:Q135493176,
+        wd:Q135493179,
+        wd:Q135493181,
+        wd:Q7991 .
+
 base:PCDLSD a dcat:Dataset,
         dcat:Resource ;
     rdfs:label "Weinmüller"@de ;
@@ -3414,6 +3244,22 @@ base:PCDLSD a dcat:Dataset,
     dcat:theme wd:Q135493162,
         wd:Q135493175 .
 
+base:PFP0QT a dcat:Dataset,
+        dcat:Resource ;
+    rdfs:label "DDB Provenienz: Ausgewähltes Vokabular"@de ;
+    dct:description "Entwickelt im Projekt \"Sammlungsgut aus kolonialen Kontexten\", dient das Vokabular dazu, den Objekterwerb in Unrechtskontexten digital zu dokumentieren. Kontexte beziehen sich sowohl auf den NS-Kontext, koloniale Kontexte sowie SBZ und DDR. Das Vokabular wird nicht als geschlossen gedacht, sondern steht für Erweiterungen offen. Die im Vokabular gelisteten Begriffe sind zudem Werte für \"Event Methode\", eines Elements von Lightweight Information Describing Objects (LIDO)."@de,
+        "Developed as part of the project \"Sammlungsgut aus kolonialen Kontexten\" (Collection Items from Colonial Contexts) this vocabulary is designed to digitally document the acquisition of objects in contexts of injustice. These contexts include the Nazi era, colonial contexts, as well as the Soviet Occupation Zone and the GDR. The vocabulary is not intended to be closed but is open to expansion. The terms listed in the vocabulary also serve as values for the “Event Method,” an element of Lightweight Information Describing Objects (LIDO)."@en ;
+    dct:identifier "PFP0QT" ;
+    dct:isPartOf base: ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "DDB Provenienz: Ausgewähltes Vokabular"@de ;
+    dct:type wd:Q1725664 ;
+    dcat:landingPage <https://xtree-public.digicult-verbund.de/vocnet/?uriVocItem=http://ddb.vocnet.org/provenance/&startNode=p0030&lang=de&d=n> ;
+    dcat:theme wd:Q135493175,
+        wd:Q135493176,
+        wd:Q135493179,
+        wd:Q135493181 .
+
 base:PHE6HT a dcat:Dataset,
         dcat:Resource ;
     rdfs:label "MAX – Museum Analytics"@de ;
@@ -3423,9 +3269,28 @@ base:PHE6HT a dcat:Dataset,
     dct:isPartOf base: ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dct:title "MAX – Museum Analytics"@de ;
-    dct:type wd:Q135493136,
-        term:XDHL7Q ;
+    dct:type wd:Q107894005,
+        wd:Q135493136 ;
     dcat:landingPage <https://www.max.gwi.uni-muenchen.de/> ;
+    dcat:theme wd:Q105525662,
+        wd:Q135493162,
+        wd:Q135493175,
+        wd:Q135493176,
+        wd:Q135493179,
+        wd:Q135493181,
+        wd:Q7991 .
+
+base:PI046O a dcat:Dataset,
+        dcat:Resource ;
+    rdfs:label "Linked Open Vocabularies (LOV)"@de ;
+    dct:description "Linked Open Vocabularies (LOV) ist eine Sammlung von Linked Open Data-Vokabularen, die online zur Nachnutzung angeboten werden. Die Vokabulare stammen aus verschiedenen Fachbereichen."@de,
+        "Linked Open Vocabularies (LOV) is a collection of Linked Open Data vocabularies made available online for reuse. The vocabularies come from various fields."@en ;
+    dct:identifier "PI046O" ;
+    dct:isPartOf base: ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "Linked Open Vocabularies (LOV)"@de ;
+    dct:type wd:Q1725664 ;
+    dcat:landingPage <https://lov.linkeddata.es/dataset/lov/> ;
     dcat:theme wd:Q105525662,
         wd:Q135493162,
         wd:Q135493175,
@@ -3807,6 +3672,43 @@ base:TGKUGW a dcat:Dataset,
         wd:Q135493162,
         wd:Q135493176 .
 
+base:TJZBER a dcat:Dataset,
+        dcat:Resource ;
+    rdfs:label "Nomisma"@de ;
+    dct:description "Nomisma.org ist ein internationales kollaboratives Projekt, das nach den Grundsätzen von Linked Open Data (LOD) stabile digitale Datensätze numismatischer Konzepte in Form von URIs definiert mit verlinkt und der Community zur Weiternutzung bereitstellt (CC-BY). Es wird laufend erweitert. In verschiedenen Arbeitsgruppen (Griechen, Römer, Roman Provincials, Eisenzeit, Mittelalter & Neuzeit Europa, Medaillen, Ikonografie und Hortfunde) werden Desiderate festgelegt und entsprechende Datensätze erstellt. nomisma-URIs dienen als Bausteine und Datenaustauschformate für zahlreiche typologische Portale und Katalogprojekte. Bei den Personendaten besteht kein provenienzgeschichtlicher Fokus, z.B. über Sammlende oder Vorbesitzende."@de,
+        "Nomisma.org is an international collaborative project that, in accordance with the principles of Linked Open Data (LOD), defines and links stable digital records of numismatic concepts in the form of URIs and makes them available to the community for further use (CC-BY). It is continuously being expanded. In various working groups (Greeks, Romans, Roman Provincials, Iron Age, Medieval & Modern Europe, Medals, Iconography, and Hoards), data requirements are defined and corresponding datasets are created. Nomisma URIs serve as building blocks and data exchange formats for numerous typological portals and catalog projects. For personal data, there is no focus on provenance history, e.g., regarding collectors or previous owners."@en ;
+    dct:identifier "TJZBER" ;
+    dct:isPartOf base: ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "Nomisma"@de ;
+    dct:type wd:Q107894005,
+        wd:Q135493107,
+        wd:Q1725664 ;
+    dcat:landingPage <https://nomisma.org/> ;
+    dcat:theme wd:Q135493175,
+        wd:Q135493176,
+        wd:Q135493179,
+        wd:Q135493181 .
+
+base:TMCK2I a dcat:Dataset,
+        dcat:Resource ;
+    rdfs:label "Proveana Glossar"@de ;
+    dct:description "Im Glossar der Datenbank Provena vom Deutschen Zentrum Kulturgutverluste sind Erklärungen zu Begriffen aus dem Bereich der Provenienzforschung und den vier Forschungskontexten von Proveana (NS, Koloniale Kontexte, SBZ/DDR, kreigsbedingt verlagertes Kulturgut) aufgeführt."@de,
+        "The glossary of the Provena database, maintained by the Deutsches Zentrum Kulturgutverluste, contains explanations of terms relating to provenance research and Provena’s four research contexts (Nazi era, colonial contexts, the Soviet Occupation Zone/GDR, and cultural property displaced as a result of the war)."@en ;
+    dct:identifier "TMCK2I" ;
+    dct:isPartOf base: ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "Proveana Glossar"@de ;
+    dct:type wd:Q1725664 ;
+    dcat:landingPage <https://www.proveana.de/de/glossar> ;
+    dcat:theme wd:Q105525662,
+        wd:Q135493162,
+        wd:Q135493175,
+        wd:Q135493176,
+        wd:Q135493179,
+        wd:Q135493181,
+        wd:Q7991 .
+
 base:TN94J0 a dcat:Dataset,
         dcat:Resource ;
     rdfs:label "WPI Sales Catalogues Database"@de ;
@@ -3835,6 +3737,45 @@ base:TSE4SG a dcat:Dataset,
     dct:title "Portal Wissenschaftliche Sammlungen"@de ;
     dct:type wd:Q135493136 ;
     dcat:landingPage <https://portal.wissenschaftliche-sammlungen.de> ;
+    dcat:theme wd:Q105525662,
+        wd:Q135493162,
+        wd:Q135493175,
+        wd:Q135493176,
+        wd:Q135493179,
+        wd:Q135493181,
+        wd:Q7991 .
+
+base:TT5D9V a dcat:Dataset,
+        dcat:Resource ;
+    rdfs:label "PROV-O: The PROV Ontology"@de ;
+    dct:description "Die PROV-Ontologie bietet eine Reihe von Klassen, Eigenschaften und Einschränkungen zur Darstellung und zum Austausch von Provenienzinformationen, die in verschiedenen Systemen und in unterschiedlichen Kontexten generiert werden. Neue Klassen und Eigenschaften zur Modellierung von Provenienzinformationen können für verschiedene Anwendungen und Domänen erstellt werden."@de,
+        "The PROV ontology provides a set of classes, properties, and constraints for representing and exchanging provenance information generated in various systems and contexts. New classes and properties for modeling provenance information can be created for different applications and domains."@en ;
+    dct:identifier "TT5D9V" ;
+    dct:isPartOf base: ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "PROV-O: The PROV Ontology"@de ;
+    dct:type wd:Q1172480,
+        wd:Q1725664 ;
+    dcat:landingPage <https://www.w3.org/TR/prov-o/> ;
+    dcat:theme wd:Q105525662,
+        wd:Q135493162,
+        wd:Q135493175,
+        wd:Q135493176,
+        wd:Q135493179,
+        wd:Q135493181,
+        wd:Q7991 .
+
+base:TVZUXD a dcat:Dataset,
+        dcat:Resource ;
+    rdfs:label "NFDI4Culture Ontology (CTO)"@de ;
+    dct:description "CTO ist ein domänenspezifische Ontologie, die im Rahmen der Task Area 5 der NFDI4Culture-Initiative entwickelt wurde."@de,
+        "CTO is a domain-specific ontology developed as part of Task Area 5 of the NFDI4Culture initiative."@en ;
+    dct:identifier "TVZUXD" ;
+    dct:isPartOf base: ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "NFDI4Culture Ontology (CTO)"@de ;
+    dct:type wd:Q1725664 ;
+    dcat:landingPage <https://nfdi.fiz-karlsruhe.de/4culture/> ;
     dcat:theme wd:Q105525662,
         wd:Q135493162,
         wd:Q135493175,
@@ -3943,6 +3884,18 @@ base:V0U46A a dcat:Dataset,
     dcat:theme wd:Q135493162,
         wd:Q135493176 .
 
+base:V0UTIW a dcat:Dataset,
+        dcat:Resource ;
+    rdfs:label "International Standard Name Identifier (ISNI)"@de ;
+    dct:description "ISNI ist die ISO-zertifizierte globale Standardnummer zur Identifizierung von Menschen, die an kreativen Werken mitwirken und an deren Verbreitung beteiligt sind, darunter Forschende, Erfinder:innen, Autor:innen, Künstler:innen, bildende Künstler:innen, darstellende Künstler:innen, Produzent:innen, Verleger:innen, Aggregator:innen und andere."@de,
+        "ISNI is the ISO certified global standard number for identifying the millions of contributors to creative works and those active in their distribution, including researchers, inventors, writers, artists, visual creators, performers, producers, publishers, aggregators, and more."@en ;
+    dct:identifier "V0UTIW" ;
+    dct:isPartOf base: ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "International Standard Name Identifier (ISNI)"@de ;
+    dct:type wd:Q1725664 ;
+    dcat:landingPage <https://isni.org> .
+
 base:V1NS2H a dcat:Dataset,
         dcat:Resource ;
     rdfs:label "Datenbank Oberfinanzpräsident Berlin-Brandenburg, Brandenburgisches Landeshauptarchiv"@de ;
@@ -4047,6 +4000,26 @@ base:VM7Z6E a dcat:Dataset,
         wd:Q135493179,
         wd:Q135493181 .
 
+base:VP1M97 a dcat:Dataset,
+        dcat:Resource ;
+    rdfs:label "Dublin Core: DCMI Metadata Terms"@de ;
+    dct:description "Unter den DCMI Metadata Terms werden die von der Dublin Core™ Metadata Initiative gepflegten und zusammengestellten Terme zur Nachnutzung angeboten. Hierbei handelt es sich um die fünfzehn Begriffe des originären Dublin Core™ Metadata Element Set (auch als „Dublin Core“ bekannt) sowie mehrere Dutzend Eigenschaften, Klassen, Datentypen und Vokabular-Kodierungsschemata zur Erweiterung von „Dublin Core“. Diese Begriffe können in Kombination mit Metadatenbegriffen aus anderen, kompatiblen Vokabularen als Anwendungsprofilen verwendet werden. Die DCMI-Metadatenbegriffe werden in RDF-Vokabularen für die Verwendung als Linked Open Data ausgedrückt. Die Teme werden jedoch auch als XML, JSON, UML angeboten oder können in relationalen Datenbanken verwendet werden."@de,
+        "The DCMI Metadata Terms provide terms maintained and compiled by the Dublin Core™ Metadata Initiative for reuse. These include the fifteen elements of the original Dublin Core™ Metadata Element Set (also known as “Dublin Core”), as well as several dozen properties, classes, data types, and vocabulary encoding schemes designed to extend “Dublin Core.” These terms can be used in combination with metadata terms from other compatible vocabularies as application profiles. The DCMI metadata terms are expressed in RDF vocabularies for use as Linked Open Data. However, the terms are also available in XML, JSON, and UML formats and can be used in relational databases."@en ;
+    dct:identifier "VP1M97" ;
+    dct:isPartOf base: ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "Dublin Core: DCMI Metadata Terms"@de ;
+    dct:type wd:Q1172480,
+        wd:Q1725664 ;
+    dcat:landingPage <https://www.dublincore.org/specifications/dublin-core/dcmi-terms/> ;
+    dcat:theme wd:Q105525662,
+        wd:Q135493162,
+        wd:Q135493175,
+        wd:Q135493176,
+        wd:Q135493179,
+        wd:Q135493181,
+        wd:Q7991 .
+
 base:VXNCN6 a dcat:Dataset,
         dcat:Resource ;
     rdfs:label "Koloniales Bildarchiv und Kolonialbibliothek an der Universitätsbibliothek Frankfurt am Main"@de ;
@@ -4135,6 +4108,43 @@ base:WZX1A6 a dcat:Dataset,
         wd:Q135493176,
         wd:Q7991 .
 
+base:XCE8I2 a dcat:Dataset,
+        dcat:Resource ;
+    rdfs:label "Mapping GND - T-PRO"@de ;
+    dct:description "Die Crosskonkordanz zwischen dem Thesaurus der Provenienzbegriffe (T-PRO) und den passenden Sachschlagwörtern der Gemeinsamen Normdatei (GND) entstand 2021/2022 in der AG Provenienzerschließung beim Standardisierungsausschuss, die eng mit der für den T-PRO verantwortlichen dbv-Kommission Provenienzforschung und Provenienzerschließung verbunden ist. Die Mappings wurden im Rahmen des GND-mul-Projekts der Deutschen Nationalbibliotek (DNB) 2021/22 in die GND integriert. Die redaktionelle Verantwortung obliegt dem/der Vorsitzenden der dbv-Kommission."@de,
+        "The cross-reference between the Thesaurus of Provenance Terms (T-PRO) and the corresponding subject headings in the Gemeinsame Normdatei (GND) was developed in 2021–2022 by the Provenance Cataloging Working Group of the Standardization Committee, which works closely with the dbv Commission for Provenance Research and Provenance Cataloging, the body responsible for the T-PRO. The mappings were integrated into the GND in 2021–2022 as part of the GND-mul project of the German National Library (DNB). Editorial responsibility lies with the chair of the dbv Commission."@en ;
+    dct:identifier "XCE8I2" ;
+    dct:isPartOf base: ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "Mapping GND - T-PRO"@de ;
+    dct:type wd:Q1725664 ;
+    dcat:landingPage <https://wiki.dnb.de/display/GND/Mapping+GND+-+T-PRO> ;
+    dcat:theme wd:Q105525662,
+        wd:Q135493162,
+        wd:Q135493175,
+        wd:Q135493176,
+        wd:Q135493179,
+        wd:Q135493181,
+        wd:Q7991 .
+
+base:XMJIF0 a dcat:Dataset,
+        dcat:Resource ;
+    rdfs:label "DE-BIAS - Detecting and Cur(at)Ing Harmful Language in Cultural Heritage Collections"@de ;
+    dct:description "Das Projekt DE-BIAS hat das Ziel, einen integrativeren und respektvolleren Ansatz für die Beschreibung digitaler Sammlungen und die Erzählung von Geschichte und Geschichten von Minderheiten zu fördern. DE-BIAS verfolgte einen Bottom-up-Ansatz und arbeitete mit marginalisierten Gemeinschaften zusammen, um die Vertretung und Beteiligung von Menschen zu verbessern, die das Gefühl haben, dass Museen und Archive nicht über sie sprechen oder, schlimmer noch, nicht für sie da sind. DE-BIAS konzentriert sich auf die Themen Migration und Kolonialgeschichte, Geschlecht und sexuelle Identität sowie ethnische und ethnisch-religiöse Identität und hat eine Reihe von Ressourcen entwickelt, darunter eine Reihe von Empfehlungen zur Darstellung von Vielfalt in Metadaten des kulturellen Erbes, eine wiederholbare Methodik für Institutionen des kulturellen Erbes zur Einbindung von Gemeinschaften, verschiedene Materialien zum Aufbau von Kapazitäten, die Sie selbst anwenden oder auf Ihren eigenen Kontext übertragen können, das DE-BIAS-Vokabular (mit Begriffen in fünf Sprachen), das beleidigende Sprache mit kontextuellen Informationen und Vorschlägen für geeignete Begriffe kombiniert, sowie das KI-gestützte DE-BIAS-Tool zur Verwendung."@de,
+        "The DE-BIAS project aims to promote a more inclusive and respectful approach to describing digital collections and telling the history and stories of minority groups. DE-BIAS took a bottom-up approach and collaborated with marginalized communities to improve the representation and participation of people who feel that museums and archives do not speak about them or, worse still, are not there for them. DE-BIAS focuses on the themes of migration and colonial history, gender and sexual identity, as well as ethnic and ethno-religious identity, and has developed a range of resources, including a set of recommendations for representing diversity in cultural heritage metadata, a replicable methodology for cultural heritage institutions to engage communities, various capacity-building materials that you can apply yourself or adapt to your own context, the DE-BIAS Vocabulary (with terms in five languages), which combines offensive language with contextual information and suggestions for appropriate terms, as well as the AI-powered DE-BIAS Tool for use."@en ;
+    dct:identifier "XMJIF0" ;
+    dct:isPartOf base: ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "DE-BIAS - Detecting and Cur(at)Ing Harmful Language in Cultural Heritage Collections"@de ;
+    dct:type wd:Q107894005,
+        wd:Q1725664,
+        wd:Q9465 ;
+    dcat:landingPage <https://pro.europeana.eu/project/de-bias> ;
+    dcat:theme wd:Q105525662,
+        wd:Q135493162,
+        wd:Q135493176,
+        wd:Q7991 .
+
 base:XNNJJX a dcat:Dataset,
         dcat:Resource ;
     rdfs:label "Records Relating to Membership in the Nationalsozialistische Deutsche Arbeiterpartei (NSDAP)"@de ;
@@ -4164,6 +4174,25 @@ base:XQBXUF a dcat:Dataset,
         wd:Q135493179,
         wd:Q135493181 .
 
+base:Y08BPD a dcat:Dataset,
+        dcat:Resource ;
+    rdfs:label "Museumsvokabular (Übersicht)"@de ;
+    dct:description "Hier erhalten Sie Vokabulare, die digital verfügbar sind und von ihren Verantwortlichen zur Nutzung frei bereitgestellt werden. Hier finden Sie weiter verbreitete Werkzeuge für Museen (Systematiken, Wortlisten, Thesauri, ..), die von Museumsbetreuungs-Einrichtungen erarbeitet oder empfohlen sind. Aber auch spezielle Wortlisten, für ganz bestimmte Sammlungsbereiche zugeschnitten. Die hier angebotenen Vokabulare sollen Ihnen helfen, Ihren eigenen, schon vergebenen Wortschatz für Museumsobjekte prüfen und verifizieren, Fehlendes nachschauen und ergänzen zu können. Und wenn Sie Bestände zu inventarisieren und zu verzeichnen haben, finden Sie hier (auf fachkundiger Basis entwickelte) Instrumente, die Sie in Ihre Arbeit nutzen können. Neben den hier digital vorliegenden Vokabularen (download) verweisen wir auch auf Vokabulare, die Sie an anderer Stelle finden (extern)."@de,
+        "Here you will find vocabularies that are available in digital form and have been made freely available for use by their creators. You will also find widely used tools for museums (classification systems, word lists, thesauri, etc.) that have been developed or recommended by museum support organizations. You’ll also find specialized word lists tailored to very specific collection areas. The vocabularies offered here are designed to help you review and verify your own existing terminology for museum objects, identify any gaps, and fill them in. And if you need to inventory and catalog your collections, you’ll find tools here (developed by experts) that you can use in your work. In addition to the vocabularies available here in digital form (download), we also refer you to vocabularies that can be found elsewhere (external)."@en ;
+    dct:identifier "Y08BPD" ;
+    dct:isPartOf base: ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "Museumsvokabular (Übersicht)"@de ;
+    dct:type wd:Q1725664 ;
+    dcat:landingPage <http://www.museumsvokabular.de> ;
+    dcat:theme wd:Q105525662,
+        wd:Q135493162,
+        wd:Q135493175,
+        wd:Q135493176,
+        wd:Q135493179,
+        wd:Q135493181,
+        wd:Q7991 .
+
 base:Y0KTH8 a dcat:Dataset,
         dcat:Resource ;
     rdfs:label "Handschriftenportal"@de ;
@@ -4192,7 +4221,7 @@ base:Y5GJXJ a dcat:Dataset,
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dct:title "GND-Explorer"@de ;
     dct:type wd:Q135493136,
-        term:XS9N8Q ;
+        wd:Q1725664 ;
     dcat:landingPage <https://explore.gnd.network> ;
     dcat:theme wd:Q105525662,
         wd:Q135493162,
@@ -4297,10 +4326,10 @@ base:ZWPMUH a dcat:Dataset,
         wd:Q135493176 .
 
 term:X5NJES a skos:Concept ;
-    dct:isReplacedBy term:X27Z0Q,
-        term:XDHL7Q,
-        term:XNPMP7,
-        term:XS9N8Q ;
+    dct:isReplacedBy wd:Q107894005,
+        wd:Q1172480,
+        wd:Q122900864,
+        wd:Q1725664 ;
     owl:deprecated true ;
     skos:prefLabel "Digitale Anwendungen"@de,
         "Digital Applications"@en .
@@ -4321,67 +4350,59 @@ term:X5NJES a skos:Concept ;
 <https://w3id.org/n4o-metadata/prov-matrix/scheme/type> a skos:ConceptScheme ;
     dct:title "Typen"@de,
         "Types"@en ;
-    skos:hasTopConcept wd:Q135493107,
+    skos:hasTopConcept wd:Q107894005,
+        wd:Q1172480,
+        wd:Q122900864,
+        wd:Q135493107,
         wd:Q135493136,
+        wd:Q1725664,
         wd:Q17637604,
-        term:X27Z0Q,
-        term:XDHL7Q,
-        term:XKD4LL,
-        term:XNPMP7,
-        term:XS9N8Q ;
+        wd:Q9465 ;
     skos:prefLabel "Typen"@de,
         "Types"@en .
 
-term:XNPMP7 a skos:Concept ;
+wd:Q1172480 a skos:Concept ;
     rdfs:label "Datenmodelle"@de,
         "Data Models"@en ;
     dct:identifier "datenmodelle" ;
-    rdfs:comment "Provisional term: no Wikidata item has been minted for this type yet. The URI will be replaced once one exists."@en ;
     skos:broadMatch term:X5NJES ;
     skos:definition "In dieser Kategorie sind Informationen zur Datenmodelierung zu finden, die zur Repräsentation der realen Welt in maschinenlesbarer Form beitragen. Dazu zählen Metadatenstandards, Metadatenschemas oder Datenmodelle."@de,
         "In dieser Kategorie sind Informationen zur Datenmodelierung zu finden, die zur Repräsentation der realen Welt in maschinenlesbarer Form beitragen. Dazu zählen Metadatenstandards, Metadatenschemas oder Datenmodelle."@en ;
     skos:inScheme <https://w3id.org/n4o-metadata/prov-matrix/scheme/type> ;
     skos:prefLabel "Datenmodelle"@de,
-        "Data Models"@en ;
-    adms:status "provisional" .
+        "Data Models"@en .
 
-term:X27Z0Q a skos:Concept ;
+wd:Q122900864 a skos:Concept ;
     rdfs:label "Datenmanagement-Systeme"@de,
         "Data Management Systems"@en ;
     dct:identifier "datenmanagement-systeme" ;
-    rdfs:comment "Provisional term: no Wikidata item has been minted for this type yet. The URI will be replaced once one exists."@en ;
     skos:broadMatch term:X5NJES ;
     skos:definition "In dieser Kategorie sind Forschungsumgebungen, relationale Datenbanken, Graph-Datenbanken zusammengefasst, die zur Verwaltung von Objektdaten benutzt werden können."@de,
         "This category covers research environments, relational databases and graph databases that can be used to manage object data."@en ;
     skos:inScheme <https://w3id.org/n4o-metadata/prov-matrix/scheme/type> ;
     skos:prefLabel "Datenmanagement-Systeme"@de,
-        "Data Management Systems"@en ;
-    adms:status "provisional" .
+        "Data Management Systems"@en .
 
-term:XKD4LL a skos:Concept ;
+wd:Q9465 a skos:Concept ;
     rdfs:label "Ethik"@de,
         "Ethics"@en ;
     dct:identifier "ethik" ;
-    rdfs:comment "Provisional term: no Wikidata item has been minted for this type yet. The URI will be replaced once one exists."@en ;
     skos:definition "Handreichungen, Empfehlungen, Workbooks, Leitfäden etc. für diskriminierungssensible Umgänge mit Objekten, historischen Quellen und Daten."@de,
         "Guidelines, recommendations, workbooks, handbooks, etc. for dealing with artefacts, historical sources and data in a way that is sensitive to issues of discrimination."@en ;
     skos:inScheme <https://w3id.org/n4o-metadata/prov-matrix/scheme/type> ;
     skos:prefLabel "Ethik"@de,
-        "Ethics"@en ;
-    adms:status "provisional" .
+        "Ethics"@en .
 
-term:XDHL7Q a skos:Concept ;
+wd:Q107894005 a skos:Concept ;
     rdfs:label "Tools"@de,
         "Tools"@en ;
     dct:identifier "tools" ;
-    rdfs:comment "Provisional term: no Wikidata item has been minted for this type yet. The URI will be replaced once one exists."@en ;
     skos:broadMatch term:X5NJES ;
     skos:definition "Chatbots, Apps/Software, Programme, die für Provenienzforschung und das Sammlungsmangement relevant sind bzw. benutzt werden können. Es handelt sich um technische Anwendungen, Angebote oder Lösungen, weshalb bei einer nicht eindeutigen Zuordnung zu einem spezifischen Entzugskontext alle Kontexte verknüpft/ausgewählt werden."@de,
         "Chatbots, apps/software and programmes that are relevant to or can be used for provenance research and collection management. As these are technical applications, services or solutions, all contexts are linked or selected where there is no clear association with a specific context of removal."@en ;
     skos:inScheme <https://w3id.org/n4o-metadata/prov-matrix/scheme/type> ;
     skos:prefLabel "Tools"@de,
-        "Tools"@en ;
-    adms:status "provisional" .
+        "Tools"@en .
 
 wd:Q135493107 a skos:Concept ;
     rdfs:label "Netzwerke und Services"@de,
@@ -4393,16 +4414,16 @@ wd:Q135493107 a skos:Concept ;
     skos:prefLabel "Netzwerke und Services"@de,
         "Networks and Services"@en .
 
-term:XS9N8Q a skos:Concept ;
+wd:Q1725664 a skos:Concept ;
     rdfs:label "Terminologien"@de,
         "Terminologies"@en ;
     dct:identifier "terminologien" ;
-    rdfs:comment "Provisional term: no Wikidata item has been minted for this type yet. The URI will be replaced once one exists."@en ;
     skos:broadMatch term:X5NJES ;
+    skos:definition "In dieser Kategorie sind kontrollierte Vokabulare, Thesauri, Normdaten, Ontologien und Klassifikationen zusammengefasst, die zur einheitlichen Beschreibung von Objekten und Provenienzen dienen."@de,
+        "This category encompasses controlled vocabularies, thesauri, authority data, ontologies, and classifications used for the standardized description of objects and provenances."@en ;
     skos:inScheme <https://w3id.org/n4o-metadata/prov-matrix/scheme/type> ;
     skos:prefLabel "Terminologien"@de,
-        "Terminologies"@en ;
-    adms:status "provisional" .
+        "Terminologies"@en .
 
 wd:Q17637604 a skos:Concept ;
     rdfs:label "Empfehlungen"@de,
@@ -4523,6 +4544,7 @@ base: a dcat:Catalog ;
         "Matrix: Tools and Services for Collections and Provenance Research"@en ;
     dcat:contactPoint <https://w3id.org/n4o-metadata/prov-matrix/agent/angela-berthold> ;
     dcat:dataset base:A0490U,
+        base:A0FPIT,
         base:A97Q6Z,
         base:AD44PD,
         base:ADER6R,
@@ -4544,18 +4566,24 @@ base: a dcat:Catalog ;
         base:D0SI4T,
         base:D2PC9B,
         base:D6NTL3,
+        base:DAOQKE,
+        base:DLCN7T,
         base:DLMWN1,
         base:DZRME1,
         base:E5W9BC,
         base:EA7BQO,
         base:EG6L98,
+        base:EL52VD,
+        base:EVHJ63,
         base:FBGGIF,
+        base:FBOY2E,
         base:FC693T,
         base:FSUN7X,
         base:FXUH5B,
         base:G0YTCB,
         base:G5R4TQ,
         base:GBU3JV,
+        base:GVN0JQ,
         base:H16E7O,
         base:H16M8D,
         base:H1OJVU,
@@ -4563,32 +4591,42 @@ base: a dcat:Catalog ;
         base:HO4BLV,
         base:HSZK1U,
         base:HU19AA,
+        base:HZUO1H,
+        base:I86PSN,
         base:IBUA1A,
         base:IBWGR6,
         base:IDP2JN,
         base:II9Z6B,
+        base:IJR6I0,
         base:ILBUPS,
         base:ILU941,
         base:IN65B8,
         base:IYR4HC,
         base:IZMSKQ,
+        base:JDSXZC,
         base:JREAD3,
         base:JS950W,
         base:K5ES6E,
         base:K5GAOS,
         base:K7SN51,
         base:KGIKGS,
+        base:KHXINC,
         base:KK8KZ5,
         base:KU5E0O,
         base:KU7V30,
         base:KUO3J7,
+        base:KUUBHA,
         base:KUV8ZV,
+        base:L1YTDU,
         base:L2C65C,
         base:L5A6H9,
         base:LCP1O1,
+        base:LEL4KZ,
         base:LWBAS6,
+        base:M5QXWC,
         base:M5VK4G,
         base:M6K4JV,
+        base:MGQD3K,
         base:MII4VK,
         base:MJ97V5,
         base:MUS2Z0,
@@ -4608,8 +4646,11 @@ base: a dcat:Catalog ;
         base:OBH3BB,
         base:OKIYL2,
         base:ONLV6W,
+        base:PAL6KH,
         base:PCDLSD,
+        base:PFP0QT,
         base:PHE6HT,
+        base:PI046O,
         base:PUBNZL,
         base:PV5JPY,
         base:QEU5OO,
@@ -4635,8 +4676,12 @@ base: a dcat:Catalog ;
         base:SVIYS2,
         base:TDO7V0,
         base:TGKUGW,
+        base:TJZBER,
+        base:TMCK2I,
         base:TN94J0,
         base:TSE4SG,
+        base:TT5D9V,
+        base:TVZUXD,
         base:UAD9QJ,
         base:UBD8SN,
         base:UILPLU,
@@ -4644,6 +4689,7 @@ base: a dcat:Catalog ;
         base:UNU1B6,
         base:URI36W,
         base:V0U46A,
+        base:V0UTIW,
         base:V1NS2H,
         base:V44ZEZ,
         base:V4YD0J,
@@ -4651,14 +4697,18 @@ base: a dcat:Catalog ;
         base:VG8H5R,
         base:VIAXCT,
         base:VM7Z6E,
+        base:VP1M97,
         base:VXNCN6,
         base:W2B8VJ,
         base:W30BHA,
         base:WPCMWV,
         base:WW0OJR,
         base:WZX1A6,
+        base:XCE8I2,
+        base:XMJIF0,
         base:XNNJJX,
         base:XQBXUF,
+        base:Y08BPD,
         base:Y0KTH8,
         base:Y5GJXJ,
         base:YL088V,
