@@ -149,9 +149,8 @@ MERMAID = """flowchart LR
   SRC["prov:Entity<br/>Tabelle"]
   V1["Zenodo DOI v1"]
 
-  CAT -->|dcat:resource| RES
-  CAT -->|dcat:dataset| RES
-  RES -->|dct:isPartOf| CAT
+  CAT -->|"dcat:resource<br/>(+ dcat:dataset)"| RES
+  RES -.->|dct:isPartOf| CAT
   RES -->|dct:type| TYP
   RES -->|dcat:theme| CTX
   TYP -->|skos:inScheme| STY

@@ -1,6 +1,6 @@
 # build_xlsx — the formatted workbook
 
-Started 2026-08-05 09:30:49 UTC
+Started 2026-08-05 09:36:49 UTC
 
 
 == Definitions =================================================
@@ -10,4 +10,4 @@ Started 2026-08-05 09:30:49 UTC
    wrote dist\xlsx\Matrix_Tools_Services_Provenienzforschung_v2.xlsx (275 entries, 3 sheets)
    PDF: in Excel öffnen und über „Exportieren -> PDF“ speichern; Seiteneinrichtung (A3 quer, Wiederholungszeile) ist gesetzt
 
-Finished 2026-08-05 09:30:50 UTC
+Finished 2026-08-05 09:36:50 UTC
