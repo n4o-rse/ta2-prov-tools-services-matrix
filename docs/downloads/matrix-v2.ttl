@@ -12,6 +12,15 @@
 @prefix wd: <http://www.wikidata.org/entity/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
+base:MSRCHE a dcat:Resource ;
+    dct:identifier "MSRCHE" ;
+    dct:isPartOf base: ;
+    dct:title "museum-digital"@de ;
+    rdfs:comment "Published in version 1 and withdrawn in version 2. The identifier is kept so the URI keeps resolving; the entry is no longer part of the current catalogue."@en ;
+    owl:deprecated true ;
+    adms:status "withdrawn" ;
+    dcat:landingPage <https://www.museum-digital.de> .
+
 base:QDSZAZ a dcat:Resource ;
     dct:identifier "QDSZAZ" ;
     dct:isPartOf base: ;
@@ -742,24 +751,6 @@ base:MIISVM a dcat:Resource ;
         wd:Q135493181,
         wd:Q7991 .
 
-base:MSRCHE a dcat:Resource ;
-    rdfs:label "museum-digital"@de ;
-    dct:description "museum-digital ist eine Plattform auf der Museen Informationen zu ihren Objekten veröffentlichen. Sie umfasst Objekte verschiedenster Art, die durch vielfache Verweise miteinander verknüpft werden, um Zusammenhänge zu veranschaulichen und das Auffinden zu erleichtern. Durch die Verwendung von Vokabularen werden zusätzliche Kontextinformationen zu Personen, Orten etc. eingebunden. museum-digital:musdb bietet eine Reihe von Funktionen, mit denen sich verschiedene Aspekte der Provenienzforschung abbilden lassen. Wichtig zu beachten ist dabei, welche Informationen konkret zu veröffentlichen sind und welche intern bleiben sollten. Um Provenienzen z.B. als strukturierte Ereignisse zu erfassen, können Ereignisse verwendet werden. Sollen Provenienzvermerke zu einzelnen Objekten in Sätzen statt als strukturierte Daten erfasst und gegebenenfalls veröffentlicht werden, bieten sich dafür die Felder \"Ausführliche Beschreibung\" und \"Objektgeschichte\" auf den Reitern \"Zusatz\" bzw. \"Verwaltung\" an."@de,
-        "museum-digital is a platform on which museums publish information about their objects. It encompasses a wide variety of objects, which are linked together through multiple references to illustrate connections and make them easier to find.Through the use of vocabularies, additional contextual information on people, places, etc. is integrated. museum-digital:musdb offers a range of functionalities that can be used to map various aspects of provenance research. It is important to consider which specific information should be published and which should remain internal. To record provenance, for example, as structured events, events can be used. If provenance information for individual objects are to be recorded in sentences rather than as structured data and published where appropriate, the fields ‘Ausführliche Beschreibung’ and ‘Objektgeschichte’ on the ‘Zusatz’ and ‘Verwaltung’ tabs are suitable for this purpose."@en ;
-    dct:identifier "MSRCHE" ;
-    dct:isPartOf base: ;
-    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dct:title "museum-digital"@de ;
-    dct:type wd:Q122900864 ;
-    dcat:landingPage <https://www.museum-digital.de> ;
-    dcat:theme wd:Q105525662,
-        wd:Q135493162,
-        wd:Q135493175,
-        wd:Q135493176,
-        wd:Q135493179,
-        wd:Q135493181,
-        wd:Q7991 .
-
 base:MXLMB9 a dcat:Resource ;
     rdfs:label "The AAM Guide to Provenance Research (2001)"@de ;
     dct:description "Dieser Leitfaden ist ein Hilfsmittel für die Rückverfolgung der Eigentumsgeschichte von Kunstwerken. Er konzentriert sich auf Kulturgüter, die während des Zweiten Weltkriegs von den Nazis und anderen geraubt wurden, und ist in drei Teile gegliedert: Grundlegende Provenienzforschung und Prinzipien, Provenienzforschung aus der Zeit des Holocaust und Anhänge mit Bibliografien von Sammlungen, Händlerarchiven und „Red Flag“-Namen, die vom Office of Strategic Services zusammengestellt wurden. Enthält einen Index und Reproduktionen von Kunstwerken und relevanten Dokumenten. Zitiervorschlag: Yeide, N. H., Akinsha, Konstantin., & Walsh, A. L. (2003). The AAM Guide to Provenance Research (American Association of Museums., Hrsg.)."@de,
@@ -1405,7 +1396,7 @@ base:WC3QKD a dcat:Resource ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dct:title "Museumsverband Brandenburg e. V."@de ;
     dct:type wd:Q135493107 ;
-    dcat:landingPage <https://www.museen-brandenburg.de/themen/provenienzforschung/handreichung-kulturgutentzug-sbz-ddr> ;
+    dcat:landingPage <https://www.museen-brandenburg.de/themen/provenienzforschung/> ;
     dcat:theme wd:Q105525662,
         wd:Q135493162,
         wd:Q135493175,
@@ -2815,8 +2806,8 @@ base:L2C65C a dcat:Dataset,
 base:L5A6H9 a dcat:Dataset,
         dcat:Resource ;
     rdfs:label "museum-digital"@de ;
-    dct:description "museum-digital ist eine Initiative, eine Software-Suite und eine Platform. Im Januar 2009 kamen im Bitterfelder Kreismuseum Mitarbeiter und Mitarbeiterinnen von Museen aus Sachsen-Anhalt zusammen und beschlossen den Weg ins Netz zu wagen. Das war die Geburtsstunde von museum-digital. Die Plattform bietet Museen die Möglichkeit, Informationen zu ihren Objekten zu veröffentlichen. Sie umfasst Objekte verschiedenster Art, die durch vielfache Verweise miteinander verknüpft werden, um Zusammenhänge zu veranschaulichen und das Auffinden zu erleichtern."@de,
-        "museum-digital is an initiative, a software suite and a platform. In January 2009, staff from museums across Saxony-Anhalt gathered at the Bitterfeld \"Kreismuseum\" and decided to take the plunge into the digital world. That marked the birth of museum-digital. The platform offers museums the opportunity to publish information about their objects. It encompasses a wide variety of objects, which are linked together through multiple references to illustrate connections and make them easier to find."@en ;
+    dct:description "museum-digital ist eine Plattform auf der Museen Informationen zu ihren Objekten veröffentlichen. Sie umfasst Objekte verschiedenster Art, die durch vielfache Verweise miteinander verknüpft werden, um Zusammenhänge zu veranschaulichen und das Auffinden zu erleichtern. Durch die Verwendung von Vokabularen werden zusätzliche Kontextinformationen zu Personen, Orten etc. eingebunden. museum-digital:musdb bietet eine Reihe von Funktionen, mit denen sich verschiedene Aspekte der Provenienzforschung abbilden lassen. Wichtig zu beachten ist dabei, welche Informationen konkret zu veröffentlichen sind und welche intern bleiben sollten. Um Provenienzen z.B. als strukturierte Ereignisse zu erfassen, können Ereignisse verwendet werden. Sollen Provenienzvermerke zu einzelnen Objekten in Sätzen statt als strukturierte Daten erfasst und gegebenenfalls veröffentlicht werden, bieten sich dafür die Felder \"Ausführliche Beschreibung\" und \"Objektgeschichte\" auf den Reitern \"Zusatz\" bzw. \"Verwaltung\" an."@de,
+        "museum-digital is a platform on which museums publish information about their objects. It encompasses a wide variety of objects, which are linked together through multiple references to illustrate connections and make them easier to find.Through the use of vocabularies, additional contextual information on people, places, etc. is integrated. museum-digital:musdb offers a range of functionalities that can be used to map various aspects of provenance research. It is important to consider which specific information should be published and which should remain internal. To record provenance, for example, as structured events, events can be used. If provenance information for individual objects are to be recorded in sentences rather than as structured data and published where appropriate, the fields ‘Ausführliche Beschreibung’ and ‘Objektgeschichte’ on the ‘Zusatz’ and ‘Verwaltung’ tabs are suitable for this purpose."@en ;
     dct:identifier "L5A6H9" ;
     dct:isPartOf base: ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
@@ -3604,6 +3595,7 @@ base:SRM7R8 a dcat:Dataset,
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dct:title "Biodiversity Heritage Library"@de ;
     dct:type wd:Q135493136 ;
+    dcat:landingPage <https://www.biodiversitylibrary.org> ;
     dcat:theme wd:Q135493176,
         wd:Q7991 .
 
@@ -4855,7 +4847,6 @@ base: a dcat:Catalog ;
         base:MII4VK,
         base:MIISVM,
         base:MJ97V5,
-        base:MSRCHE,
         base:MUS2Z0,
         base:MXH83G,
         base:MXLMB9,

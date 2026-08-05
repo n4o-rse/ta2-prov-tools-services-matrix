@@ -84,7 +84,7 @@ weiterhin die erste Spalte; `columns.json` nennt sie unter `id_column`.
 
 ## Umfang
 
-- 276 Einträge
+- 275 Einträge
 - 20 Spalten (5 Textspalten, 8 Typen, 7 Kontexte)
 - Markierung der Facetten weiterhin mit kleinem `x`
 

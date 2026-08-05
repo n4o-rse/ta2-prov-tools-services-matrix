@@ -1,7 +1,7 @@
 {
-  "sha256": "3e7fd6724452c7669a0208ac41f70226a14ace6ceaeae36d5000cb91c0df3b29",
+  "sha256": "813133537250471e9478a8aeecba9da6beec4e3fb059f205da8d4e7707d397e2",
   "sheet": "Matrix V2",
-  "rows": 276,
+  "rows": 275,
   "headers": [
     "ID",
     "Bezeichnung",
@@ -24,5 +24,5 @@
     "Secret / Sacred Objects",
     "Naturkunde / Naturwissenschaft"
   ],
-  "settled_ids": 276
+  "pending_ids": 0
 }

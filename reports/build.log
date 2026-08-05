@@ -1,23 +1,23 @@
 # build_data — workbook to CSV/JSON
 
-Started 2026-08-05 08:56:16 UTC
+Started 2026-08-05 09:16:52 UTC
 
 
 == Source workbook =============================================
    file    data\raw\Matrix_Slg_V2.xlsx
    sheets  Metadata, Definitionen, Matrix V2
-   matrix  'Matrix V2': 276 rows, 20 columns
+   matrix  'Matrix V2': 275 rows, 20 columns
 
 == Column model ================================================
    all 20 columns matched columns.yaml
 
 == Rows ========================================================
-   276 data rows read
+   275 data rows read
    FIX   [normalised] 103 cell(s) in description_de had leading/trailing whitespace or embedded line breaks removed on read
    FIX   [normalised] 95 cell(s) in description_en had leading/trailing whitespace or embedded line breaks removed on read
    FIX   [normalised] 20 cell(s) in label had leading/trailing whitespace or embedded line breaks removed on read
    FIX   [normalised] 26 cell(s) in url had leading/trailing whitespace or embedded line breaks removed on read
-   FIX   [mark-case] 35 facet cell(s) marked with an upper-case 'X' read as 'x'
+   FIX   [mark-case] 34 facet cell(s) marked with an upper-case 'X' read as 'x'
 
 == Definitions =================================================
    15 of 15 terms have a definition
@@ -26,19 +26,19 @@ Started 2026-08-05 08:56:16 UTC
    36 mapping(s) compared, 0 mismatch(es)
 
 == Identifiers =================================================
-   276 of 276 rows arrived with a pool ID
-   registry: 276 active, 1 deprecated
+   275 of 275 rows arrived with a pool ID
+   WARN  [retired-id] MSRCHE (museum-digital) is no longer in the workbook — marked deprecated, the URI stays resolvable
+   registry: 275 active, 2 deprecated
 
 == Change check against the previous export ====================
-   workbook is byte-identical to the previous run
+   workbook has changed since the previous run:
+   rows 276 -> 275 (-1)
+   column set unchanged; only cell values differ
 
 == Content checks ==============================================
-   WARN  [url-space] SRM7R8: URL contains a space: https://www. biodiversitylibrary.org/
-   WARN  [url-scheme] MZ5VWG: URL does not start with http(s): ?
+   WARN  [no-url] MZ5VWG (DocQuest) has no URL
    WARN  [no-context] V0UTIW (International Standard Name Identifier () has no context
    WARN  [no-context] O601JD (Wissenschaftliche Kommunikationsinfrastr) has no context
-   WARN  [duplicate-url] WC3QKD, W3PG9C share the same url: https://www.museen-brandenburg.de/themen/provenienzforschung
-   WARN  [duplicate-label] L5A6H9, MSRCHE share the same label: museum-digital
    distribution by type:
      netzwerke-services           33
      recherche-ressourcen        146
@@ -46,29 +46,29 @@ Started 2026-08-05 08:56:16 UTC
      terminologien                33
      datenmodelle                  7
      tools                        14
-     datenmanagement-systeme       9
+     datenmanagement-systeme       8
      ethik                        13
    distribution by context:
-     koloniale-kontexte          173
-     ns-entzug                   183
-     sbz-ddr                     116
-     kriegsbedingt-verlagert     132
-     human-remains               109
-     secret-sacred               155
-     naturkunde                  101
+     koloniale-kontexte          172
+     ns-entzug                   182
+     sbz-ddr                     115
+     kriegsbedingt-verlagert     131
+     human-remains               108
+     secret-sacred               154
+     naturkunde                  100
 
 == Outputs =====================================================
-   wrote dist\matrix-v2.csv (276 rows, 20 columns)
+   wrote dist\matrix-v2.csv (275 rows, 20 columns)
    wrote dist\matrix-v2.json
    wrote data\id_registry.csv
 
 == Diff against v1 =============================================
-   kept 223, added 53, removed 1
+   kept 223, added 52, removed 1
    wrote reports\diff_v1_v2.md
 
 == Summary =====================================================
-   276 entries, 0 error(s), 6 warning(s), 5 fix(es)
-   wrote reports\id_column.csv (276 IDs, rows 2-277)
+   275 entries, 0 error(s), 4 warning(s), 5 fix(es)
+   wrote reports\id_column.csv (275 IDs, rows 2-276)
    wrote reports\spreadsheet_todo.md
 
-Finished 2026-08-05 08:56:17 UTC
+Finished 2026-08-05 09:16:53 UTC

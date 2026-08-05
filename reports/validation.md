@@ -1,9 +1,9 @@
 # Validation report
 
-276 entries read from `data\raw\Matrix_Slg_V2.xlsx`.
+275 entries read from `data\raw\Matrix_Slg_V2.xlsx`.
 
 - errors: **0**
-- warnings: 6
+- warnings: 4
 - normalisation findings: 5 (each covers several cells — see the log)
 
 ## Findings by code
@@ -12,11 +12,9 @@
 |---|---|---|
 | FIX | mark-case | 1 |
 | FIX | normalised | 4 |
-| WARN | duplicate-label | 1 |
-| WARN | duplicate-url | 1 |
 | WARN | no-context | 2 |
-| WARN | url-scheme | 1 |
-| WARN | url-space | 1 |
+| WARN | no-url | 1 |
+| WARN | retired-id | 1 |
 
 Every individual finding is in `reports/build.log`; what needs
 fixing in the spreadsheet is in `reports/spreadsheet_todo.md`.

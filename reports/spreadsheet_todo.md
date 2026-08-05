@@ -6,18 +6,12 @@ Redaktion. Nichts davon blockiert den Build.
 
 ## Inhaltliche Lücken
 
-- `SRM7R8` — **Biodiversity Heritage Library** hat ein Leerzeichen mitten in der URL (`https://www. biodiversitylibrary.org/`, Zeile 229). Die Zeile wird ohne Link veröffentlicht, bis das korrigiert ist.
-- `MZ5VWG` — **DocQuest** hat keine gültige URL (Zelle enthält `?`, Zeile 239).
+- `MZ5VWG` — **DocQuest** hat keine URL (Zeile 239). Der Eintrag wird ohne Link veröffentlicht.
 - `V0UTIW` — **International Standard Name Identifier (ISNI)** hat keinen Kontext markiert (Zeile 261).
 - `O601JD` — **Wissenschaftliche Kommunikationsinfrastruktur (WissKI)** hat keinen Kontext markiert (Zeile 266).
-
-## Mögliche Dubletten
-
-- Gleiche URL bei WC3QKD, W3PG9C (Zeilen 83, 132): https://www.museen-brandenburg.de/themen/provenienzforschung/handreichung-kultur
-- Gleiche Bezeichnung bei L5A6H9, MSRCHE (Zeilen 67, 267): museum-digital
 
 ## Datenpflege
 
 - 26 URL-Zellen haben führende oder folgende Leerzeichen. Die Pipeline entfernt sie, sauberer wäre es im Sheet (Details in `reports/build.log`).
-- 35 Markierungen sind ein großes **X** statt **x**. Wird toleriert, aber uneinheitlich.
+- 34 Markierungen sind ein großes **X** statt **x**. Wird toleriert, aber uneinheitlich.
 

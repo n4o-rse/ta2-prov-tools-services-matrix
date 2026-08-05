@@ -1,21 +1,21 @@
 # build_rdf — CSV to Turtle
 
-Started 2026-08-05 08:56:17 UTC
+Started 2026-08-05 09:16:53 UTC
 
 
 == Graph =======================================================
 
 == Definitions =================================================
    15 of 15 terms have a definition
-   276 entries, 15 vocabulary terms, 1 withdrawn entr(y|ies)
-   4681 triples
+   275 entries, 15 vocabulary terms, 2 withdrawn entr(y|ies)
+   4672 triples
 
 == Validation ==================================================
-   WARN  [shacl] 2 violation(s)
+   SHACL: conforms (shapes.ttl)
+   WARN  [shacl-warning] 1 accepted gap(s) — reported, not blocking
      base:MZ5VWG — Every current entry needs a landing page.
-     base:SRM7R8 — Every current entry needs a landing page.
 
 == Output ======================================================
    wrote dist\matrix-v2.ttl
 
-Finished 2026-08-05 08:56:18 UTC
+Finished 2026-08-05 09:16:54 UTC

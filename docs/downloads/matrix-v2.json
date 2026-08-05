@@ -3,7 +3,7 @@
     "version": 2,
     "generated_by": "py/build_data.py",
     "namespace": "https://w3id.org/n4o-metadata/prov-matrix/",
-    "entries": 276
+    "entries": 275
   },
   "vocabulary": {
     "types": [
@@ -4173,8 +4173,8 @@
       "uri": "https://w3id.org/n4o-metadata/prov-matrix/L5A6H9",
       "label": "museum-digital",
       "description": {
-        "de": "museum-digital ist eine Initiative, eine Software-Suite und eine Platform. Im Januar 2009 kamen im Bitterfelder Kreismuseum Mitarbeiter und Mitarbeiterinnen von Museen aus Sachsen-Anhalt zusammen und beschlossen den Weg ins Netz zu wagen. Das war die Geburtsstunde von museum-digital. Die Plattform bietet Museen die Möglichkeit, Informationen zu ihren Objekten zu veröffentlichen. Sie umfasst Objekte verschiedenster Art, die durch vielfache Verweise miteinander verknüpft werden, um Zusammenhänge zu veranschaulichen und das Auffinden zu erleichtern.",
-        "en": "museum-digital is an initiative, a software suite and a platform. In January 2009, staff from museums across Saxony-Anhalt gathered at the Bitterfeld \"Kreismuseum\" and decided to take the plunge into the digital world. That marked the birth of museum-digital. The platform offers museums the opportunity to publish information about their objects. It encompasses a wide variety of objects, which are linked together through multiple references to illustrate connections and make them easier to find."
+        "de": "museum-digital ist eine Plattform auf der Museen Informationen zu ihren Objekten veröffentlichen. Sie umfasst Objekte verschiedenster Art, die durch vielfache Verweise miteinander verknüpft werden, um Zusammenhänge zu veranschaulichen und das Auffinden zu erleichtern. Durch die Verwendung von Vokabularen werden zusätzliche Kontextinformationen zu Personen, Orten etc. eingebunden. museum-digital:musdb bietet eine Reihe von Funktionen, mit denen sich verschiedene Aspekte der Provenienzforschung abbilden lassen. Wichtig zu beachten ist dabei, welche Informationen konkret zu veröffentlichen sind und welche intern bleiben sollten. Um Provenienzen z.B. als strukturierte Ereignisse zu erfassen, können Ereignisse verwendet werden. Sollen Provenienzvermerke zu einzelnen Objekten in Sätzen statt als strukturierte Daten erfasst und gegebenenfalls veröffentlicht werden, bieten sich dafür die Felder \"Ausführliche Beschreibung\" und \"Objektgeschichte\" auf den Reitern \"Zusatz\" bzw. \"Verwaltung\" an.",
+        "en": "museum-digital is a platform on which museums publish information about their objects. It encompasses a wide variety of objects, which are linked together through multiple references to illustrate connections and make them easier to find.Through the use of vocabularies, additional contextual information on people, places, etc. is integrated. museum-digital:musdb offers a range of functionalities that can be used to map various aspects of provenance research. It is important to consider which specific information should be published and which should remain internal. To record provenance, for example, as structured events, events can be used. If provenance information for individual objects are to be recorded in sentences rather than as structured data and published where appropriate, the fields ‘Ausführliche Beschreibung’ and ‘Objektgeschichte’ on the ‘Zusatz’ and ‘Verwaltung’ tabs are suitable for this purpose."
       },
       "url": "https://www.museum-digital.de/",
       "types": [
@@ -5300,7 +5300,7 @@
         "de": "Der Museumsverband des Landes Brandenburg e. V. ist ein privatrechtlicher Zusammenschluss von institutionellen und persönlichen Mitgliedern aus Museen und musealen Einrichtungen im Land Brandenburg. Der Verband gibt einen Rundbrief und die Zeitschrift „Museumsblätter“ heraus, berät in Hinsicht auf die musealen Kernaufgaben und bietet Weiterbildungsveranstaltungen an. Im Bereich Provenienzforschung sind Projekte mit NS, SBZ/DDR und kolonialen Kontexten gelistet. Hervorzuheben ist außerdem das Erstcheck-Format, das 2012 zusammen mit der damaligen Arbeitsstelle für Provenienzforschung entwickelt wurde, und zu dem es seit 2024 eine Handreichung gibt. Ebenso ist zu betonen, dass in demselben Jahr eine Handreichung für Museen zu Kulturgutentzug in der Sowjetischen Besatzungszone und der DDR herausgegeben wurde.",
         "en": "The Brandenburg Museum Association (Museumsverband des Landes Brandenburg e. V.) is an association of institutional and individual members from museums and museum in the state of Brandenburg. The association publishes a newsletter and the journal ‘Museumsblätter’, provides advice on core museum tasks and offers further training events. In the field of provenance research, projects relating to the Nazi era, the Soviet Occupation Zone/GDR and colonial contexts are listed. Also worth highlighting is the ‘Erstcheck’ format, which was developed in 2012 in collaboration with the then Arbeitsstelle für Provenienzforschung, and for which a guide has been available since 2024. It should also be noted that a guide for museums on the removal of cultural property in the Soviet Occupation Zone and the GDR was published in the same year."
       },
-      "url": "https://www.museen-brandenburg.de/themen/provenienzforschung/handreichung-kulturgutentzug-sbz-ddr",
+      "url": "https://www.museen-brandenburg.de/themen/provenienzforschung/",
       "types": [
         {
           "slug": "netzwerke-services",
@@ -12870,7 +12870,7 @@
         "de": "Die Biodiversity Heritage Library bietet in Zusammenarbeit mit einer globalen Biodiversitätsgemeinschaft Literatur zum Thema Biodiversität frei zugänlich an.",
         "en": "The Biodiversity Heritage Library, in collaboration with a global biodiversity community, provides free access to literature on biodiversity."
       },
-      "url": "https://www. biodiversitylibrary.org/",
+      "url": "https://www.biodiversitylibrary.org",
       "types": [
         {
           "slug": "recherche-ressourcen",
@@ -13307,7 +13307,7 @@
         "de": "DocQuest ist ein digitales Tool der Koordinationsstelle für Provenienzforschung NRW (KPF.NRW), das Archivrecherchen für die Provenienzforschung grundlegend verbessert. Ausgewählte digitalisierte Archivbestände wurden mittels KI-gestützter Sprachmodelle erschlossen. Die Archivalien lassen sich auf Einzelblatt-Ebene durchsuchen. Die Datenbasis umfasst relevante Bestände aus Bundes-, Landes- und ersten Kommunalarchiven – darunter Bundesarchivakten der Treuhandverwaltung für Kulturgut (B 323), des Amtes für Äußere Restitutionen und des Propagandaministeriums sowie kommunale Überlieferungen wie die Angebots- und Ankaufsakten der Städtischen Kunstsammlungen Düsseldorf aus der NS-Zeit. Der Bestand wird kontinuierlich erweitert.",
         "en": "DocQuest is a digital tool developed by the Coordination Office for Provenance Research in North Rhine-Westphalia (KPF.NRW) that significantly improves archival research for provenance studies. Selected digitized archival collections have been indexed using AI-powered language models. The archival records can be searched at the individual-page level. The database includes relevant collections from federal, state, and select municipal archives—including federal archive files from the Trust Administration for Cultural Property (B 323), the Office for External Restitution, and the Ministry of Propaganda, as well as municipal records such as the offer and purchase files of the Düsseldorf Municipal Art Collections from the Nazi era. The collection is continuously being expanded."
       },
-      "url": "?",
+      "url": "",
       "types": [
         {
           "slug": "recherche-ressourcen",
@@ -14813,92 +14813,6 @@
         }
       ],
       "contexts": []
-    },
-    {
-      "id": "MSRCHE",
-      "uri": "https://w3id.org/n4o-metadata/prov-matrix/MSRCHE",
-      "label": "museum-digital",
-      "description": {
-        "de": "museum-digital ist eine Plattform auf der Museen Informationen zu ihren Objekten veröffentlichen. Sie umfasst Objekte verschiedenster Art, die durch vielfache Verweise miteinander verknüpft werden, um Zusammenhänge zu veranschaulichen und das Auffinden zu erleichtern. Durch die Verwendung von Vokabularen werden zusätzliche Kontextinformationen zu Personen, Orten etc. eingebunden. museum-digital:musdb bietet eine Reihe von Funktionen, mit denen sich verschiedene Aspekte der Provenienzforschung abbilden lassen. Wichtig zu beachten ist dabei, welche Informationen konkret zu veröffentlichen sind und welche intern bleiben sollten. Um Provenienzen z.B. als strukturierte Ereignisse zu erfassen, können Ereignisse verwendet werden. Sollen Provenienzvermerke zu einzelnen Objekten in Sätzen statt als strukturierte Daten erfasst und gegebenenfalls veröffentlicht werden, bieten sich dafür die Felder \"Ausführliche Beschreibung\" und \"Objektgeschichte\" auf den Reitern \"Zusatz\" bzw. \"Verwaltung\" an.",
-        "en": "museum-digital is a platform on which museums publish information about their objects. It encompasses a wide variety of objects, which are linked together through multiple references to illustrate connections and make them easier to find.Through the use of vocabularies, additional contextual information on people, places, etc. is integrated. museum-digital:musdb offers a range of functionalities that can be used to map various aspects of provenance research. It is important to consider which specific information should be published and which should remain internal. To record provenance, for example, as structured events, events can be used. If provenance information for individual objects are to be recorded in sentences rather than as structured data and published where appropriate, the fields ‘Ausführliche Beschreibung’ and ‘Objektgeschichte’ on the ‘Zusatz’ and ‘Verwaltung’ tabs are suitable for this purpose."
-      },
-      "url": "https://www.museum-digital.de",
-      "types": [
-        {
-          "slug": "datenmanagement-systeme",
-          "label": {
-            "de": "Datenmanagement-Systeme",
-            "en": "Data Management Systems"
-          },
-          "uri": "http://www.wikidata.org/entity/Q122900864",
-          "provisional": false
-        }
-      ],
-      "contexts": [
-        {
-          "slug": "koloniale-kontexte",
-          "label": {
-            "de": "Kultur- und Sammlungsgut aus kolonialen Kontexten",
-            "en": "Cultural goods and collections from colonial contexts"
-          },
-          "uri": "http://www.wikidata.org/entity/Q135493176",
-          "provisional": false
-        },
-        {
-          "slug": "ns-entzug",
-          "label": {
-            "de": "NS-verfolgungsbedingt entzogenes Kulturgut",
-            "en": "Cultural goods confiscated as a result of Nazi persecution"
-          },
-          "uri": "http://www.wikidata.org/entity/Q135493175",
-          "provisional": false
-        },
-        {
-          "slug": "sbz-ddr",
-          "label": {
-            "de": "Kulturgutentziehungen in SBZ und DDR",
-            "en": "Confiscation of cultural goods in the Soviet Occupation Zone and the GDR"
-          },
-          "uri": "http://www.wikidata.org/entity/Q135493179",
-          "provisional": false
-        },
-        {
-          "slug": "kriegsbedingt-verlagert",
-          "label": {
-            "de": "Kriegsbedingt verlagertes Kulturgut",
-            "en": "Cultural goods displaced as a result of war"
-          },
-          "uri": "http://www.wikidata.org/entity/Q135493181",
-          "provisional": false
-        },
-        {
-          "slug": "human-remains",
-          "label": {
-            "de": "Human Remains",
-            "en": "Human Remains"
-          },
-          "uri": "http://www.wikidata.org/entity/Q105525662",
-          "provisional": false
-        },
-        {
-          "slug": "secret-sacred",
-          "label": {
-            "de": "Secret / Sacred Objects",
-            "en": "Secret / Sacred Objects"
-          },
-          "uri": "http://www.wikidata.org/entity/Q135493162",
-          "provisional": false
-        },
-        {
-          "slug": "naturkunde",
-          "label": {
-            "de": "Naturkunde / Naturwissenschaft",
-            "en": "Natural History / Natural Sciences"
-          },
-          "uri": "http://www.wikidata.org/entity/Q7991",
-          "provisional": false
-        }
-      ]
     },
     {
       "id": "B07WEJ",

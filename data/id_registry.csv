@@ -80,7 +80,7 @@ TVQEUV,77,b56964314d4b28626c35851be94d232be7ef3661b32a70db78674e07c9703bf4,6679c
 TZSXCJ,78,b99612709b5d5fe27a9df0bc2087344a579b63b2f46437a368756efb9c10c160,75ddd1f28081aece,Koordinierungsstelle für Provenienzforschung Nordrhein-Westfalen,https://www.kpf.nrw/,v1,active,
 PPIVKC,79,fb445c06f1bb4fbdc8851d48a62745426e51f3ddf4cb03a68dc6f7b511ba6c17,b45f09f6950dbe53,Deutscher Bibliotheksverbund - AG Provenienzforschung und Provenienzerschließung,https://www.bibliotheksverband.de/provenienzforschung-und-provenienzerschliessung,v1,active,
 SNYQCB,80,ad945c56372143a0af1645c69a71cdd8c56259923c7f4f0374a3788fb9a63eed,38c5872facb942f8,Landesstelle für die nichtstaatlichen Museen in Bayern,https://museumsberatung-bayern.de/provenienzforschung,v1,active,
-WC3QKD,81,c6bec97c314c706dee5aba87b9c27a805b61ebd80e2e20e620d0d1fbf63652bd,cb4d99636bfb255b,Museumsverband Brandenburg e. V.,https://www.museen-brandenburg.de/themen/provenienzforschung/handreichung-kulturgutentzug-sbz-ddr,v1,active,
+WC3QKD,81,c6bec97c314c706dee5aba87b9c27a805b61ebd80e2e20e620d0d1fbf63652bd,b695e61271a1e7ef,Museumsverband Brandenburg e. V.,https://www.museen-brandenburg.de/themen/provenienzforschung/,v1,active,
 NGTKPB,82,9d9422c78a36ea05dadc94461307e0aab2129ba0fa03feade517152b2a35b14a,d46134e5aed41c65,Koordinierungsstelle für wissenschaftliche Universitätssammlungen in Deutschland,https://wissenschaftliche-sammlungen.de/de/,v1,active,
 N2XG9M,83,d604bd12bad1d94e92613ec27ee292030c995d3c007faf068ec3161daefb6c34,547a82a0c6a73f8a,Koordinierungsstelle Provenienzforschung am Museumsverband Thüringen,https://museumsverband-thueringen.de/verband/,v1,active,
 SE76DJ,84,dd0854944edab490be8c897cd6c5e1528076da4f8b89bef16ef539edca6029f8,f54be778535fbfd8,"Inventarbücher Museum Fünf Kontinente, München",https://www.museum-fuenf-kontinente.de/forschung/provenienzforschung.html,v1,active,
@@ -227,7 +227,7 @@ QK4Y1P,224,308662d8cce875734c5915e3d2ac307692381269f610111f7479ab91cec70196,7635
 VG8H5R,225,c68aab917355f5e2886169cc050ec1b563b28b294990faff61e21e80641bc7f4,15d6d7e091ae6560,Provenio,https://provenio.cz/,v2,active,82A159
 CG66KS,226,5acb771084f6f827f2a886ff3cc09ba02ac740a45732e98b8e5be9219354b15f,21e2587c8538c16e,Tagging Objects from Colonial Contexts: A Decision Tree for Natural History Collections,https://perspectivia.net/receive/pnet_mods_00006499,v2,active,BF5F67
 TN94J0,227,0ebcb605e70ad671874e2ad01148668d6e7fdae93afce77a0c401e049af5e52b,b4b75de3a7fcfe0c,WPI Sales Catalogues Database,https://digitalprojects.wpi.art/auctions,v2,active,D94B17
-SRM7R8,228,df4f297b822a5d51ff0412ae90170dffecf08e13330563c0870345a7e809d547,ea4d99004f53f62a,Biodiversity Heritage Library,https://www. biodiversitylibrary.org/,v2,active,01D311
+SRM7R8,228,df4f297b822a5d51ff0412ae90170dffecf08e13330563c0870345a7e809d547,9a3219bb6c314443,Biodiversity Heritage Library,https://www.biodiversitylibrary.org,v2,active,01D311
 W4LSJK,229,ef470c3240f27aa43b6c9a96a28516d5a4fbba5aa83bbd8c5c4d9441444d468c,f17a43f3c6508db1,NS-Raubkunst: Wie kann ich das recherchieren? Eine Einführung in drei Schritten,https://de.jdcrp.org/ns-raubkunst-online-seminar/,v2,active,99985A
 ITM7ZX,230,470020645015dcefb51365686bf94e11e41956d2bdaca9877cec6d8be3c04c4c,e71158063ff7ff75,Rassismuskritische Dokumentation. Ein Handbuch für GLAM-Institutionen,https://criticalGLAM.ch,v2,active,56CB1B
 LWPBD1,231,31aa5545800a259724b3caf21ed62fb760519d975b49a91b23f2305ff4e73c29,660a70bc0a9bd172,"Use of derogatory, racist and harmful language",https://digitalbenin.org/documentation/use-of-derogatory-racist-and-harmful-language,v2,active,7E0628
@@ -237,7 +237,7 @@ PV5JPY,234,d1226f55e2e53595f6620952e654327860eb5fddebb8f385a04f9f806dc36e80,dd27
 QV0OP6,235,87744a6f0844bb26472ed54143b7f2f9c5adc7131bcc5fbe31fe35894ec7e161,1bbb3f29ec1c27aa,Handreichung zur Umsetzung der „Gemeinsamen Erklärung“ von Dezember 1999 (Neufassung 2025),https://kulturstaatsminister.de/fileadmin/user_upload/Downloads/Aufarbeiten/CDR_ANSICHT_251126_02_BKM_Handreichung_RZ.pdf,v2,active,DEEDA6
 IN65B8,236,92d21fea6b6663a508db5023c33a933621a9a21f11d85ddf03eea1b44ca2af8d,b32aa336a6db8923,Schiedsgerichtsbarkeit NS-Raubgut,https://schiedsgerichtsbarkeit-ns-raubgut.de/de,v2,active,B029B1
 RF4E5E,237,c273f840011f9c77c7ecac75922cce4591bbad03fbbde07a471cb86e0f4f9901,cdefc762f338fcd5,ESTA Datenbank,https://exploringslavetradeinasia.com/index.php,v2,active,6C8049
-MZ5VWG,238,5fffa4680d2d06ca3bd598a75b5a12156b38d246f424139a6b0c75cc37cee6c1,ac309d033ec18793,DocQuest,?,v2,active,9C9AC8
+MZ5VWG,238,5fffa4680d2d06ca3bd598a75b5a12156b38d246f424139a6b0c75cc37cee6c1,a9367b6b13c639a4,DocQuest,,v2,active,9C9AC8
 C73G16,239,5d7387d5da6a49a92e6028d1bf5e91e1ccbd0e983a56ca259525b1c363c1c8ad,c40be60c166685a3,Dekolonialisierung der Sammlungen und Archive der ETH Zürich – ein Leitfaden aus der Praxis,https://www.research-collection.ethz.ch/server/api/core/bitstreams/8f92639f-656e-4799-aae2-05ab45805dd0/content,v2,active,716D0F
 A0490U,240,d0cad4ac12bb6b771719f0ce316fd9e418882b33160b6bac267c98990c67cf83,a01c2bb07b210fa8,Legacy Explorer,https://explorer.rjlegacy.org,v2,active,BFDB8C
 IJR6I0,241,db6e900269335b25f3a57e4b421d557ddf3b1c79a8869e27ade30a05717035af,caa975b9bc3540f8,FAIRe Vokabulare und Normdaten für Museen und Sammlungen,https://doi.org/10.5281/zenodo.17950403,v2,active,8417CC
@@ -265,7 +265,7 @@ Y5GJXJ,262,80e7028d57617cccf552bee8895c9419f61240066024fad433e392bb3bd4a37b,ce58
 TMCK2I,263,c9828b1e193e01bd06e0ad021dc540a6d8c12a109ee25ea0e7fef13d5407d93a,db7523668e3e0e8a,Proveana Glossar,https://www.proveana.de/de/glossar,v2,active,43A7BC
 JNQ35F,264,e60a4a5afef0fa8b69dee530668478f8f5c7803454459f7388ab2630f5a7c561,2274deb9ff56d561,Becaco Data Preparation for Collaborative Provenance Research,https://github.com/Becaco/becaco-collaborative-provenance,v2,active,7A10F4
 O601JD,265,d724aa9965007eea5fe6deb12988d51899be16e84bff553eb098aab0e5a7b02c,9252934118753adc,Wissenschaftliche Kommunikationsinfrastruktur (WissKI),https://wiss-ki.eu/de,v2,active,72D07E
-MSRCHE,266,3e695bff39a173d4cf235fb03c053db1b34e2aeb6f091e81df55ca8bed5e3840,f498b2b4dcdcc027,museum-digital,https://www.museum-digital.de,v2,active,27C0C8
+MSRCHE,266,3e695bff39a173d4cf235fb03c053db1b34e2aeb6f091e81df55ca8bed5e3840,f498b2b4dcdcc027,museum-digital,https://www.museum-digital.de,v2,deprecated,27C0C8
 B07WEJ,267,ab67043106f3a14ee9d4953b21c0e941475259dd6093b2465d7cb47e7faf2a0b,839818a2bdb4c2c3,MuseumPlus,https://www.zetcom.com/museumplus-de/,v2,active,4F5C06
 G51RXW,268,bd8686babc6beaad3a3e4c9aee5c84091d6a0ed66586fd610209035744408d07,a96d3e1e2586d49c,imdas pro,https://www.joanneum.at/digital/produkte/digital-culture/,v2,active,441BC8
 GGVQLG,269,2aac2dbe62af33f7c370908075b037bb790423b6109b26c7b082e95884317a97,94dac6a7004f96a0,BeeCollect,https://www.solvatec.com/produkte_beecollect.html,v2,active,A8288F

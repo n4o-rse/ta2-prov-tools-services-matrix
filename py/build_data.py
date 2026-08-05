@@ -489,21 +489,26 @@ def check_vocabulary_alignment(config: dict, log: Log) -> None:
 # ---------------------------------------------------------------------------
 # Fingerprint: what changed in the export since last time
 # ---------------------------------------------------------------------------
-def check_source(shape: dict, log: Log, settled: int | None = None) -> None:
+def check_source(shape: dict, log: Log, pending: int | None = None) -> None:
     """Compare the shape of this export with the one recorded previously.
 
     Also watches for an export that has gone *backwards*. Downloading a
     spreadsheet twice leaves two files in the download folder, and reaching for
     the older one is easy; the build then quietly rebuilds an earlier state and
-    everything still looks green. The number of rows that already carry their
-    final identifier only ever grows, so a drop is a reliable signal that this
-    export predates the last one.
+    everything still looks green.
+
+    The signal is the count of rows whose identifier is not yet in the sheet.
+    That number falls as the identifiers are pasted back and rises only when an
+    older export reintroduces rows that had already been filled in. Counting the
+    settled rows instead — the first attempt at this — misfired the moment an
+    entry was legitimately deleted, because then the total drops for a reason
+    that has nothing to do with the export being stale.
     """
     log.section("Change check against the previous export")
     digest = hashlib.sha256(paths.SOURCE_XLSX.read_bytes()).hexdigest()
     current = {"sha256": digest, "sheet": shape["sheet"],
                "rows": shape["rows"], "headers": shape["headers"],
-               "settled_ids": settled}
+               "pending_ids": pending}
 
     if not paths.FINGERPRINT.exists():
         log.info("no previous fingerprint recorded — this is the first run")
@@ -525,12 +530,12 @@ def check_source(shape: dict, log: Log, settled: int | None = None) -> None:
                 log.issue("WARN", "column-removed", f"column {header!r} is gone")
             if not added and not removed:
                 log.info("column set unchanged; only cell values differ")
-            before = previous.get("settled_ids")
-            if before is not None and settled is not None and settled < before:
+            before = previous.get("pending_ids")
+            if before is not None and pending is not None and pending > before:
                 log.issue("WARN", "older-export",
-                          f"{settled} rows carry their final ID, but the "
-                          f"previous run saw {before}. This export looks OLDER "
-                          f"than the last one — check that "
+                          f"{pending} rows are missing their final ID, but the "
+                          f"previous run had only {before}. This export looks "
+                          f"OLDER than the last one — check that "
                           f"{paths.SOURCE_XLSX.name} is the newest download "
                           f"and not a leftover copy.")
 
@@ -827,6 +832,13 @@ def check_content(records: list[dict], config: dict, log: Log) -> None:
                      f"`{record['id']}` — **{record['label']}** hat keinen "
                      f"Kontext markiert (Zeile {record['_row']}).")
         url = record["url"]
+        if not url:
+            log.issue("WARN", "no-url",
+                      f"{record['id']} ({record['label'][:40]}) has no URL")
+            log.task("Inhaltliche Lücken",
+                     f"`{record['id']}` — **{record['label']}** hat keine URL "
+                     f"(Zeile {record['_row']}). Der Eintrag wird ohne Link "
+                     f"veröffentlicht.")
         if url and " " in url:
             # A space inside a URL is not something the pipeline may guess away:
             # removing it could invent a different, working address.
@@ -1167,9 +1179,9 @@ def main() -> int:
     definitions = read_definitions(config, log, shape["headers"])
     check_vocabulary_alignment(config, log)
     registry = assign_identifiers(records, config, log)
-    settled = sum(1 for record in records
-                  if record["id"] == record["_sheet_id"])
-    check_source(shape, log, settled)
+    pending = sum(1 for record in records
+                  if record["id"] != record["_sheet_id"])
+    check_source(shape, log, pending)
     check_content(records, config, log)
 
     log.section("Outputs")

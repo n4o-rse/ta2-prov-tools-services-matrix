@@ -1,11 +1,11 @@
 # Version diff: v1 -> v2
 
-v1: 224 entries · v2: 276 entries
+v1: 224 entries · v2: 275 entries
 
 ## Entries
 
 - unchanged identifiers: 223
-- added in v2: 53
+- added in v2: 52
 - no longer in the workbook: 1
 
 ### Removed
@@ -20,7 +20,7 @@ URIs are persistent and citable, and emitted in the graph with
 ## Changed content
 
 - label changed: 16
-- URL changed: 8
+- URL changed: 9
 - German description changed: 68
 
 - `AFK28O` label: 'Digitale Datenbank zur Veröffentlichung des Quellenkorpus aus dem trinationalen Forschungsprojekt "Konfiskationen und Transfer von Kulturgut aus Ostdetuschland in die Sowjetunion, 1944-19148"' -> 'Digitale Datenbank zur Veröffentlichung des Quellenkorpus aus dem trinationalen Forschungsprojekt "Konfiskationen und Transfer von Kulturgut aus Ostdetuschland in die Sowjetunion, 1944-1948"'
@@ -46,6 +46,7 @@ URIs are persistent and citable, and emitted in the graph with
 - `QFS7QO` URL: https://pop.culture.gouv.fr/search/list?base=%5B%22R%C3%A9cup%C3%A9ration%20art%20istique%20%28MNR%20Rose-Valland%29%22%5D -> https://pop.culture.gouv.fr/recherche
 - `R6UZ41` URL: https://tracingthepast.org/mapping-the-lives/ -> https://mappingthelives.org/
 - `V1NS2H` URL: https://blha-recherche.brandenburg.de/archivplansuche.aspx?ID=1663781 -> https://blha-recherche.brandenburg.de/de/#/gallery-detail/1
+- `WC3QKD` URL: https://www.museen-brandenburg.de/themen/provenienzforschung/handreichung-kulturgutentzug-sbz-ddr -> https://www.museen-brandenburg.de/themen/provenienzforschung/
 - `ZHLDG6` URL: https://www.museumsbund.de/wp-content/uploads/2017/04/2014-leitfaden-provenienzforschung-fg-naturwissenschaftliche-museen.pdf -> https://www.museumsbund.de/wp-content/uploads/2017/11/dmb-provenienzforschung.pdf
 
 ## Vocabulary

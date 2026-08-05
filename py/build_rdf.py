@@ -363,12 +363,15 @@ def add_retired(graph: Graph, registry: list[dict], catalogue: URIRef,
 
 
 # ---------------------------------------------------------------------------
-def validate(graph: Graph, strict: bool, log) -> bool:
+def validate(graph: Graph, log) -> bool:
     """Run the SHACL gate, if pyshacl and a shapes file are available.
 
-    A failing shape is reported by default and only fails the build under
-    --strict, because the shapes are stricter than the data has to be while the
-    vocabulary is still being filled in.
+    A violation always fails the build. That is a change from the earlier
+    behaviour, and it is possible now that the shapes distinguish severities: a
+    gap the editorial team knowingly accepts — an entry whose link is not yet
+    known — is declared ``sh:Warning`` in the shapes and reported without
+    blocking, so anything still counted as a violation genuinely is one. A gate
+    that only warns is a gate that gets ignored.
     """
     if not paths.SHAPES.exists():
         log.info(f"no shapes file at {paths.SHAPES.relative_to(paths.ROOT)} "
@@ -383,12 +386,12 @@ def validate(graph: Graph, strict: bool, log) -> bool:
         return True
 
     shapes = Graph().parse(paths.SHAPES, format="turtle")
+    # allow_warnings makes pyshacl follow the SHACL definition of conformance:
+    # only sh:Violation results make a graph non-conforming. Without it every
+    # sh:Warning fails the gate too, which makes severities pointless.
     conforms, _, text = shacl_validate(graph, shacl_graph=shapes,
-                                       advanced=True, inference="none")
-    if conforms:
-        log.info(f"SHACL: conforms ({paths.SHAPES.name})")
-        return True
-
+                                       advanced=True, inference="none",
+                                       allow_warnings=True)
     # Only the focus node and the message: the full pyshacl report repeats the
     # shape graph for every violation and would bury the two lines that matter.
     findings = []
@@ -400,18 +403,28 @@ def validate(graph: Graph, strict: bool, log) -> bool:
         elif stripped.startswith("Message:") and focus:
             findings.append((focus, stripped.split(":", 1)[1].strip()))
             focus = None
-    log.issue("WARN", "shacl", f"{len(findings)} violation(s)")
-    # pyshacl does not promise an order, and an unordered report makes two
-    # otherwise identical logs look different.
+    if conforms:
+        log.info(f"SHACL: conforms ({paths.SHAPES.name})")
+        if findings:
+            log.issue("WARN", "shacl-warning",
+                      f"{len(findings)} accepted gap(s) — reported, not blocking")
+            # pyshacl does not promise an order, and an unordered report makes
+            # two otherwise identical logs look different.
+            for node, message in sorted(findings):
+                log.info(f"  {node} — {message}")
+        return True
+
+    log.issue("ERROR", "shacl", f"{len(findings)} violation(s)")
     for node, message in sorted(findings):
         log.info(f"  {node} — {message}")
-    return not strict
+    return False
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--strict", action="store_true",
-                        help="a SHACL violation fails the build")
+                        help="accepted for consistency with the other steps; a "
+                             "SHACL violation fails the build either way")
     args = parser.parse_args()
 
     paths.ensure_dirs()
@@ -443,7 +456,7 @@ def main() -> int:
     log.info(f"{len(graph)} triples")
 
     log.section("Validation")
-    ok = validate(graph, args.strict, log)
+    ok = validate(graph, log)
 
     graph.serialize(destination=paths.GRAPH, format="turtle", encoding="utf-8")
     log.section("Output")

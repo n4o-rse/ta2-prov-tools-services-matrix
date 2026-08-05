@@ -63,7 +63,11 @@ fields:
     xlsx: "URL"
     role: landing_page
     dcat: "dcat:landingPage"
-    required: true
+    # Not required: an entry whose link is not yet known is still a real entry
+    # and is published without one. The gap is reported here, in the graph
+    # (no dcat:landingPage) and by the SHACL gate — three places, none of which
+    # needs to stop the build.
+    required: false
 
 # --- the two facets --------------------------------------------------------
 # Both are marked with "x" in the workbook. `types` answer "what kind of thing

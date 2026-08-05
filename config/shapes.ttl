@@ -73,6 +73,11 @@ sha:CurrentResourceShape a sh:NodeShape ;
         sh:message "Every current entry needs a description in both languages." ] ;
     sh:property [
         sh:path dcat:landingPage ; sh:minCount 1 ; sh:nodeKind sh:IRI ;
+        # A warning, not a violation. An entry whose link is not yet known is a
+        # real gap and should stay visible in every report — but it is a gap the
+        # editorial team can knowingly accept, and a gate that can never be
+        # satisfied is a gate nobody turns on.
+        sh:severity sh:Warning ;
         sh:message "Every current entry needs a landing page." ] ;
     sh:property [
         sh:path dct:type ; sh:minCount 1 ; sh:nodeKind sh:IRI ;
