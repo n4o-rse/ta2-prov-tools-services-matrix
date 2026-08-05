@@ -1,0 +1,27 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/XCE8I2> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Mapping GND - T-PRO"@de ;
+    dcterms:description "Die Crosskonkordanz zwischen dem Thesaurus der Provenienzbegriffe (T-PRO) und den passenden Sachschlagwörtern der Gemeinsamen Normdatei (GND) entstand 2021/2022 in der AG Provenienzerschließung beim Standardisierungsausschuss, die eng mit der für den T-PRO verantwortlichen dbv-Kommission Provenienzforschung und Provenienzerschließung verbunden ist. Die Mappings wurden im Rahmen des GND-mul-Projekts der Deutschen Nationalbibliotek (DNB) 2021/22 in die GND integriert. Die redaktionelle Verantwortung obliegt dem/der Vorsitzenden der dbv-Kommission."@de,
+        "The cross-reference between the Thesaurus of Provenance Terms (T-PRO) and the corresponding subject headings in the Gemeinsame Normdatei (GND) was developed in 2021–2022 by the Provenance Cataloging Working Group of the Standardization Committee, which works closely with the dbv Commission for Provenance Research and Provenance Cataloging, the body responsible for the T-PRO. The mappings were integrated into the GND in 2021–2022 as part of the GND-mul project of the German National Library (DNB). Editorial responsibility lies with the chair of the dbv Commission."@en ;
+    dcterms:identifier "XCE8I2" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Mapping GND - T-PRO"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q1725664> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://wiki.dnb.de/display/GND/Mapping+GND+-+T-PRO> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181>,
+        <http://www.wikidata.org/entity/Q7991> .
+

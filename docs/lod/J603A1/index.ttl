@@ -1,0 +1,26 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/J603A1> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Gephi"@de ;
+    dcterms:description "Gephi ist eine Visualisierungs- und Forschungssoftware für alle Arten von Graphen und Netzwerken. Gephi ist Open Source, kostenlos und läuft auf Windows, Mac OS X und Linux."@de,
+        "Gephi is visualization and research software for all types of graphs and networks. Gephi is open source, free, and runs on Windows, Mac OS X, and Linux."@en ;
+    dcterms:identifier "J603A1" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Gephi"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q107894005> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://gephi.org> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181>,
+        <http://www.wikidata.org/entity/Q7991> .
+

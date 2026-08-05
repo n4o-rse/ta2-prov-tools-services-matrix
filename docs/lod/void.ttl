@@ -1,0 +1,2463 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix brick: <https://brickschema.org/schema/Brick#> .
+@prefix csvw: <http://www.w3.org/ns/csvw#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcam: <http://purl.org/dc/dcam/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcmitype: <http://purl.org/dc/dcmitype/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix doap: <http://usefulinc.com/ns/doap#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix geo: <http://www.opengis.net/ont/geosparql#> .
+@prefix odrl: <http://www.w3.org/ns/odrl/2/> .
+@prefix org: <http://www.w3.org/ns/org#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prof: <http://www.w3.org/ns/dx/prof/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix qb: <http://purl.org/linked-data/cube#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix sosa: <http://www.w3.org/ns/sosa/> .
+@prefix ssn: <http://www.w3.org/ns/ssn/> .
+@prefix time: <http://www.w3.org/2006/time#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix vext: <http://ldf.fi/void-ext#> .
+@prefix voaf: <http://purl.org/vocommons/voaf#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix wgs: <https://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://github.com/n4o-rse/ta2-prov-tools-services-matrix> a adms:AssetRepository ;
+    rdfs:label "Repository for N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)"@en ;
+    dcat:accessURL "https://github.com/n4o-rse/ta2-prov-tools-services-matrix"^^xsd:anyURI ;
+    dcat:dataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - "@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <http://>,
+        <https://> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 3,
+        40 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_africanstudieslibrary.org_en_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - en"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://africanstudieslibrary.org/en/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_amsterdam.wereldmuseum.nl_en_about-wereldmuseum-amsterdam_research_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - research"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://amsterdam.wereldmuseum.nl/en/about-wereldmuseum-amsterdam/research/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_archivfuehrer-kolonialzeit.de_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - archivfuehrer-kolonialzeit.de"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://archivfuehrer-kolonialzeit.de/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_archiviopossessori.it_segni-possesso_tabella_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - tabella"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://archiviopossessori.it/segni-possesso/tabella/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_arolsen-archives.org_suchen-erkunden_suche-online-archiv_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - suche-online-archiv"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://arolsen-archives.org/suchen-erkunden/suche-online-archiv/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_art.claimscon.org_wp-content_uploads_2019_09_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - 09"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://art.claimscon.org/wp-content/uploads/2019/09/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_artresearch.net_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - artresearch.net"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://artresearch.net/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_blha-recherche.brandenburg.de_de__> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - "@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://blha-recherche.brandenburg.de/de/#> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_blumenbach-online.de_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - blumenbach-online.de"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://blumenbach-online.de/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_boehler.zikg.eu_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - boehler.zikg.eu"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://boehler.zikg.eu/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_books.ub.uni-heidelberg.de__arthistoricum_catalog_book_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - book"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://books.ub.uni-heidelberg.de//arthistoricum/catalog/book/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_brema.suub.uni-bremen.de_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - brema.suub.uni-bremen.de"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://brema.suub.uni-bremen.de/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_catalog.archives.gov_search-within_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - search-within"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://catalog.archives.gov/search-within/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_ccc.deutsche-digitale-bibliothek.de_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - ccc.deutsche-digitale-bibliothek.de"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://ccc.deutsche-digitale-bibliothek.de/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_collections.yadvashem.org_de_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - de"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://collections.yadvashem.org/de/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_creativecommons.org_licenses_by_4.0_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - 4.0"@en ;
+    void:linkPredicate dcterms:license ;
+    void:objectsTarget <https://creativecommons.org/licenses/by/4.0/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 276 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_data.cerl.org_thesaurus_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - thesaurus"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://data.cerl.org/thesaurus/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_data.niod.nl_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - data.niod.nl"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://data.niod.nl/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_de.jdcrp.org_ns-raubkunst-online-seminar_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - ns-raubkunst-online-seminar"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://de.jdcrp.org/ns-raubkunst-online-seminar/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_de.wikipedia.org_wiki_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - wiki"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://de.wikipedia.org/wiki/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 2 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_deutsche-digitale-bibliothek.atlassian.net_wiki_spaces_DFD_pages_263487538_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - 263487538"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://deutsche-digitale-bibliothek.atlassian.net/wiki/spaces/DFD/pages/263487538/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_digi.ub.uni-heidelberg.de_hai_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - hai"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://digi.ub.uni-heidelberg.de/hai/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_digital.slub-dresden.de_id414906306-19490000_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - id414906306-19490000"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <http://digital.slub-dresden.de/id414906306-19490000/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_digital.zlb.de_viewer_berliner-adressbuecher_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - berliner-adressbuecher"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://digital.zlb.de/viewer/berliner-adressbuecher/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_digital.zlb.de_viewer_cms_147_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - 147"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://digital.zlb.de/viewer/cms/147/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_digital.zlb.de_viewer_metadata_35445206_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - 35445206"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://digital.zlb.de/viewer/metadata/35445206/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_digitalbenin.org_documentation_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - documentation"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://digitalbenin.org/documentation/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_digitalprojects.wpi.art_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - digitalprojects.wpi.art"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://digitalprojects.wpi.art/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_docs.nfdi4culture.de_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - docs.nfdi4culture.de"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://docs.nfdi4culture.de/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_doi.org_10.1002_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - 10.1002"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://doi.org/10.1002/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_doi.org_10.1515_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - 10.1515"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://doi.org/10.1515/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_doi.org_10.18452_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - 10.18452"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://doi.org/10.18452/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 2 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_doi.org_10.5281_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - 10.5281"@en ;
+    void:linkPredicate dcterms:isVersionOf,
+        dcterms:replaces,
+        dcat:landingPage,
+        prov:wasRevisionOf ;
+    void:objectsTarget <https://doi.org/10.5281/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1,
+        2 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_emuseum.campus.fu-berlin.de_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - emuseum.campus.fu-berlin.de"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <http://emuseum.campus.fu-berlin.de/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_enquete-online.de_recherche_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - recherche"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://enquete-online.de/recherche/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_exploringslavetradeinasia.com_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - exploringslavetradeinasia.com"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://exploringslavetradeinasia.com/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_germandocsinrussia.org_de_nodes_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - nodes"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://germandocsinrussia.org/de/nodes/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_github.com_Becaco_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - Becaco"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://github.com/Becaco/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_github.com_StabiBerlin_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - StabiBerlin"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://github.com/StabiBerlin/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_github.com_n4o-rse_ta2-prov-tools-services-matrix_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - ta2-prov-tools-services-matrix"@en ;
+    void:linkPredicate dcat:landingPage,
+        prov:wasAssociatedWith ;
+    void:objectsTarget <https://github.com/n4o-rse/ta2-prov-tools-services-matrix/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_gotha.digital_projekte_projekte-detail_content_139_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - 139"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://gotha.digital/projekte/projekte-detail/content/139/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_gutsanlagen.blogspot.com_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - gutsanlagen.blogspot.com"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <http://gutsanlagen.blogspot.com/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_handschriftenportal.de_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - handschriftenportal.de"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://handschriftenportal.de/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_heinemann.gnm.de_de_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - de"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://heinemann.gnm.de/de/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_icom-deutschland.de_images_Publikationen_Buch_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - Publikationen_Buch"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://icom-deutschland.de/images/Publikationen_Buch/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_icom.museum_en_resources_red-lists_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - red-lists"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://icom.museum/en/resources/red-lists/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_icom.museum_wp-content_uploads_2022_02_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - 02"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://icom.museum/wp-content/uploads/2022/02/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_ikmk.smb.museum_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - ikmk.smb.museum"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://ikmk.smb.museum/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_invenio.bundesarchiv.de_invenio_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - invenio"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://invenio.bundesarchiv.de/invenio/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_kalliope-verbund.info_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - kalliope-verbund.info"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://kalliope-verbund.info/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_kulturgutverluste.de_sites_default_files_2023-04_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - 2023-04"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://kulturgutverluste.de/sites/default/files/2023-04/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 2 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_kulturstaatsminister.de_fileadmin_user_upload_Downloads_Aufarbeiten_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - Aufarbeiten"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://kulturstaatsminister.de/fileadmin/user_upload/Downloads/Aufarbeiten/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_kunstverwaltung.bund.de_SiteGlobals_Forms_Suche_Provenienzrecherche_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - Provenienzrecherche"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://kunstverwaltung.bund.de/SiteGlobals/Forms/Suche/Provenienzrecherche/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_linked.art_model_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - model"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://linked.art/model/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_lootedart.belgium.be_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - lootedart.belgium.be"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://lootedart.belgium.be/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_lootedart.gov.pl_en_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - en"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <http://lootedart.gov.pl/en/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 2 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_lostart.org.ua_en_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - en"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <http://lostart.org.ua/en/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_lostart.ru_en_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - en"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://lostart.ru/en/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_lostlift.dsm.museum_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - lostlift.dsm.museum"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://lostlift.dsm.museum/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_lov.linkeddata.es_dataset_lov_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - lov"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://lov.linkeddata.es/dataset/lov/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_mailto:a.berthold@smb.spk-berlin.de> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - mailto:a.berthold@smb.spk-berlin.de"@en ;
+    void:linkPredicate <http://www.w3.org/2006/vcard/ns#hasEmail> ;
+    void:objectsTarget <mailto:a.berthold@smb.spk-berlin.de> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_mailto:gabriele.zoellner@hu-berlin.de> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - mailto:gabriele.zoellner@hu-berlin.de"@en ;
+    void:linkPredicate foaf:mbox ;
+    void:objectsTarget <mailto:gabriele.zoellner@hu-berlin.de> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_mappingthelives.org_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - mappingthelives.org"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://mappingthelives.org/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_museumsberatung-bayern.de_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - museumsberatung-bayern.de"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://museumsberatung-bayern.de/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_museumsverband-thueringen.de_verband_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - verband"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://museumsverband-thueringen.de/verband/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_nbn-resolving.org_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - nbn-resolving.org"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://nbn-resolving.org/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_nfdi.fiz-karlsruhe.de_4culture_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - 4culture"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://nfdi.fiz-karlsruhe.de/4culture/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_nfdi4culture.de_de_dienste_details_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - details"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://nfdi4culture.de/de/dienste/details/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_nfdi4objects.github.io_n4o-terminologies_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - n4o-terminologies"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://nfdi4objects.github.io/n4o-terminologies/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_nomisma.org_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - nomisma.org"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://nomisma.org/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_nwb.cns.iu.edu_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - nwb.cns.iu.edu"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <http://nwb.cns.iu.edu/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_nysarchaeology.org_nyac_nyac-nomenclature-committee_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - nyac-nomenclature-committee"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://nysarchaeology.org/nyac/nyac-nomenclature-committee/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_onlinesammlung.freiburg.de_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - onlinesammlung.freiburg.de"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://onlinesammlung.freiburg.de/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_opendata.uni-halle.de_handle_1981185920_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - 1981185920"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://opendata.uni-halle.de/handle/1981185920/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_orcid.org_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - orcid.org"@en ;
+    void:linkPredicate dcterms:creator ;
+    void:objectsTarget <https://orcid.org/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 3 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_perspectivia.net_receive_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - receive"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://perspectivia.net/receive/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 2 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_pop.culture.gouv.fr_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - pop.culture.gouv.fr"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://pop.culture.gouv.fr/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_primarysources.brillonline.com_browse_art-sales-catalogues-online_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - art-sales-catalogues-online"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://primarysources.brillonline.com/browse/art-sales-catalogues-online/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_primo.getty.edu_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - primo.getty.edu"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <http://primo.getty.edu/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_pro.europeana.eu_project_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - project"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://pro.europeana.eu/project/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_prometheus-bildarchiv.de_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - prometheus-bildarchiv.de"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://prometheus-bildarchiv.de/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_provenienz.gbv.de_T-PRO_Thesaurus_der_Provenienzbegriffe_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - "@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://provenienz.gbv.de/T-PRO_Thesaurus_der_Provenienzbegriffe#> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_provenienzen.ub.uni-koeln.de_portal_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - portal"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://provenienzen.ub.uni-koeln.de/portal/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_provenienzforschung.gv.at_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - provenienzforschung.gv.at"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://provenienzforschung.gv.at/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_provenienzforschung.hessen.de_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - provenienzforschung.hessen.de"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://provenienzforschung.hessen.de/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_provenienzforschungsverbund-bayern.de_de_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - de"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://provenienzforschungsverbund-bayern.de/de/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_provenio.cz_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - provenio.cz"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://provenio.cz/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_rautenstrauch-joest-museum.de_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - rautenstrauch-joest-museum.de"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://rautenstrauch-joest-museum.de/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_rbms.info_vocabularies_provenance_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - provenance"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://rbms.info/vocabularies/provenance/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_research.rkd.nl_en_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - en"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://research.rkd.nl/en/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_retour.hypotheses.org_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - retour.hypotheses.org"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://retour.hypotheses.org/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_sammlung-braun.museen-stade.de_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - sammlung-braun.museen-stade.de"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://sammlung-braun.museen-stade.de/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_sammlung-digital.lindenmuseum.de_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - sammlung-digital.lindenmuseum.de"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://sammlung-digital.lindenmuseum.de/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_schiedsgerichtsbarkeit-ns-raubgut.de_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - schiedsgerichtsbarkeit-ns-raubgut.de"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://schiedsgerichtsbarkeit-ns-raubgut.de/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_sempub.ub.uni-heidelberg.de_gsi_de_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - de"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://sempub.ub.uni-heidelberg.de/gsi/de/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_sempub.ub.uni-heidelberg.de_propylaeum_vitae_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - propylaeum_vitae"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://sempub.ub.uni-heidelberg.de/propylaeum_vitae/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_ses-documentation.skd.museum_main_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - main"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://ses-documentation.skd.museum/main/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_sites.google.com_sheffield.ac.uk_museums-ai-toolkit_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - museums-ai-toolkit"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://sites.google.com/sheffield.ac.uk/museums-ai-toolkit/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_terminology-view.lido-schema.org_vocnet_?startNode=lido00409&lang=en&uriVocItem=terminology.lido-schema.org_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - terminology.lido-schema.org"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <http://terminology-view.lido-schema.org/vocnet/?startNode=lido00409&lang=en&uriVocItem=http://terminology.lido-schema.org/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_terminology-view.lido-schema.org_vocnet_?uriVocItem=terminology.lido-schema.org_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - terminology.lido-schema.org"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <http://terminology-view.lido-schema.org/vocnet/?uriVocItem=http://terminology.lido-schema.org/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_uclpress.co.uk_book_nazi-era-provenance-of-museum-collections_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - nazi-era-provenance-of-museum-collections"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://uclpress.co.uk/book/nazi-era-provenance-of-museum-collections/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_umac.icom.museum_wp-content_uploads_2022_03_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - 03"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <http://umac.icom.museum/wp-content/uploads/2022/03/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_weinmueller.zikg.eu_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - weinmueller.zikg.eu"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <http://weinmueller.zikg.eu/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_wiki.deutsche-digitale-bibliothek.de_pages_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - pages"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://wiki.deutsche-digitale-bibliothek.de/pages/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_wiki.dnb.de_display_GND_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - GND"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://wiki.dnb.de/display/GND/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_wiss-ki.eu_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - wiss-ki.eu"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://wiss-ki.eu/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_wissenschaftliche-sammlungen.de_de_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - de"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://wissenschaftliche-sammlungen.de/de/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_wissenschaftliche-sammlungen.de_de_service-material_materialien_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - materialien"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://wissenschaftliche-sammlungen.de/de/service-material/materialien/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_wissenschaftliche-sammlungen.de_files_4416_2140_5696_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - 5696"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://wissenschaftliche-sammlungen.de/files/4416/2140/5696/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_wissenschaftliche-sammlungen.de_files_9116_4137_9068_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - 9068"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://wissenschaftliche-sammlungen.de/files/9116/4137/9068/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.aerzteblatt.de_pdf_100_28_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - 28"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.aerzteblatt.de/pdf/100/28/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.aps-info.de_de_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - de"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.aps-info.de/de/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.arbeitskreis-provenienzforschung.org_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - www.arbeitskreis-provenienzforschung.org"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.arbeitskreis-provenienzforschung.org/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.arbeitskreis-provenienzforschung.org_wp-content_uploads_2022_10_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - 10"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.arbeitskreis-provenienzforschung.org/wp-content/uploads/2022/10/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.archives.gov_research_holocaust_international-resources_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - international-resources"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.archives.gov/research/holocaust/international-resources/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.archivportal-d.de_themenportale_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - themenportale"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.archivportal-d.de/themenportale/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.arthistoricum.net_service_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - service"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.arthistoricum.net/service/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.arthistoricum.net_themen_portale_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - portale"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.arthistoricum.net/themen/portale/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.axiell.com_de_loesungen_produkt_axiell-collections_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - axiell-collections"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.axiell.com/de/loesungen/produkt/axiell-collections/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.baslerafrika.ch_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - www.baslerafrika.ch"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.baslerafrika.ch/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.bibliotheksverband.de_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - www.bibliotheksverband.de"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.bibliotheksverband.de/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.bibliotheksverband.de_sites_default_files_2020-12_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - 2020-12"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.bibliotheksverband.de/sites/default/files/2020-12/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.bildindex.de_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - www.bildindex.de"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.bildindex.de/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.bloomsburyvisualarts.com_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - www.bloomsburyvisualarts.com"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.bloomsburyvisualarts.com/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.bmarchives.org_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - www.bmarchives.org"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.bmarchives.org/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.bmkoes.gv.at_kunst-und-kultur_service-kunst-und-kultur_beiraete-und-gremien_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - beiraete-und-gremien"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.bmkoes.gv.at/kunst-und-kultur/service-kunst-und-kultur/beiraete-und-gremien/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.brandenburg-sammelt.de_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - www.brandenburg-sammelt.de"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.brandenburg-sammelt.de/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.bu.edu_jewishstudies_files_2018_06_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - 06"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.bu.edu/jewishstudies/files/2018/06/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.bundesarchiv.de_gedenkbuch_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - gedenkbuch"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.bundesarchiv.de/gedenkbuch/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.bundesarchiv.de_im-archiv-recherchieren_archivgut-recherchieren_nach-themen_kolonialgeschichte_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - kolonialgeschichte"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.bundesarchiv.de/im-archiv-recherchieren/archivgut-recherchieren/nach-themen/kolonialgeschichte/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.bundesarchiv.de_im-archiv-recherchieren_archivgut-recherchieren_nach-themen_quellen-zu-kulturgutentzug-kulturgutverlagerungen_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - quellen-zu-kulturgutentzug-kulturgutverlagerungen"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.bundesarchiv.de/im-archiv-recherchieren/archivgut-recherchieren/nach-themen/quellen-zu-kulturgutentzug-kulturgutverlagerungen/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.bundesarchiv.de_im-archiv-recherchieren_archivgut-recherchieren_nach-themen_quellen-zum-deutschen-reich-im-nationalsozialismus_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - quellen-zum-deutschen-reich-im-nationalsozialismus"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.bundesarchiv.de/im-archiv-recherchieren/archivgut-recherchieren/nach-themen/quellen-zum-deutschen-reich-im-nationalsozialismus/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.bundesarchiv.de_im-archiv-recherchieren_stasi-unterlagen-einsehen_hinweise-zum-mfs_mfs-lexikon_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - mfs-lexikon"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.bundesarchiv.de/im-archiv-recherchieren/stasi-unterlagen-einsehen/hinweise-zum-mfs/mfs-lexikon/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.bundesarchiv.de_sed-fdgb-netzwerk_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - sed-fdgb-netzwerk"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.bundesarchiv.de/sed-fdgb-netzwerk/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.bundesarchiv.de_stasi-unterlagen-archiv_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - stasi-unterlagen-archiv"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.bundesarchiv.de/stasi-unterlagen-archiv/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.bundesstiftung-aufarbeitung.de_de_recherche_kataloge-datenbanken_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - kataloge-datenbanken"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.bundesstiftung-aufarbeitung.de/de/recherche/kataloge-datenbanken/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.concordia.ca_arts_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - arts"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.concordia.ca/arts/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.cp3c.de_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - www.cp3c.de"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.cp3c.de/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.cp3c.de_grundlagendokumente_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - grundlagendokumente"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.cp3c.de/grundlagendokumente/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.cp3c.org_benin-bronzes_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - benin-bronzes"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.cp3c.org/benin-bronzes/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.deutsche-digitale-bibliothek.de_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - www.deutsche-digitale-bibliothek.de"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.deutsche-digitale-bibliothek.de/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.deutschefotothek.de_gallery_freitext_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - freitext"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.deutschefotothek.de/gallery/freitext/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.dfs.ny.gov_consumers_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - consumers"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.dfs.ny.gov/consumers/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.dhm.de_datenbank_ccp_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - ccp"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.dhm.de/datenbank/ccp/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.dhm.de_datenbank_goering_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - goering"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.dhm.de/datenbank/goering/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.dhm.de_datenbank_linzdb_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - linzdb"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.dhm.de/datenbank/linzdb/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.ditsl.org_de_kultur-kunst_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - kultur-kunst"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.ditsl.org/de/kultur-kunst/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.dnb.de_DE_Professionell_Standardisierung_GND_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - GND"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.dnb.de/DE/Professionell/Standardisierung/GND/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.dublincore.org_specifications_dublin-core_dcmi-terms_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - dcmi-terms"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.dublincore.org/specifications/dublin-core/dcmi-terms/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.ehri-project.eu_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - www.ehri-project.eu"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.ehri-project.eu/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.errproject.org_jeudepaume_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - jeudepaume"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.errproject.org/jeudepaume/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.europeana.eu_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - www.europeana.eu"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.europeana.eu/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.evifa.de_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - www.evifa.de"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.evifa.de/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.evifa.de_de_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - de"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.evifa.de/de/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.fid4sa.de_en_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - en"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.fid4sa.de/en/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.findbuch.at_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - www.findbuch.at"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.findbuch.at/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.fold3.com_go_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - go"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.fold3.com/go/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.gdk-research.de_db_apsisa.dll_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - apsisa.dll"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.gdk-research.de/db/apsisa.dll/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.gei.de_institut_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - institut"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.gei.de/institut/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.getty.edu_research_provenance_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - provenance"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.getty.edu/research/provenance/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.getty.edu_research_publications_electronic_publications_cdwa_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - cdwa"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.getty.edu/research/publications/electronic_publications/cdwa/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.getty.edu_research_tools_vocabularies_aat_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - aat"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.getty.edu/research/tools/vocabularies/aat/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.getty.edu_research_tools_vocabularies_cona_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - cona"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.getty.edu/research/tools/vocabularies/cona/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.gov.uk_government_groups_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - groups"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.gov.uk/government/groups/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.herkomstgezocht.nl_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - www.herkomstgezocht.nl"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.herkomstgezocht.nl/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.indigen.eu_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - www.indigen.eu"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.indigen.eu/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.interpol.int_Crimes_Cultural-heritage-crime_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - Cultural-heritage-crime"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.interpol.int/Crimes/Cultural-heritage-crime/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.joanneum.at_digital_produkte_digital-culture_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - digital-culture"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.joanneum.at/digital/produkte/digital-culture/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.karl-may-museum.de_de_ueber-uns_stiftung_handlungsrichtlinien_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - handlungsrichtlinien"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.karl-may-museum.de/de/ueber-uns/stiftung/handlungsrichtlinien/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.kimnet.ch_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - www.kimnet.ch"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.kimnet.ch/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.kmk.org_fileadmin_Dateien_pdf_PresseUndAktuelles_2020_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - 2020"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.kmk.org/fileadmin/Dateien/pdf/PresseUndAktuelles/2020/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.kpf.nrw_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - www.kpf.nrw"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.kpf.nrw/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.kulturgutschutz-deutschland.de_DE_3_Datenbank_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - 3_Datenbank"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.kulturgutschutz-deutschland.de/DE/3_Datenbank/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.landesarchiv-bw.de_de_recherche_rechercheratgeber_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - rechercheratgeber"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.landesarchiv-bw.de/de/recherche/rechercheratgeber/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 2 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.lbi.org_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - www.lbi.org"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.lbi.org/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.leiza.de_forschung_infrastrukturen_sammlungen_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - sammlungen"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.leiza.de/forschung/infrastrukturen/sammlungen/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.lexiqamus.com_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - www.lexiqamus.com"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.lexiqamus.com/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.lootedart.com_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - www.lootedart.com"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.lootedart.com/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.lootedart.cz_en_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - en"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <http://www.lootedart.cz/en/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.lootedculturalassets.de_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - www.lootedculturalassets.de"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.lootedculturalassets.de/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.lostart.de_de_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - de"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.lostart.de/de/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.lvr.de_de_nav_main_kultur_berdasdezernat_1_frderungen_museumsberatung_provenienzforschung_projektbericht_und_arbeitshilfen_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - projektbericht_und_arbeitshilfen"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.lvr.de/de/nav_main/kultur/berdasdezernat_1/frderungen/museumsberatung/provenienzforschung/projektbericht_und_arbeitshilfen/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.marquesdecollections.fr_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - www.marquesdecollections.fr"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.marquesdecollections.fr/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.max.gwi.uni-muenchen.de_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - www.max.gwi.uni-muenchen.de"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.max.gwi.uni-muenchen.de/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.menalib.de_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - www.menalib.de"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.menalib.de/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.museen-brandenburg.de_fileadmin_Themen_Provenienzforschung_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - Provenienzforschung"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.museen-brandenburg.de/fileadmin/Themen/Provenienzforschung/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.museen-brandenburg.de_themen_provenienzforschung_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - provenienzforschung"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.museen-brandenburg.de/themen/provenienzforschung/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 2 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.museum-digital.de_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - www.museum-digital.de"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.museum-digital.de/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.museum-fuenf-kontinente.de_forschung_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - forschung"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.museum-fuenf-kontinente.de/forschung/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.museumprovenance.org_reference_standard_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - standard"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <http://www.museumprovenance.org/reference/standard/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.museumsbund.de_publikationen_leitfaden-zum-umgang-mit-sammlungsgut-aus-kolonialen-kontexten_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - leitfaden-zum-umgang-mit-sammlungsgut-aus-kolonialen-kontexten"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.museumsbund.de/publikationen/leitfaden-zum-umgang-mit-sammlungsgut-aus-kolonialen-kontexten/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.museumsbund.de_wp-content_uploads_2017_04_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - 04"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.museumsbund.de/wp-content/uploads/2017/04/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.museumsbund.de_wp-content_uploads_2017_11_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - 11"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.museumsbund.de/wp-content/uploads/2017/11/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.museumsbund.de_wp-content_uploads_2022_12_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - 12"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.museumsbund.de/wp-content/uploads/2022/12/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.ndb.badw-muenchen.de_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - www.ndb.badw-muenchen.de"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <http://www.ndb.badw-muenchen.de/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.nfdi4objects.net_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - www.nfdi4objects.net"@en ;
+    void:linkPredicate dcterms:publisher ;
+    void:objectsTarget <https://www.nfdi4objects.net/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.nma.gov.au___data_assets_pdf_file_0009_734796_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - 734796"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.nma.gov.au/__data/assets/pdf_file/0009/734796/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.ns-quellen.at_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - www.ns-quellen.at"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <http://www.ns-quellen.at/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.postcolonial-provenance-research.com_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - www.postcolonial-provenance-research.com"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.postcolonial-provenance-research.com/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.postcolonial-provenance-research.com_ag-projekte_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - ag-projekte"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.postcolonial-provenance-research.com/ag-projekte/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.projekt-mida.de_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - www.projekt-mida.de"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.projekt-mida.de/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.proveana.de_de_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - de"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.proveana.de/de/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 2 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.qalamos.net_content_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - content"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.qalamos.net/content/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.research-collection.ethz.ch_server_api_core_bitstreams_8f92639f-656e-4799-aae2-05ab45805dd0_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - 8f92639f-656e-4799-aae2-05ab45805dd0"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.research-collection.ethz.ch/server/api/core/bitstreams/8f92639f-656e-4799-aae2-05ab45805dd0/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.restitutiecommissie.nl_en_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - en"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.restitutiecommissie.nl/en/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.sandstein-kultur.de_shop_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - shop"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.sandstein-kultur.de/shop/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.senckenberg.de_de_wissenschaft_forschungsinfrastruktur_datenbanken-und-digitale-ressourcen_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - datenbanken-und-digitale-ressourcen"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.senckenberg.de/de/wissenschaft/forschungsinfrastruktur/datenbanken-und-digitale-ressourcen/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.skd.museum_forschung_provenienzforschung_provenienzmerkmale_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - provenienzmerkmale"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.skd.museum/forschung/provenienzforschung/provenienzmerkmale/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.smb.museum_fileadmin_website_Museen_und_Sammlungen_Ethnologisches_Museum_02_Sammeln_und_Forschen_Forschung_Digitalisierung_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - Digitalisierung"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.smb.museum/fileadmin/website/Museen_und_Sammlungen/Ethnologisches_Museum/02_Sammeln_und_Forschen/Forschung/Digitalisierung/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.smb.museum_forschung_erwerbungsbuecher_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - erwerbungsbuecher"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.smb.museum/forschung/erwerbungsbuecher/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.smb.museum_museen-einrichtungen_ethnologisches-museum_sammeln-forschen_erwerbungsbuecher_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - erwerbungsbuecher"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.smb.museum/museen-einrichtungen/ethnologisches-museum/sammeln-forschen/erwerbungsbuecher/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.solvatec.com_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - www.solvatec.com"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.solvatec.com/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.sonderarchiv.de_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - www.sonderarchiv.de"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <http://www.sonderarchiv.de/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.stolpersteine-berlin.de_de_biografie_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - biografie"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.stolpersteine-berlin.de/de/biografie/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.transkribus.org_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - www.transkribus.org"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.transkribus.org/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.transkriptorium.com_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - www.transkriptorium.com"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.transkriptorium.com/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.ub.uni-frankfurt.de_ozeanien_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - ozeanien"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.ub.uni-frankfurt.de/ozeanien/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.uebersee-museum.de_ueber-uns_das-museum_sammlung_sammlungsverzeichnisse_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - sammlungsverzeichnisse"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.uebersee-museum.de/ueber-uns/das-museum/sammlung/sammlungsverzeichnisse/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.unesco.org_en_ukraine-war_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - ukraine-war"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.unesco.org/en/ukraine-war/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.uni-goettingen.de_de_stellungnahmen+%25E2%2580%2593+transparenz_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - stellungnahmen+%25E2%2580%2593+transparenz"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.uni-goettingen.de/de/stellungnahmen+%25E2%2580%2593+transparenz/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.vam.ac.uk_articles_explore-entartete-kunst-the-nazis-inventory-of-degenerate-art?srsltid=AfmBOop3ZgzpPPto5q0beuwb0AhA1mWGEwwZAFeCqxmx-zcUR9jpvIpy_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - "@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.vam.ac.uk/articles/explore-entartete-kunst-the-nazis-inventory-of-degenerate-art?srsltid=AfmBOop3ZgzpPPto5q0beuwb0AhA1mWGEwwZAFeCqxmx-zcUR9jpvIpy#> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.vraweb.org_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - www.vraweb.org"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.vraweb.org/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.w3.org_2004_02_skos_core_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - skos:"@en ;
+    void:linkPredicate rdf:type ;
+    void:objectsTarget skos: ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 10 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.w3.org_2006_vcard_ns_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - Vcard Vocabulary (vcard2006:)"@en ;
+    void:linkPredicate rdf:type ;
+    void:objectsTarget <http://www.w3.org/2006/vcard/ns#> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 2 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.w3.org_TR_prov-o_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - prov-o"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.w3.org/TR/prov-o/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.w3.org_ns_dcat_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - DCAT Vocabulary (dcat:)"@en ;
+    void:linkPredicate rdf:type ;
+    void:objectsTarget dcat: ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 454 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.w3.org_ns_prov_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - W3C Provenance Ontology (prov:)"@en ;
+    void:linkPredicate rdf:type ;
+    void:objectsTarget prov: ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 2 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.wasserzeichen-online.de_wzis_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - wzis"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.wasserzeichen-online.de/wzis/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.weltmuseumwien.at_onlinesammlung_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - onlinesammlung"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.weltmuseumwien.at/onlinesammlung/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.wikidata.org_entity_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - Wikidata Entities (wde:)"@en ;
+    void:linkPredicate dcterms:isReplacedBy,
+        dcterms:type,
+        skos:hasTopConcept,
+        dcat:theme ;
+    void:objectsTarget <http://www.wikidata.org/entity/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 4,
+        15,
+        314,
+        962 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.zdk-online.org_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - www.zdk-online.org"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.zdk-online.org/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.zetcom.com_museumplus-de_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - museumplus-de"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.zetcom.com/museumplus-de/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www2.landesarchiv-bw.de_ofs21_inventar_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - inventar"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www2.landesarchiv-bw.de/ofs21/inventar/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_xmlns.com_foaf_0.1_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - Friend Of A Friend Ontology (foaf:)"@en ;
+    void:linkPredicate rdf:type ;
+    void:objectsTarget foaf: ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 8 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_xtree-public.digicult-verbund.de_vocnet_?uriVocItem=ddb.vocnet.org_provenance_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - provenance"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://xtree-public.digicult-verbund.de/vocnet/?uriVocItem=http://ddb.vocnet.org/provenance/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_xtree-public.digicult-verbund.de_vocnet_?uriVocItem=ddb.vocnet.org_rolle_> a void:Linkset ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - rolle"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://xtree-public.digicult-verbund.de/vocnet/?uriVocItem=http://ddb.vocnet.org/rolle/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/adms_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> a voaf:DatasetOccurrence ;
+    rdfs:label "Occurrences of vocabulary http://www.w3.org/ns/adms# in N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)" ;
+    voaf:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/brick_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> a voaf:DatasetOccurrence ;
+    rdfs:label "Occurrences of vocabulary https://brickschema.org/schema/Brick# in N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)" ;
+    voaf:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/csvw_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> a voaf:DatasetOccurrence ;
+    rdfs:label "Occurrences of vocabulary http://www.w3.org/ns/csvw# in N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)" ;
+    voaf:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/dc_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> a voaf:DatasetOccurrence ;
+    rdfs:label "Occurrences of vocabulary http://purl.org/dc/elements/1.1/ in N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)" ;
+    voaf:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/dcam_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> a voaf:DatasetOccurrence ;
+    rdfs:label "Occurrences of vocabulary http://purl.org/dc/dcam/ in N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)" ;
+    voaf:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/dcat_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> a voaf:DatasetOccurrence ;
+    rdfs:label "Occurrences of vocabulary http://www.w3.org/ns/dcat# in N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)" ;
+    voaf:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    voaf:occurrences 908 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/dcmitype_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> a voaf:DatasetOccurrence ;
+    rdfs:label "Occurrences of vocabulary http://purl.org/dc/dcmitype/ in N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)" ;
+    voaf:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/dcterms_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> a voaf:DatasetOccurrence ;
+    rdfs:label "Occurrences of vocabulary http://purl.org/dc/terms/ in N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)" ;
+    voaf:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/doap_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> a voaf:DatasetOccurrence ;
+    rdfs:label "Occurrences of vocabulary http://usefulinc.com/ns/doap# in N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)" ;
+    voaf:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/foaf_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> a voaf:DatasetOccurrence ;
+    rdfs:label "Occurrences of vocabulary http://xmlns.com/foaf/0.1/ in N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)" ;
+    voaf:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    voaf:occurrences 16 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/geo_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> a voaf:DatasetOccurrence ;
+    rdfs:label "Occurrences of vocabulary http://www.opengis.net/ont/geosparql# in N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)" ;
+    voaf:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/odrl_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> a voaf:DatasetOccurrence ;
+    rdfs:label "Occurrences of vocabulary http://www.w3.org/ns/odrl/2/ in N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)" ;
+    voaf:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/org_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> a voaf:DatasetOccurrence ;
+    rdfs:label "Occurrences of vocabulary http://www.w3.org/ns/org# in N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)" ;
+    voaf:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/owl_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> a voaf:DatasetOccurrence ;
+    rdfs:label "Occurrences of vocabulary http://www.w3.org/2002/07/owl# in N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)" ;
+    voaf:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/prof_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> a voaf:DatasetOccurrence ;
+    rdfs:label "Occurrences of vocabulary http://www.w3.org/ns/dx/prof/ in N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)" ;
+    voaf:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/prov_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> a voaf:DatasetOccurrence ;
+    rdfs:label "Occurrences of vocabulary http://www.w3.org/ns/prov# in N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)" ;
+    voaf:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    voaf:occurrences 4 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/qb_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> a voaf:DatasetOccurrence ;
+    rdfs:label "Occurrences of vocabulary http://purl.org/linked-data/cube# in N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)" ;
+    voaf:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/rdf_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> a voaf:DatasetOccurrence ;
+    rdfs:label "Occurrences of vocabulary http://www.w3.org/1999/02/22-rdf-syntax-ns# in N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)" ;
+    voaf:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/rdfs_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> a voaf:DatasetOccurrence ;
+    rdfs:label "Occurrences of vocabulary http://www.w3.org/2000/01/rdf-schema# in N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)" ;
+    voaf:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/schema_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> a voaf:DatasetOccurrence ;
+    rdfs:label "Occurrences of vocabulary https://schema.org/ in N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)" ;
+    voaf:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/sh_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> a voaf:DatasetOccurrence ;
+    rdfs:label "Occurrences of vocabulary http://www.w3.org/ns/shacl# in N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)" ;
+    voaf:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/skos_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> a voaf:DatasetOccurrence ;
+    rdfs:label "Occurrences of vocabulary http://www.w3.org/2004/02/skos/core# in N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)" ;
+    voaf:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    voaf:occurrences 20 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/sosa_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> a voaf:DatasetOccurrence ;
+    rdfs:label "Occurrences of vocabulary http://www.w3.org/ns/sosa/ in N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)" ;
+    voaf:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/ssn_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> a voaf:DatasetOccurrence ;
+    rdfs:label "Occurrences of vocabulary http://www.w3.org/ns/ssn/ in N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)" ;
+    voaf:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/time_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> a voaf:DatasetOccurrence ;
+    rdfs:label "Occurrences of vocabulary http://www.w3.org/2006/time# in N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)" ;
+    voaf:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/vann_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> a voaf:DatasetOccurrence ;
+    rdfs:label "Occurrences of vocabulary http://purl.org/vocab/vann/ in N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)" ;
+    voaf:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/vext_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> a voaf:DatasetOccurrence ;
+    rdfs:label "Occurrences of vocabulary http://ldf.fi/void-ext# in N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)" ;
+    voaf:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/voaf_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> a voaf:DatasetOccurrence ;
+    rdfs:label "Occurrences of vocabulary http://purl.org/vocommons/voaf# in N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)" ;
+    voaf:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/void_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> a voaf:DatasetOccurrence ;
+    rdfs:label "Occurrences of vocabulary http://rdfs.org/ns/void# in N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)" ;
+    voaf:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/wgs_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> a voaf:DatasetOccurrence ;
+    rdfs:label "Occurrences of vocabulary https://www.w3.org/2003/01/geo/wgs84_pos# in N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)" ;
+    voaf:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/xml_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> a voaf:DatasetOccurrence ;
+    rdfs:label "Occurrences of vocabulary http://www.w3.org/XML/1998/namespace in N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)" ;
+    voaf:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/xsd_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> a voaf:DatasetOccurrence ;
+    rdfs:label "Occurrences of vocabulary http://www.w3.org/2001/XMLSchema# in N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)" ;
+    voaf:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> .
+
+<http://dbpedia.org/resource/Location> rdfs:label "Location"@en .
+
+<http://dbpedia.org/resource/OGC_GeoSPARQL> rdfs:label "OGC GeoSPARQL"@en .
+
+<http://dbpedia.org/resource/Time> rdfs:label "Time Data"@en .
+
+vext: a voaf:Vocabulary ;
+    rdfs:label "vext Vocabulary"@en ;
+    vann:preferredNamespacePrefix "vext"^^xsd:string ;
+    vann:preferredNamespaceUri "http://ldf.fi/void-ext#"^^xsd:anyURI ;
+    voaf:usageInDataset <http://ldf.fi/void-ext#_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> .
+
+dcam: a voaf:Vocabulary ;
+    rdfs:label "dcam Vocabulary"@en ;
+    vann:preferredNamespacePrefix "dcam"^^xsd:string ;
+    vann:preferredNamespaceUri "http://purl.org/dc/dcam/"^^xsd:anyURI ;
+    voaf:usageInDataset <http://purl.org/dc/dcam/_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> .
+
+dcmitype: a voaf:Vocabulary ;
+    rdfs:label "dcmitype Vocabulary"@en ;
+    vann:preferredNamespacePrefix "dcmitype"^^xsd:string ;
+    vann:preferredNamespaceUri "http://purl.org/dc/dcmitype/"^^xsd:anyURI ;
+    voaf:usageInDataset <http://purl.org/dc/dcmitype/_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> .
+
+dc: a voaf:Vocabulary ;
+    rdfs:label "dc Vocabulary"@en ;
+    vann:preferredNamespacePrefix "dc"^^xsd:string ;
+    vann:preferredNamespaceUri "http://purl.org/dc/elements/1.1/"^^xsd:anyURI ;
+    voaf:usageInDataset <http://purl.org/dc/elements/1.1/_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> .
+
+dcterms: a voaf:Vocabulary ;
+    rdfs:label "dcterms Vocabulary"@en ;
+    vann:preferredNamespacePrefix "dcterms"^^xsd:string ;
+    vann:preferredNamespaceUri "http://purl.org/dc/terms/"^^xsd:anyURI ;
+    voaf:usageInDataset <http://purl.org/dc/terms/_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> .
+
+qb: a voaf:Vocabulary ;
+    rdfs:label "qb Vocabulary"@en ;
+    vann:preferredNamespacePrefix "qb"^^xsd:string ;
+    vann:preferredNamespaceUri "http://purl.org/linked-data/cube#"^^xsd:anyURI ;
+    voaf:usageInDataset <http://purl.org/linked-data/cube#_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> .
+
+vann: a voaf:Vocabulary ;
+    rdfs:label "vann Vocabulary"@en ;
+    vann:preferredNamespacePrefix "vann"^^xsd:string ;
+    vann:preferredNamespaceUri "http://purl.org/vocab/vann/"^^xsd:anyURI ;
+    voaf:usageInDataset <http://purl.org/vocab/vann/_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> .
+
+voaf: a voaf:Vocabulary ;
+    rdfs:label "voaf Vocabulary"@en ;
+    vann:preferredNamespacePrefix "voaf"^^xsd:string ;
+    vann:preferredNamespaceUri "http://purl.org/vocommons/voaf#"^^xsd:anyURI ;
+    voaf:usageInDataset <http://purl.org/vocommons/voaf#_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> .
+
+void: a voaf:Vocabulary ;
+    rdfs:label "Vocabulary of Interlinked Datasets (VoID)"@en ;
+    vann:preferredNamespacePrefix "void"^^xsd:string ;
+    vann:preferredNamespaceUri "http://rdfs.org/ns/void#"^^xsd:anyURI ;
+    voaf:usageInDataset <http://rdfs.org/ns/void#_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> .
+
+doap: a voaf:Vocabulary ;
+    rdfs:label "doap Vocabulary"@en ;
+    vann:preferredNamespacePrefix "doap"^^xsd:string ;
+    vann:preferredNamespaceUri "http://usefulinc.com/ns/doap#"^^xsd:anyURI ;
+    voaf:usageInDataset <http://usefulinc.com/ns/doap#_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> .
+
+geo: a voaf:Vocabulary ;
+    rdfs:label "The GeoSPARQL Ontology"@en ;
+    vann:preferredNamespacePrefix "geo"^^xsd:string ;
+    vann:preferredNamespaceUri "http://www.opengis.net/ont/geosparql#"^^xsd:anyURI ;
+    voaf:usageInDataset <http://www.opengis.net/ont/geosparql#_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> .
+
+rdf: a voaf:Vocabulary ;
+    rdfs:label "The RDF Concepts Vocabulary (RDF)"@en ;
+    vann:preferredNamespacePrefix "rdf"^^xsd:string ;
+    vann:preferredNamespaceUri "http://www.w3.org/1999/02/22-rdf-syntax-ns#"^^xsd:anyURI ;
+    voaf:usageInDataset <http://www.w3.org/1999/02/22-rdf-syntax-ns#_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> .
+
+rdfs: a voaf:Vocabulary ;
+    rdfs:label "The RDF Schema vocabulary (RDFS)"@en ;
+    vann:preferredNamespacePrefix "rdfs"^^xsd:string ;
+    vann:preferredNamespaceUri "http://www.w3.org/2000/01/rdf-schema#"^^xsd:anyURI ;
+    voaf:usageInDataset <http://www.w3.org/2000/01/rdf-schema#_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> .
+
+xsd: a voaf:Vocabulary ;
+    rdfs:label "XML Schema"@en ;
+    vann:preferredNamespacePrefix "xsd"^^xsd:string ;
+    vann:preferredNamespaceUri "http://www.w3.org/2001/XMLSchema#"^^xsd:anyURI ;
+    voaf:usageInDataset <http://www.w3.org/2001/XMLSchema#_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> .
+
+owl: a voaf:Vocabulary ;
+    rdfs:label "Web Ontology Language 2 Vocabulary"@en ;
+    vann:preferredNamespacePrefix "owl"^^xsd:string ;
+    vann:preferredNamespaceUri "http://www.w3.org/2002/07/owl#"^^xsd:anyURI ;
+    voaf:usageInDataset <http://www.w3.org/2002/07/owl#_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> .
+
+time: a voaf:Vocabulary ;
+    rdfs:label "time Vocabulary"@en ;
+    vann:preferredNamespacePrefix "time"^^xsd:string ;
+    vann:preferredNamespaceUri "http://www.w3.org/2006/time#"^^xsd:anyURI ;
+    voaf:usageInDataset <http://www.w3.org/2006/time#_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> .
+
+xml: a voaf:Vocabulary ;
+    rdfs:label "xml Vocabulary"@en ;
+    vann:preferredNamespacePrefix "xml"^^xsd:string ;
+    vann:preferredNamespaceUri "http://www.w3.org/XML/1998/namespace"^^xsd:anyURI ;
+    voaf:usageInDataset xml:_N4O_TA2_PROV_Matrix_Tools_&_Services_\(v2\)_occ .
+
+adms: a voaf:Vocabulary ;
+    rdfs:label "adms Vocabulary"@en ;
+    vann:preferredNamespacePrefix "adms"^^xsd:string ;
+    vann:preferredNamespaceUri "http://www.w3.org/ns/adms#"^^xsd:anyURI ;
+    voaf:usageInDataset <http://www.w3.org/ns/adms#_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> .
+
+csvw: a voaf:Vocabulary ;
+    rdfs:label "csvw Vocabulary"@en ;
+    vann:preferredNamespacePrefix "csvw"^^xsd:string ;
+    vann:preferredNamespaceUri "http://www.w3.org/ns/csvw#"^^xsd:anyURI ;
+    voaf:usageInDataset <http://www.w3.org/ns/csvw#_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> .
+
+prof: a voaf:Vocabulary ;
+    rdfs:label "prof Vocabulary"@en ;
+    vann:preferredNamespacePrefix "prof"^^xsd:string ;
+    vann:preferredNamespaceUri "http://www.w3.org/ns/dx/prof/"^^xsd:anyURI ;
+    voaf:usageInDataset <http://www.w3.org/ns/dx/prof/_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> .
+
+odrl: a voaf:Vocabulary ;
+    rdfs:label "odrl Vocabulary"@en ;
+    vann:preferredNamespacePrefix "odrl"^^xsd:string ;
+    vann:preferredNamespaceUri "http://www.w3.org/ns/odrl/2/"^^xsd:anyURI ;
+    voaf:usageInDataset <http://www.w3.org/ns/odrl/2/_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> .
+
+org: a voaf:Vocabulary ;
+    rdfs:label "org Vocabulary"@en ;
+    vann:preferredNamespacePrefix "org"^^xsd:string ;
+    vann:preferredNamespaceUri "http://www.w3.org/ns/org#"^^xsd:anyURI ;
+    voaf:usageInDataset <http://www.w3.org/ns/org#_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> .
+
+sh: a voaf:Vocabulary ;
+    rdfs:label "Shapes Constraint Language (SHACL)"@en ;
+    vann:preferredNamespacePrefix "sh"^^xsd:string ;
+    vann:preferredNamespaceUri "http://www.w3.org/ns/shacl#"^^xsd:anyURI ;
+    voaf:usageInDataset <http://www.w3.org/ns/shacl#_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> .
+
+sosa: a voaf:Vocabulary ;
+    rdfs:label "Sensor, Observation, Sample, and Actuator (SOSA) Ontology"@en ;
+    vann:preferredNamespacePrefix "sosa"^^xsd:string ;
+    vann:preferredNamespaceUri "http://www.w3.org/ns/sosa/"^^xsd:anyURI ;
+    voaf:usageInDataset <http://www.w3.org/ns/sosa/_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> .
+
+ssn: a voaf:Vocabulary ;
+    rdfs:label "ssn Vocabulary"@en ;
+    vann:preferredNamespacePrefix "ssn"^^xsd:string ;
+    vann:preferredNamespaceUri "http://www.w3.org/ns/ssn/"^^xsd:anyURI ;
+    voaf:usageInDataset <http://www.w3.org/ns/ssn/_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> .
+
+<http://www.wikidata.org/entity/Q121810372> rdfs:label "geospatial data"@en .
+
+brick: a voaf:Vocabulary ;
+    rdfs:label "brick Vocabulary"@en ;
+    vann:preferredNamespacePrefix "brick"^^xsd:string ;
+    vann:preferredNamespaceUri "https://brickschema.org/schema/Brick#"^^xsd:anyURI ;
+    voaf:usageInDataset <https://brickschema.org/schema/Brick#_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> .
+
+schema: a voaf:Vocabulary ;
+    rdfs:label "schema Vocabulary"@en ;
+    vann:preferredNamespacePrefix "schema"^^xsd:string ;
+    vann:preferredNamespaceUri "https://schema.org/"^^xsd:anyURI ;
+    voaf:usageInDataset <https://schema.org/_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_Activity> a void:Dataset ;
+    rdfs:label "Class Partition: Activity"@en ;
+    void:class prov:Activity ;
+    void:entities 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_Catalog> a void:Dataset ;
+    rdfs:label "Class Partition: Catalog"@en ;
+    void:class dcat:Catalog ;
+    void:entities 2 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_Collection> a void:Dataset ;
+    rdfs:label "Class Partition: Collection"@en ;
+    void:class skos:Collection ;
+    void:entities 7 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_Concept> a void:Dataset ;
+    rdfs:label "Class Partition: Concept"@en ;
+    void:class skos:Concept ;
+    void:entities 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_ConceptScheme> a void:Dataset ;
+    rdfs:label "Class Partition: ConceptScheme"@en ;
+    void:class skos:ConceptScheme ;
+    void:entities 2 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_Dataset> a void:Dataset ;
+    rdfs:label "Class Partition: Dataset"@en ;
+    void:class dcat:Dataset ;
+    void:entities 175 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_Entity> a void:Dataset ;
+    rdfs:label "Class Partition: Entity"@en ;
+    void:class prov:Entity ;
+    void:entities 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_Group> a void:Dataset ;
+    rdfs:label "Class Partition: Group"@en ;
+    void:class <http://www.w3.org/2006/vcard/ns#Group> ;
+    void:entities 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_Kind> a void:Dataset ;
+    rdfs:label "Class Partition: Kind"@en ;
+    void:class <http://www.w3.org/2006/vcard/ns#Kind> ;
+    void:entities 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_Organization> a void:Dataset ;
+    rdfs:label "Class Partition: Organization"@en ;
+    void:class foaf:Organization .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_Person> a void:Dataset ;
+    rdfs:label "Class Partition: Person"@en ;
+    void:class foaf:Person ;
+    void:entities 8 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_Resource> a void:Dataset ;
+    rdfs:label "Class Partition: Resource"@en ;
+    void:class dcat:Resource ;
+    void:entities 277 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_SoftwareAgent> a void:Dataset ;
+    rdfs:label "Class Partition: SoftwareAgent"@en ;
+    void:class prov:SoftwareAgent .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_broadMatch> a void:Dataset ;
+    rdfs:label "Property Partition: broadMatch"@en ;
+    void:property skos:broadMatch ;
+    void:triples 4 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_comment> a void:Dataset ;
+    rdfs:label "Property Partition: comment"@en ;
+    void:property rdfs:comment ;
+    void:triples 6 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_contactPoint> a void:Dataset ;
+    rdfs:label "Property Partition: contactPoint"@en ;
+    void:property dcat:contactPoint ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_creator> a void:Dataset ;
+    rdfs:label "Property Partition: creator"@en ;
+    void:property dcterms:creator ;
+    void:triples 11 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_dataset> a void:Dataset ;
+    rdfs:label "Property Partition: dataset"@en ;
+    void:property dcat:dataset ;
+    void:triples 175 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_definition> a void:Dataset ;
+    rdfs:label "Property Partition: definition"@en ;
+    void:property skos:definition ;
+    void:triples 30 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_deprecated> a void:Dataset ;
+    rdfs:label "Property Partition: deprecated"@en ;
+    void:property owl:deprecated ;
+    void:triples 3 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_description> a void:Dataset ;
+    rdfs:label "Property Partition: description"@en ;
+    void:property dcterms:description ;
+    void:triples 553 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_dist_ttl> a adms:AssetDistribution ;
+    rdfs:label "N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) TTL Distribution"@en ;
+    dcat:downloadURL "https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//index.ttl"^^xsd:anyURI ;
+    dcat:mediaType <http://www.w3.org/ns/formats/Turtle> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_endedAtTime> a void:Dataset ;
+    rdfs:label "Property Partition: endedAtTime"@en ;
+    void:property prov:endedAtTime ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_familyName> a void:Dataset ;
+    rdfs:label "Property Partition: familyName"@en ;
+    void:property foaf:familyName ;
+    void:triples 11 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_fn> a void:Dataset ;
+    rdfs:label "Property Partition: fn"@en ;
+    void:property <http://www.w3.org/2006/vcard/ns#fn> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_givenName> a void:Dataset ;
+    rdfs:label "Property Partition: givenName"@en ;
+    void:property foaf:givenName ;
+    void:triples 11 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_hasEmail> a void:Dataset ;
+    rdfs:label "Property Partition: hasEmail"@en ;
+    void:property <http://www.w3.org/2006/vcard/ns#hasEmail> ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_hasTopConcept> a void:Dataset ;
+    rdfs:label "Property Partition: hasTopConcept"@en ;
+    void:property skos:hasTopConcept ;
+    void:triples 15 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_identifier> a void:Dataset ;
+    rdfs:label "Property Partition: identifier"@en ;
+    void:property dcterms:identifier,
+        adms:identifier ;
+    void:triples 4,
+        292 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_inScheme> a void:Dataset ;
+    rdfs:label "Property Partition: inScheme"@en ;
+    void:property skos:inScheme ;
+    void:triples 15 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_isPartOf> a void:Dataset ;
+    rdfs:label "Property Partition: isPartOf"@en ;
+    void:property dcterms:isPartOf ;
+    void:triples 277 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_isReplacedBy> a void:Dataset ;
+    rdfs:label "Property Partition: isReplacedBy"@en ;
+    void:property dcterms:isReplacedBy ;
+    void:triples 4 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_isVersionOf> a void:Dataset ;
+    rdfs:label "Property Partition: isVersionOf"@en ;
+    void:property dcterms:isVersionOf ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_issued> a void:Dataset ;
+    rdfs:label "Property Partition: issued"@en ;
+    void:property dcterms:issued ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_keyword> a void:Dataset ;
+    rdfs:label "Property Partition: keyword"@en ;
+    void:property dcat:keyword ;
+    void:triples 6 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_label> a void:Dataset ;
+    rdfs:label "Property Partition: label"@en ;
+    void:property rdfs:label ;
+    void:triples 308 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_landingPage> a void:Dataset ;
+    rdfs:label "Property Partition: landingPage"@en ;
+    void:property dcat:landingPage ;
+    void:triples 277 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_language> a void:Dataset ;
+    rdfs:label "Property Partition: language"@en ;
+    void:property dcterms:language ;
+    void:triples 2 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_license> a void:Dataset ;
+    rdfs:label "Property Partition: license"@en ;
+    void:property dcterms:license ;
+    void:triples 276 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_mbox> a void:Dataset ;
+    rdfs:label "Property Partition: mbox"@en ;
+    void:property foaf:mbox ;
+    void:triples 4 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_modified> a void:Dataset ;
+    rdfs:label "Property Partition: modified"@en ;
+    void:property dcterms:modified ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_name> a void:Dataset ;
+    rdfs:label "Property Partition: name"@en ;
+    void:property foaf:name ;
+    void:triples 12 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_prefLabel> a void:Dataset ;
+    rdfs:label "Property Partition: prefLabel"@en ;
+    void:property skos:prefLabel ;
+    void:triples 36 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_provenance> a void:Dataset ;
+    rdfs:label "Property Partition: provenance"@en ;
+    void:property dcterms:provenance ;
+    void:triples 2 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_publisher> a void:Dataset ;
+    rdfs:label "Property Partition: publisher"@en ;
+    void:property dcterms:publisher ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_replaces> a void:Dataset ;
+    rdfs:label "Property Partition: replaces"@en ;
+    void:property dcterms:replaces ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_resource> a void:Dataset ;
+    rdfs:label "Property Partition: resource"@en ;
+    void:property dcat:resource ;
+    void:triples 275 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_rights> a void:Dataset ;
+    rdfs:label "Property Partition: rights"@en ;
+    void:property dcterms:rights ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_status> a void:Dataset ;
+    rdfs:label "Property Partition: status"@en ;
+    void:property adms:status ;
+    void:triples 2 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_theme> a void:Dataset ;
+    rdfs:label "Property Partition: theme"@en ;
+    void:property dcat:theme ;
+    void:triples 962 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_title> a void:Dataset ;
+    rdfs:label "Property Partition: title"@en ;
+    void:property dcterms:title ;
+    void:triples 283 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_type> a void:Dataset ;
+    rdfs:label "Property Partition: type"@en ;
+    void:property dcterms:type,
+        rdf:type ;
+    void:triples 314,
+        487 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_used> a void:Dataset ;
+    rdfs:label "Property Partition: used"@en ;
+    void:property prov:used ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_version> a void:Dataset ;
+    rdfs:label "Property Partition: version"@en ;
+    void:property dcat:version ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_wasAssociatedWith> a void:Dataset ;
+    rdfs:label "Property Partition: wasAssociatedWith"@en ;
+    void:property prov:wasAssociatedWith ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_wasGeneratedBy> a void:Dataset ;
+    rdfs:label "Property Partition: wasGeneratedBy"@en ;
+    void:property prov:wasGeneratedBy ;
+    void:triples 1 .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_wasRevisionOf> a void:Dataset ;
+    rdfs:label "Property Partition: wasRevisionOf"@en ;
+    void:property prov:wasRevisionOf ;
+    void:triples 1 .
+
+wgs: a voaf:Vocabulary ;
+    rdfs:label "wgs Vocabulary"@en ;
+    vann:preferredNamespacePrefix "wgs"^^xsd:string ;
+    vann:preferredNamespaceUri "https://www.w3.org/2003/01/geo/wgs84_pos#"^^xsd:anyURI ;
+    voaf:usageInDataset <https://www.w3.org/2003/01/geo/wgs84_pos#_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> .
+
+skos: a voaf:Vocabulary ;
+    rdfs:label "skos Vocabulary"@en ;
+    vann:preferredNamespacePrefix "skos"^^xsd:string ;
+    vann:preferredNamespaceUri "http://www.w3.org/2004/02/skos/core#"^^xsd:anyURI ;
+    voaf:usageInDataset <http://www.w3.org/2004/02/skos/core#_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> .
+
+dcat: a voaf:Vocabulary ;
+    rdfs:label "DCAT Vocabulary"@en ;
+    vann:preferredNamespacePrefix "dcat"^^xsd:string ;
+    vann:preferredNamespaceUri "http://www.w3.org/ns/dcat#"^^xsd:anyURI ;
+    voaf:usageInDataset <http://www.w3.org/ns/dcat#_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> .
+
+prov: a voaf:Vocabulary ;
+    rdfs:label "W3C Provenance Ontology"@en ;
+    vann:preferredNamespacePrefix "prov"^^xsd:string ;
+    vann:preferredNamespaceUri "http://www.w3.org/ns/prov#"^^xsd:anyURI ;
+    voaf:usageInDataset <http://www.w3.org/ns/prov#_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> .
+
+foaf: a voaf:Vocabulary ;
+    rdfs:label "Friend Of A Friend Ontology"@en ;
+    vann:preferredNamespacePrefix "foaf"^^xsd:string ;
+    vann:preferredNamespaceUri "http://xmlns.com/foaf/0.1/"^^xsd:anyURI ;
+    voaf:usageInDataset <http://xmlns.com/foaf/0.1/_N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_occ> .
+
+foaf:Person rdfs:label "Person"@en .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> a void:Dataset,
+        adms:Asset ;
+    rdfs:label "N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)"@en ;
+    vext:averageLiteralLength 232 ;
+    vext:averageObjectIRILength 46 ;
+    vext:averagePropertyIRILength 36 ;
+    vext:averageSubjectIRILength 48 ;
+    vext:datatypes 2 ;
+    vext:distinctBlankNodes 0 ;
+    vext:distinctIRIReferences 2212 ;
+    vext:distinctLiterals 1168 ;
+    vext:distinctRDFNodes 3380 ;
+    vext:languages 2 ;
+    vext:propertyClasses 0 ;
+    dc:language <http://www.lexvo.org/page/iso639-1/de> ;
+    dcterms:modified "2026-08-05T10:20:38"^^xsd:dateTime ;
+    dcterms:subject <http://dbpedia.org/resource/Location>,
+        <http://dbpedia.org/resource/OGC_GeoSPARQL>,
+        <http://dbpedia.org/resource/Time>,
+        <http://www.wikidata.org/entity/Q121810372>,
+        foaf:Person ;
+    dcterms:title "N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)"@en ;
+    vann:preferredNamespacePrefix "base"^^xsd:string ;
+    vann:preferredNamespaceUri "https://w3id.org/n4o-metadata/prov-matrix/"^^xsd:anyURI ;
+    void:classPartition <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_Activity>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_Catalog>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_Collection>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_Concept>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_ConceptScheme>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_Dataset>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_Entity>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_Group>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_Kind>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_Organization>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_Person>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_Resource>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_SoftwareAgent> ;
+    void:classes 13 ;
+    void:dataDump <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//index.ttl> ;
+    void:distinctObjects 1844 ;
+    void:distinctSubjects 323 ;
+    void:entities 302 ;
+    void:feature <http://www.w3.org/ns/formats/RDFa>,
+        <http://www.w3.org/ns/formats/Turtle> ;
+    void:properties 45 ;
+    void:propertyPartition <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_broadMatch>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_comment>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_contactPoint>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_creator>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_dataset>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_definition>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_deprecated>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_description>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_endedAtTime>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_familyName>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_fn>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_givenName>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_hasEmail>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_hasTopConcept>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_identifier>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_inScheme>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_isPartOf>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_isReplacedBy>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_isVersionOf>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_issued>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_keyword>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_label>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_landingPage>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_language>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_license>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_mbox>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_modified>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_name>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_prefLabel>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_provenance>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_publisher>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_replaces>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_resource>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_rights>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_status>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_theme>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_title>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_type>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_used>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_version>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_wasAssociatedWith>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_wasGeneratedBy>,
+        <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_wasRevisionOf> ;
+    void:triples 5460 ;
+    void:uriSpace "https://w3id.org/n4o-metadata/prov-matrix/"^^xsd:string ;
+    void:vocabulary vext:,
+        dcam:,
+        dcmitype:,
+        dc:,
+        dcterms:,
+        qb:,
+        vann:,
+        voaf:,
+        void:,
+        doap:,
+        geo:,
+        rdf:,
+        rdfs:,
+        xsd:,
+        owl:,
+        skos:,
+        time:,
+        xml:,
+        adms:,
+        csvw:,
+        dcat:,
+        prof:,
+        odrl:,
+        org:,
+        prov:,
+        sh:,
+        sosa:,
+        ssn:,
+        foaf:,
+        brick:,
+        schema:,
+        wgs: ;
+    dcat:distribution <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_dist_ttl> ;
+    dcat:keyword "Location"@en,
+        "OGC GeoSPARQL"@en,
+        "Person"@en,
+        "Q121810372"@en,
+        "Time"@en ;
+    dcat:landingPage <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod/> ;
+    foaf:homepage <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod/> ;
+    foaf:page <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//index.html> .
+

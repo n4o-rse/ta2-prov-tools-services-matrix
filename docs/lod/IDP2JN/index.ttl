@@ -1,0 +1,25 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/IDP2JN> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Europeana"@de ;
+    dcterms:description "Europäische Kultursuchmaschine - Europas digitales Kulturerbe entdecken - Kunst, Bücher, Filme und Musik von Tausenden von Kulturinstitutionen durchsuchen, speichern und teilen. Neben Web-Seiten werden auch APIs angeboten."@de,
+        "European Culture Search Engine - Discover Europe's digital cultural heritage - Search, save, and share art, books, films, and music from thousands of cultural institutions. In addition to websites, APIs are also available."@en ;
+    dcterms:identifier "IDP2JN" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Europeana"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.europeana.eu/de> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181>,
+        <http://www.wikidata.org/entity/Q7991> .
+

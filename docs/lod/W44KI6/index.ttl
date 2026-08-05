@@ -1,0 +1,26 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/W44KI6> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Netzwerk Provenienzforschung in Niedersachsen"@de ;
+    dcterms:description "Das Netzwerk Provenienzforschung in Niedersachsen wurde 2015 vom Land Niedersachsen mit der Absicht initiiert, auf Landesebene Kompetenzen zu bündeln und mit dem Deutschen Zentrum Kulturgutverluste zu verzahnen. Das Netzwerk wird von einer Lenkungsgruppe unter Vorsitz des Niedersächsischen Ministeriums für Wissenschaft und Kultur gesteuert. Zu den Mitgliedern zählen Museen und Universitäten in Niedersachsen, der Museumsverband Niedersachsen und Bremen e. V. sowie Bibliotheken, Archive und Landschaftsverbände. Die Koordinationsstelle des Netzwerks hat ihren Sitz am Niedersächsischen Landesmuseum Hannover und richtet thematische Schwerpunkte auf NS-Raubgut und Sammlungsgut aus kolonialen Kontexten aus. Auf der Webseite informiert die Koordinierungsstelle über die Aktivitäten des Netzwerks, Termine und aktuelle Nachrichten und listet Links zum Themenfeld der Provenienzforschung auf."@de,
+        "The Netzwerk Provenienzforschung in Niedersachsen was launched in 2015 by the State of Lower Saxony with the aim of pooling expertise at state level and coordinating efforts with the Deutsches Zentrum Kulturgutverluste. The network is steered by a steering group chaired by the Lower Saxony Ministry of Science and Culture. Its members include museums and universities in Lower Saxony, the Museumsverband Niedersachsen und Bremen e. V. (Museum Association of Lower Saxony and Bremen), as well as libraries, archives and regional associations. The network’s coordination office is based at the Lower Saxony State Museum in Hanover and focuses on Nazi-looted art and collections from colonial contexts. On its website, the coordination office provides information on the network’s activities, upcoming events and the latest news, and lists links relating to the field of provenance research."@en ;
+    dcterms:identifier "W44KI6" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Netzwerk Provenienzforschung in Niedersachsen"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493107> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.provenienzforschung-niedersachsen.de> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181>,
+        <http://www.wikidata.org/entity/Q7991> .
+

@@ -1,0 +1,22 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/YL088V> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "\"Red Flag\" Namen"@de ;
+    dcterms:description "Die Art Looting Investigation Unit (ALIU), eine von der US-Regierung eingerichtete Spezialeinheit unter dem Dach des damaligen Nachrichtendienstes Office of Strategic Services (OSS), produzierte zwischen 1945 und 1946 eine Reihe von Berichten zum NS-Kulturgutraub - darunter eine Liste beteiligter Personen und Körperschaften, die sogenannten Red Flag Names. Sie enthält insbesondere deutsche Kunsthändler, die nachweislich mit dem NS-Kulturgutraub in Zusammenhang stehen. Diese Liste bildet bis heute die Grundlage für erste Verdachtsmomente hinsichtlich NS-Raubgut. Auf der Seite von Looted Art gibt es eine PDF zum Download der Namensliste."@de,
+        "The Art Looting Investigation Unit (ALIU), a special unit established by the US government under the auspices of the then intelligence agency, the Office of Strategic Services (OSS), produced a series of reports on Nazi looting of cultural property between 1945 and 1946 – including a list of individuals and organisations involved, known as the ‘Red Flag Names’. In particular, it includes German art dealers who can be proven to have been involved in Nazi looting of cultural property. To this day, this list forms the basis for initial suspicions regarding Nazi-looted art. The Lootedart website contains a PDF of the names list."@en ;
+    dcterms:identifier "YL088V" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "\"Red Flag\" Namen"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136>,
+        <http://www.wikidata.org/entity/Q17637604> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.lootedart.com/MVI3RM469661> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175> .
+

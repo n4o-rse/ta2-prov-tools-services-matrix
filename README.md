@@ -1,7 +1,7 @@
 # ta2-prov-tools-services-matrix
 
 [![Build](https://github.com/n4o-rse/ta2-prov-tools-services-matrix/actions/workflows/build.yml/badge.svg)](https://github.com/n4o-rse/ta2-prov-tools-services-matrix/actions/workflows/build.yml)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17151594.svg)](https://doi.org/10.5281/zenodo.17151594)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.17151594-1682D4.svg)](https://doi.org/10.5281/zenodo.17151594)
 [![Daten: CC BY 4.0](https://img.shields.io/badge/Daten-CC%20BY%204.0-blue.svg)](LICENSE-DATA)
 [![Code: MIT](https://img.shields.io/badge/Code-MIT-green.svg)](LICENSE)
 
@@ -14,7 +14,7 @@ Dieses Repository enthält die redaktionellen Daten und die Pipeline, die daraus
 alle publizierten Formate erzeugt: Tabelle, JSON, RDF-Graph, den Export für das
 Frontend und eine formatierte Excel-Arbeitsmappe als Vorlage für das PDF.
 
-- **Version 2**, 276 Einträge, deutsch und englisch
+- **Version 2**, 275 Einträge, deutsch und englisch
 - **Version 1** liegt unverändert in [`v1/`](v1/) und ist unter
   [10.5281/zenodo.17151595](https://doi.org/10.5281/zenodo.17151595) zitierbar
 - Frontend: <https://tools.wissenschaftliche-sammlungen.de/pronto/>
@@ -44,34 +44,42 @@ Warnungen und SHACL-Verstößen Build-Fehler).
 ## Struktur
 
 ```
-config/
-  columns.yaml     Spaltenmodell: Slug ↔ Excel-Header ↔ Wikidata ↔ DCAT-Klasse
-  metadata.yaml    Katalog-Metadaten (DCAT), zweisprachig, mit DOIs
-  shapes.ttl       SHACL-Gate für den erzeugten Graphen
-  queries.yaml     die Beispielabfragen (eine Quelle, drei Ausgaben)
-data/
-  raw/             der Excel-Export aus dem Google-Spreadsheet (Eingabe)
-  id_registry.csv  jede je vergebene ID, inkl. zurückgezogener  (versioniert!)
-  source_fingerprint.json   Form des letzten Exports, für die Änderungsprüfung
-py/
-  main.py          einziger Einstiegspunkt (Phasen-Orchestrator)
-  n4o_paths.py     Pfadkonstanten
-  n4o_identifiers.py  der ID-Pool und die Platzhalter-Codes
-  n4o_repro.py     byte-reproduzierbare .xlsx-Ausgabe
-  build_data.py    Excel → CSV/JSON, Validierung, IDs, Reports
-  build_rdf.py     CSV → Turtle
-  build_pronto.py  CSV → Frontend-Export
-  build_xlsx.py    CSV → formatierte Arbeitsmappe
-  build_docs.py    → docs/index.html, docs/filter.html, docs/downloads/
-  build_sparql.py  config/queries.yaml → docs/sparql.html, *.rq, qmd/
-  build_model_docs.py → docs/schema.html, docs/model.html und beide als .md
-  templates/       Jinja2-Templates und das zentrale style.css
-dist/              generiert; die publizierten Artefakte
-docs/              generiert; die GitHub-Pages-Seite
-qmd/               generiert; quarto-live-Fassung der Abfrageseite
-reports/           generiert; Build-Log, Validierung, v1-Diff, Sheet-To-do
-v1/                eingefroren, exakt wie publiziert — wird nie neu gebaut
+.
+├── config/
+│   ├── columns.yaml           Spaltenmodell: Slug ↔ Excel-Header ↔ Wikidata ↔ DCAT
+│   ├── metadata.yaml          Katalog-Metadaten (DCAT), zweisprachig, mit DOIs
+│   ├── shapes.ttl             SHACL-Gate für den erzeugten Graphen
+│   └── queries.yaml           die Beispielabfragen (eine Quelle, drei Ausgaben)
+├── data/
+│   ├── raw/                   der Excel-Export aus dem Google-Sheet (Eingabe)
+│   ├── id_registry.csv        jede je vergebene ID — auch zurückgezogene
+│   └── source_fingerprint.json  Form des letzten Exports, für die Änderungsprüfung
+├── py/
+│   ├── main.py                einziger Einstiegspunkt (Phasen-Orchestrator)
+│   ├── n4o_paths.py           Pfadkonstanten
+│   ├── n4o_identifiers.py     der ID-Pool und die Platzhalter-Codes
+│   ├── n4o_repro.py           byte-reproduzierbare .xlsx-Ausgabe
+│   ├── build_data.py          Excel → CSV/JSON, Validierung, IDs, Reports
+│   ├── build_rdf.py           CSV → Turtle
+│   ├── build_pronto.py        CSV → Frontend-Export
+│   ├── build_xlsx.py          CSV → formatierte Arbeitsmappe
+│   ├── build_docs.py          → docs/index.html, docs/filter.html, downloads/
+│   ├── build_sparql.py        queries.yaml → docs/sparql.html, *.rq, qmd/
+│   ├── build_model_docs.py    → docs/schema.html, docs/model.html, beide als .md
+│   └── templates/             Jinja2-Templates und das zentrale style.css
+├── dist/                      generiert; die publizierten Artefakte
+├── docs/                      generiert; die GitHub-Pages-Seite
+│   └── lod/                   von der CI erzeugt; die Linked-Data-Ansicht
+├── qmd/                       generiert; quarto-live-Fassung der Abfrageseite
+├── reports/                   generiert; Build-Log, Validierung, v1-Diff, To-do
+└── v1/                        eingefroren, exakt wie publiziert
 ```
+
+`data/id_registry.csv` und `data/source_fingerprint.json` sind zwar erzeugt,
+gehören aber ins Git: das Register ist die Autorität darüber, welche Codes je
+vergeben wurden, und ohne den Fingerabdruck kann der Build nicht erkennen, dass
+ein älterer Excel-Export eingespielt wurde. `reports/` dagegen steht in der
+`.gitignore` — die Logs tragen Zeitstempel und wären nach jedem Lauf geändert.
 
 ## Der Workflow für eine Aktualisierung
 
@@ -176,8 +184,13 @@ der dritten Änderung falsch, und falsche Doku ist schlimmer als keine, weil man
 ihr glaubt. Es gibt sie zusätzlich als Markdown unter
 `docs/downloads/matrix-v2-{schema,model}.md`.
 
-Die Ontologie-Dokumentation unter `docs/ontology/` erzeugt die
-SPARQL-Unicorn-CI aus `dist/matrix-v2.ttl`, nicht diese Pipeline.
+Unter `docs/lod/` liegt zusätzlich eine durchklickbare Linked-Data-Ansicht des
+Graphen. Sie wird nicht von dieser Pipeline erzeugt, sondern von
+`.github/workflows/lod.yml` mit dem SPARQL-Unicorn-Generator, sobald sich
+`dist/matrix-v2.ttl` ändert — und **in das Repository committet**, nicht in
+einen Deployment-Branch geschoben. GitHub Pages bedient sich damit aus genau
+einem Verzeichnis, `main:/docs`, und alles Publizierte ist im Repository
+nachlesbar und wird mit dem Zenodo-Release archiviert.
 
 Lokal ansehen — die Seiten brauchen HTTP, über `file://` blockiert der Browser
 das Laden der Daten:

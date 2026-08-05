@@ -1,0 +1,21 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/CG66KS> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Tagging Objects from Colonial Contexts: A Decision Tree for Natural History Collections"@de ;
+    dcterms:description "Vorstellung eines Entscheidungsbaums, um Objekte kolonialer Provenienz in naturkundlichen Sammlungen zu identifizieren. Der Entscheidungsprozess umfasst Mindestkategorien von Informationen („Locality“, „Date“, „Supplier“) und notwendige Metadaten zur Bestätigung eines kolonialen Kontextes. Der dreistufige Ansatz „Identify“, „Check“ und „Tag“ gestattet eine Anwendung für diverse Sammlungen, erleichtert Arbeitsabläufe für die Kennzeichnung und schafft Grundlagen für eine verantwortungsvolle Digitalisierung. Kaiser, K., & Madruga, C. (2024). Tagging Objects from Colonial Contexts: A Decision Tree for Natural History Collections. Working Paper Deutsches Zentrum Kulturgutverluste, 7. https://doi.org/10.25360/01-2024-00005"@de,
+        "\"Presentation of a decision tree for identifying objects of colonial provenance in natural history collections. The decision-making process includes minimum categories of information (“Locality,” “Date,” “Supplier”) and necessary metadata to confirm a colonial context. The three-step approach—“Identify,” “Check,” and “Tag”—enables application across diverse collections, streamlines workflows for tagging, and lays the groundwork for responsible digitization. Kaiser, K., & Madruga, C. (2024). Tagging Objects from Colonial Contexts: A Decision Tree for Natural History Collections. Working Paper Deutsches Zentrum Kulturgutverluste, 7. https://doi.org/10.25360/01-2024-00005 \""@en ;
+    dcterms:identifier "CG66KS" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Tagging Objects from Colonial Contexts: A Decision Tree for Natural History Collections"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q17637604> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://perspectivia.net/receive/pnet_mods_00006499> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q7991> .
+

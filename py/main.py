@@ -41,7 +41,8 @@ import io
 import os
 import sys
 import time
-from contextlib import redirect_stdout
+import traceback
+from contextlib import redirect_stderr, redirect_stdout
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -86,24 +87,39 @@ def run_step(name: str, module: str, func: str, argv: list[str],
 
     Steps parse ``sys.argv`` themselves, so it is set for the duration of the
     call and restored afterwards. Returns (ok, seconds, captured output).
+
+    Whatever happens, the reason a step failed ends up in the returned text —
+    including the traceback, and including the message of a ``SystemExit``,
+    which a step raises to abort with an explanation. An earlier version put the
+    exception into the buffer only when output was being captured, so under
+    ``--verbose`` a failing step printed a bare "FAILED" and nothing else. That
+    is precisely the setting CI runs in, so the one place the message was needed
+    was the one place it was thrown away.
     """
     started = time.perf_counter()
     saved_argv = sys.argv
     buffer = io.StringIO()
+
+    def finish(ok: bool, extra: str = "") -> tuple[bool, float, str]:
+        text = buffer.getvalue()
+        if extra:
+            text = (text + "\n" + extra) if text else extra
+        return ok, time.perf_counter() - started, text
+
     try:
         sys.argv = [f"{module}.py", *argv]
         entry = getattr(importlib.import_module(module), func)
         if verbose:
             code = entry(**kwargs)
         else:
-            with redirect_stdout(buffer):
+            with redirect_stdout(buffer), redirect_stderr(buffer):
                 code = entry(**kwargs)
-        return code in (0, None), time.perf_counter() - started, buffer.getvalue()
+        return finish(code in (0, None))
     except SystemExit as exc:
-        return exc.code in (0, None), time.perf_counter() - started, buffer.getvalue()
-    except Exception as exc:                      # noqa: BLE001 — report and stop
-        out = buffer.getvalue() + f"\n{type(exc).__name__}: {exc}\n"
-        return False, time.perf_counter() - started, out
+        ok = exc.code in (0, None)
+        return finish(ok, "" if ok else f"SystemExit: {exc}")
+    except Exception:                             # noqa: BLE001 — report and stop
+        return finish(False, traceback.format_exc())
     finally:
         sys.argv = saved_argv
 
@@ -158,7 +174,11 @@ def main() -> int:
                                        kwargs, args.verbose)
         results.append((phase, name, ok, seconds))
         if not ok:
-            if output and not args.verbose:
+            # Printed even under --verbose: in verbose mode the step's own
+            # output goes straight to the terminal, but the exception is
+            # captured here, so without this the log ends at "FAILED" and says
+            # nothing about why.
+            if output:
                 print(output.rstrip())
             print(f"  -> FAILED  ({seconds:.1f}s)\n")
             break                                 # later phases read this one

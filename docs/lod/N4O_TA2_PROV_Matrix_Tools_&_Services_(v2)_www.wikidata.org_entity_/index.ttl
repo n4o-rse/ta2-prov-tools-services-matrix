@@ -1,0 +1,22 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.wikidata.org_entity_> a void:Linkset,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - Wikidata Entities (wde:)"@en ;
+    void:linkPredicate dcterms:isReplacedBy,
+        dcterms:type,
+        skos:hasTopConcept,
+        dcat:theme ;
+    void:objectsTarget <http://www.wikidata.org/entity/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 4,
+        15,
+        314,
+        962 .
+

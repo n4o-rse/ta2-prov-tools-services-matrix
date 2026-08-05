@@ -1,0 +1,20 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/Y2E9KZ> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "NS-Provenienzforschung und Restitution an Bibliotheken (2017)"@de ;
+    dcterms:description "Das Buch bietet BibliotheksmitarbeiterInnen und Interessierten ein Grundverständnis der Problematik und das Rüstzeug, um bedenkliche Fälle in der alltäglichen Arbeit zu erkennen und zu behandeln. Es zeigt, wie Provenienzforschung in die Organisation integriert werden kann, wie betroffene Bücher sowie die rechtmäßigen EigentümerInnen identifiziert werden können, wie die einzelnen Fälle und Exemplare bearbeitet werden und wie wichtig dabei die Verbreitung der Forschungsergebnisse und die Vernetzung mit anderen ist. Zitiervorschlag: Alker, S., Bauer, B., & Stumpf, M. (2016). NS-Provenienzforschung und Restitution an Bibliotheken. In NS-Provenienzforschung und Restitution an Bibliotheken. De Gruyter. https://doi-1org-1007ec9kf0852.erf.sbb.spk-berlin.de/10.1515/978311031863"@de,
+        "This book offers library staff and interested individuals a fundamental understanding of the issues at hand, as well as the practical tools necessary to identify and address problematic cases in their daily work. It demonstrates how provenance research can be integrated into an institution’s organizational structure; how affected books and their rightful owners can be identified; how individual cases and specific copies are processed; and the critical importance of disseminating research findings and networking with others in this process. Suggested Citation: Alker, S., Bauer, B., & Stumpf, M. (2016). NS-Provenienzforschung und Restitution an Bibliotheken. In NS-Provenienzforschung und Restitution an Bibliotheken. De Gruyter. https://doi-1org-1007ec9kf0852.erf.sbb.spk-berlin.de/10.1515/978311031863"@en ;
+    dcterms:identifier "Y2E9KZ" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "NS-Provenienzforschung und Restitution an Bibliotheken (2017)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q17637604> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://doi.org/10.1515/9783110318630> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175> .
+

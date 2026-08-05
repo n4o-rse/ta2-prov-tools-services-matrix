@@ -1,0 +1,24 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/KUV8ZV> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Blumenbach online"@de ;
+    dcterms:description "Das Projekt „Johann Friedrich Blumenbach – Online“ bearbeitet die Publikationen und die naturhistorischen Sammlungen des Göttinger Naturforschers Johann Friedrich Blumenbach (1752–1840). Ziel ist eine digitale Ausgabe seiner Werke und der erhaltenen Sammlungsobjekte. „Johann Friedrich Blumenbach – Online“ ist ein Langzeitprojekt im Rahmen des Akademienprogramms der Union der deutschen Akademien der Wissenschaften, angesiedelt bei der Niedersächsischen Akademie der Wissenschaften zu Göttingen. Die Internetseite informiert über J. F. Blumenbach und über Online-Ressourcen für die Blumenbach-Forschung, stellt die bisher erarbeiteten Materialien in einer vorläufigen Form zur Verfügung und präsentiert das Projekt."@de,
+        "The project \"Johann Friedrich Blumenbach – Online\" focuses on the publications and natural history collections of the Göttingen naturalist Johann Friedrich Blumenbach (1752–1840). Its objective is to produce a digital edition of his works and of the surviving collection objects. \"Johann Friedrich Blumenbach – Online\" is a long-term project conducted within the framework of the Academies Programme of the Union of the German Academies of Sciences and Humanities, hosted by the Göttingen Academy of Sciences and Humanities in Lower Saxony. The website provides information about J. F. Blumenbach and online resources for Blumenbach research, makes the materials compiled to date available in a preliminary form, and presents the project itself."@en ;
+    dcterms:identifier "KUV8ZV" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Blumenbach online"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://blumenbach-online.de/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q7991> .
+

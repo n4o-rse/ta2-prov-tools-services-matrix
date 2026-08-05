@@ -1,0 +1,22 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/D0SI4T> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Basel Mission Archives (Mission 21)"@de ;
+    dcterms:description "Basel Mission Archives bietet Zugang zu einer großen Auswahl an digitalisiertem Bild- und Kartenmaterial sowie zu umfassenden Katalogdaten des Basler Missionsarchivs: rund 30.000 Bilder, 6.700 Karten, Skizzen und Pläne sowie detaillierte Verweise auf umfangreiches Schriftgut. Die Website ist ein interaktives Recherchetool für die breite Öffentlichkeit und die internationale wissenschaftliche Gemeinschaft und eröffnet den Zugang zu einer bedeutenden Quellenbasis für die Geschichte des 19. und 20. Jahrhunderts."@de,
+        "Basel Mission Archives provides access to a wide selection of digitized images and maps, as well as comprehensive catalog data from the Basel Mission Archives: approximately 30,000 images, 6,700 maps, sketches, and plans, along with detailed references to extensive written records. The website is an interactive research tool for the general public and the international academic community, providing access to a significant source base for the history of the 19th and 20th centuries."@en ;
+    dcterms:identifier "D0SI4T" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Basel Mission Archives (Mission 21)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.bmarchives.org/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493176> .
+

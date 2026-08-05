@@ -1,0 +1,21 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/NQYTW6> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Historisch-biographische Hilfsmittel: Universitäten - für die Neue Deutsche Biographie"@de ;
+    dcterms:description "Sammlung von Links zu digitalen biographisch-historischen Hilfsmitteln für den akademischen Bereich. Die Übersicht (Stand 2020) enthält digitalisierte Professorenkataloge und Matrikelverzeichnisse von Universitäten v.a. aus Deutschland, aber vereinzelt auch aus den Niederlanden, Frankreich, Italien und Österreich. Außerdem finden sich dort auch Gelehrtenlexika, Verzeichnisse von Ehrendoktorwürden und Gedenkbücher für Opfer nationalsozialistischer Verfolgung."@de,
+        "A collection of links to digital biographical-historical resources for academic use. The overview (as of 2020) includes digitized catalogues of professors and student registries from universities primarily in Germany, but also, in some cases, from the Netherlands, France, Italy, and Austria. It also features scholarly encyclopedias, lists of honorary doctorates, and memorial books for victims of Nazi persecution."@en ;
+    dcterms:identifier "NQYTW6" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Historisch-biographische Hilfsmittel: Universitäten - für die Neue Deutsche Biographie"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q17637604> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <http://www.ndb.badw-muenchen.de/eb_univ.htm> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176> .
+

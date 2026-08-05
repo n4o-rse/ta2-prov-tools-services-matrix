@@ -1,0 +1,21 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/AUEFLK> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "German Sales Institutions"@de ;
+    dcterms:description "German Sales Institutions enthält Informationen über Institutionen (Auktionshäuser, Galerien, Antiquariate, Akteur:innen, Orte), die in den digitalisierten Auktionskatalogen der German Sales enthalten sind."@de,
+        "“German Sales Institutions” contains information about institutions (auction houses, galleries, antique dealers, key figures, locations) featured in the digitized auction catalogs of German Sales."@en ;
+    dcterms:identifier "AUEFLK" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "German Sales Institutions"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://sempub.ub.uni-heidelberg.de/gsi/de/wisski-browse> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175> .
+

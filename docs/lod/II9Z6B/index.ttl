@@ -1,0 +1,21 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/II9Z6B> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Mosse Art Research Initiative (MARI)"@de ;
+    dcterms:description "Ziel von MARI, einem Forschungsvorhaben der Mosse-Erbengemeinschaft und der Freien Universität Berlin, ist es, die Kunstsammlung von Rudolf Mosse (1843-1920) nachzuvollziehen und zu erforschen. Mosse war ein jüdischer Verleger und Kunstsammler, dessen Werke von den Nationalsozialisten entzogen wurden. Die Ergebnisse der Recherchen, u.a. zu den Kunstwerken, werden auf dem Portal präsentiert."@de,
+        "The goal of MARI, a research project of the Mosse Heirs’ Association and Freie Universität Berlin, is to trace and study the art collection of Rudolf Mosse (1843–1920). Mosse was a Jewish publisher and art collector whose works were confiscated by the Nazis. The results of the research, including information on the artworks, are presented on the portal."@en ;
+    dcterms:identifier "II9Z6B" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Mosse Art Research Initiative (MARI)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.mari-portal.de> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175> .
+

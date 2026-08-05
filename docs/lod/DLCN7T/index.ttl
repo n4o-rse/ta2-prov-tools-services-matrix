@@ -1,0 +1,27 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/DLCN7T> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Art & Architecture Thesaurus ® (AAT)"@de ;
+    dcterms:description "Der Art & Architecture Thesaurus ® (AAT) ist eine strukturierte Ressource vom Getty Research Institute, das zur Verbesserung des Zugangs zu Informationen über Kunst, Architektur und andere materielle Kultur genutzt werden kannn. Die Getty Vocabularies sind keine einfachen „Wertvokabulare“, sondern Wissensdatenbanken. Durch reichhaltige Metadaten und Links bieten die Getty Vocabularies leistungsstarke Kanäle für die Schaffung von Wissen, komplexe Forschung und Entdeckung für die digitale Kunstgeschichte und verwandte Disziplinen."@de,
+        "The Art & Architecture Thesaurus® (AAT) is a structured resource from the Getty Research Institute that can be used to improve access to information about art, architecture, and other material culture. The Getty Vocabularies are not merely “value vocabularies,” but knowledge databases. Through rich metadata and links, the Getty Vocabularies provide powerful channels for knowledge creation, complex research, and discovery in digital art history and related disciplines."@en ;
+    dcterms:identifier "DLCN7T" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Art & Architecture Thesaurus ® (AAT)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q1725664> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.getty.edu/research/tools/vocabularies/aat/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181>,
+        <http://www.wikidata.org/entity/Q7991> .
+

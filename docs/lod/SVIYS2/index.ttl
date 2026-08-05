@@ -1,0 +1,24 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/SVIYS2> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Archivführer zur deutschen Kolonialzeit"@de ;
+    dcterms:description "Deutschlands koloniale Vergangenheit hat vielfältige Spuren in den Archiven hinterlassen. Ziel dieses Projekts ist es, diese Spuren zusammenzufassen und mit Informationen zu den Orten, Akteuren, Objekten und Ereignissen zu verknüpfen. Dieses Projekt der Fachhochschule Potsdam ist ein auf Wikidata basierendes Online-Portal, das Informationen aus verschiedenen Archiven zusammenführt. Das Tool „Deutsche Schreibmaschine“ hilft Ihnen, die deutsche Schrift zu entziffern."@de,
+        "Germany’s colonial past has left a wide variety of traces in the archives. The goal of this project is to compile these traces and link them to information about the locations, people, objects, and events involved. This project by the Potsdam University of Applied Sciences is a Wikidata-based online portal that brings together information from various archives. The “Deutsche Schreibmaschine” tool helps you decipher German handwriting."@en ;
+    dcterms:identifier "SVIYS2" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Archivführer zur deutschen Kolonialzeit"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://archivfuehrer-kolonialzeit.de/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q7991> .
+

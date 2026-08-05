@@ -1,0 +1,21 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/SB8D7Q> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Holocaust Claims Processing Office (HCPO)"@de ;
+    dcterms:description "Das 1997 gegründete HCPO setzt sich für Opfer des Holocaust und deren Erben ein. Es strebt die gerechte Rückgabe von Vermögenswerten (z.B. Kunstwerke) an die ursprünglichen Eigentümer:innen an und fungiert somit als Brücke zwischen den Anspruchsteller:innen und den verschiedenen internationalen Entschädigungsorganisationen sowie den aktuellen Inhaber:innen von Vermögenswerten."@de,
+        "Founded in 1997, the HCPO advocates for Holocaust victims and their heirs. It seeks the just restitution of assets (e.g., works of art) to their original owners and thus serves as a bridge between claimants and the various international restitution organizations, as well as the current holders of the assets."@en ;
+    dcterms:identifier "SB8D7Q" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Holocaust Claims Processing Office (HCPO)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493107> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.dfs.ny.gov/consumers/holocaust_claims> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175> .
+

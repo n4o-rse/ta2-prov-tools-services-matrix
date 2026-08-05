@@ -1,0 +1,25 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/RTWFJM> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "artresearch.net"@de ;
+    dcterms:description "Die Plattform artresearch.net beinhaltet die Fotosammlungen von PHAROS, einem internationalen Zusammenschlussvon von derzeit zwölf kunsthistorischen Fotoarchiven in Europa und Nordamerika.PHAROS hat sich zum Ziel gesetzt, eine frei zugängliche digitale Forschungsplattform zu schaffen, die einen interoperablen Zugang zu Millionen von Fotoarchivbildern und zugehörigen wissenschaftlichen Dokumentationen bietet."@de,
+        "The artresearch.net platform houses the photo collections of PHAROS, an international consortium of currently twelve art-historical photo archives in Europe and North America. PHAROS aims to create a freely accessible digital research platform that provides interoperable access to millions of images from photo archives and associated scholarly documentation."@en ;
+    dcterms:identifier "RTWFJM" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "artresearch.net"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://artresearch.net/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181> .
+

@@ -1,0 +1,2049 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix ns1: <http://www.w3.org/ns/solid/terms#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl> a <http://www.w3.org/ns/ldp#RDFResource>,
+        ns1:ListedDocument,
+        ns1:TypeIndex ;
+    rdfs:label "Public Type Index"@en ;
+    rdfs:comment "This Document contains a list of links to other Documents, along with the type of data that is to be included in those Documents"@en ;
+    rdfs:member <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#0000-0002-3246-3531>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#0000-0003-1349-2131>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#0009-0007-8926-5388>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#A0490U_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#A0490U_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#A0FPIT_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#A0FPIT_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#A97Q6Z_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#A97Q6Z_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#AD44PD_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#AD44PD_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#ADER6R_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#ADER6R_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#AFK28O_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#AFK28O_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#APADYR>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#ATIXOG>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#AUEFLK_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#AUEFLK_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#AXAL69>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#AZIKVC_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#AZIKVC_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Activity>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Activity_collection>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#B07WEJ>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#B3351Y_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#B3351Y_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#B7OLG6_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#B7OLG6_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#BB2DUO_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#BB2DUO_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#BBQB01_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#BBQB01_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#BFFSF7_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#BFFSF7_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#BFJE57>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#BGJYK5_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#BGJYK5_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#BNHR9R_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#BNHR9R_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#BT1CIR_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#BT1CIR_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#BTOFRG_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#BTOFRG_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#BXCKBE_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#BXCKBE_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#C73G16>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#CBF5S4>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#CG66KS>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#CGHQCS>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#CK7PIB>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#CPPBM5_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#CPPBM5_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#CZDU2G_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#CZDU2G_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Catalog>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Catalog_collection>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Collection>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Concept>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#ConceptScheme>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#ConceptScheme_collection>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Concept_collection>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#D0SI4T_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#D0SI4T_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#D2PC9B_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#D2PC9B_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#D6NTL3_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#D6NTL3_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#D6TJWB>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#DAGKBV>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#DAOQKE_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#DAOQKE_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#DLCN7T_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#DLCN7T_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#DLMWN1_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#DLMWN1_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#DOF1Y0>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#DTSHQ3>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#DZRME1_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#DZRME1_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Dataset>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Dataset_collection>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#E0IE75>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#E0P693>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#E5W9BC_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#E5W9BC_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#EA7BQO_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#EA7BQO_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#EG6L98_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#EG6L98_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#EL52VD_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#EL52VD_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#EVHJ63_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#EVHJ63_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Entity>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Entity_collection>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#F593UE>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#F6XOKY>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#FBGGIF_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#FBGGIF_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#FBOY2E_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#FBOY2E_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#FC693T_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#FC693T_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#FSUN7X_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#FSUN7X_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#FXUH5B_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#FXUH5B_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#G0YTCB_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#G0YTCB_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#G51RXW>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#G5R4TQ_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#G5R4TQ_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#GBU3JV_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#GBU3JV_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#GGVQLG>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#GUD81T>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#GVN0JQ_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#GVN0JQ_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Group>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#H16E7O_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#H16E7O_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#H16M8D_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#H16M8D_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#H1OJVU_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#H1OJVU_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#H2822O>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#HJ602T>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#HNPN69_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#HNPN69_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#HO4BLV_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#HO4BLV_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#HQPUHX>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#HSZK1U_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#HSZK1U_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#HU19AA_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#HU19AA_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#HZUO1H_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#HZUO1H_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#I86PSN_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#I86PSN_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#IBUA1A_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#IBUA1A_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#IBWGR6_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#IBWGR6_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#IDP2JN_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#IDP2JN_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#II9Z6B_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#II9Z6B_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#IIA9LB>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#IJR6I0_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#IJR6I0_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#ILBUPS_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#ILBUPS_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#ILU941_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#ILU941_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#IN65B8_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#IN65B8_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#IQ3GP2>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#ITM7ZX>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#IVXK0K>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#IYR4HC_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#IYR4HC_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#IZMSKQ_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#IZMSKQ_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#IZOTK5>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#J603A1>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#J6C5UK>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#J9KMGB>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#JDSXZC_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#JDSXZC_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#JF2OAR>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#JNQ35F>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#JREAD3_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#JREAD3_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#JS950W_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#JS950W_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#K077DZ>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#K5ES6E_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#K5ES6E_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#K5GAOS_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#K5GAOS_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#K7SN51_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#K7SN51_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#KFH87J>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#KFHAK9>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#KGIKGS_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#KGIKGS_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#KHXINC_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#KHXINC_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#KK8KZ5_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#KK8KZ5_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#KMIIUX>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#KRZZHH>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#KU5E0O_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#KU5E0O_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#KU7V30_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#KU7V30_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#KUO3J7_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#KUO3J7_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#KUUBHA_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#KUUBHA_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#KUV8ZV_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#KUV8ZV_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Kind>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Kind_collection>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#L1YTDU_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#L1YTDU_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#L2C65C_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#L2C65C_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#L5A6H9_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#L5A6H9_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#LCP1O1_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#LCP1O1_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#LEL4KZ_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#LEL4KZ_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#LL972U>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#LNYOFV>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#LONMJG>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#LWBAS6_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#LWBAS6_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#LWPBD1>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#M5QXWC_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#M5QXWC_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#M5VK4G_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#M5VK4G_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#M6K4JV_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#M6K4JV_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#MGQD3K_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#MGQD3K_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#MII4VK_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#MII4VK_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#MIISVM>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#MJ97V5_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#MJ97V5_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#MSRCHE>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#MUS2Z0_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#MUS2Z0_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#MXH83G_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#MXH83G_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#MXLMB9>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#MZ5VWG_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#MZ5VWG_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#MZJD4Q>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#N2XG9M>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#N5MOJ9_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#N5MOJ9_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#N7D6CM_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#N7D6CM_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#N84WLO>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#N8NRYC_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#N8NRYC_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#NB74LH_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#NB74LH_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#NEH625_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#NEH625_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#NERQBV>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#NF5V4K_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#NF5V4K_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#NGTKPB>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#NQYTW6>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#O03LVZ_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#O03LVZ_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#O1DLP3_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#O1DLP3_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#O601JD>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#O968YK_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#O968YK_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#O9PFNI_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#O9PFNI_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#OARVY7_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#OARVY7_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#OBH3BB_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#OBH3BB_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#OKIYL2_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#OKIYL2_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#ONLV6W_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#ONLV6W_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Organization>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#P81F6G>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#PA3709>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#PAL6KH_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#PAL6KH_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#PCDLSD_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#PCDLSD_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#PCL7J8>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#PFP0QT_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#PFP0QT_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#PHE6HT_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#PHE6HT_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#PI046O_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#PI046O_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#PPIVKC>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#PPYFQJ>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#PUBNZL_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#PUBNZL_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#PV5JPY_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#PV5JPY_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Person>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Person_collection>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Q105525662>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Q107894005>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Q1172480>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Q122900864>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Q135493107>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Q135493136>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Q135493162>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Q135493175>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Q135493176>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Q135493179>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Q135493181>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Q1725664>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Q17637604>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Q472ET>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Q7991>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Q8CDIR>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Q9465>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#QA0VXX>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#QDSZAZ>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#QECYTU>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#QEU5OO_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#QEU5OO_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#QFS7QO_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#QFS7QO_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#QK4Y1P_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#QK4Y1P_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#QNERDH_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#QNERDH_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#QO188L>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#QP92UZ_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#QP92UZ_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#QV0OP6>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#QWVCUN_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#QWVCUN_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#R3ZKT2>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#R58WY8>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#R6UZ41_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#R6UZ41_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#R75OS8>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#RB4P76>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#RC1TPD_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#RC1TPD_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#RC5RQ2_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#RC5RQ2_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#RE7O0H_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#RE7O0H_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#RF4E5E_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#RF4E5E_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#RI6OQ9_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#RI6OQ9_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#RTWFJM_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#RTWFJM_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Resource>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Resource_collection>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#S10XO8>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#S3O4XZ>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#S5Z65G_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#S5Z65G_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#S9EQY3_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#S9EQY3_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#SB8D7Q>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#SE76DJ_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#SE76DJ_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#SENDYJ>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#SJTDH7_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#SJTDH7_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#SLW2WW_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#SLW2WW_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#SNYQCB>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#SRM7R8_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#SRM7R8_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#SRMUIR_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#SRMUIR_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#SUGUJI>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#SVIYS2_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#SVIYS2_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#SYD8UI>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#SYKA1M>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#SoftwareAgent>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#TDO7V0_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#TDO7V0_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#TGKUGW_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#TGKUGW_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#TJZBER_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#TJZBER_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#TMCK2I_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#TMCK2I_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#TN94J0_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#TN94J0_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#TSCZL6>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#TSE4SG_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#TSE4SG_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#TT5D9V_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#TT5D9V_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#TVQEUV>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#TVZUXD_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#TVZUXD_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#TZSXCJ>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#UAD9QJ_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#UAD9QJ_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#UBD8SN_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#UBD8SN_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#UHWPVU>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#UILPLU_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#UILPLU_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#ULBJDK>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#UNH33V_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#UNH33V_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#UNU1B6_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#UNU1B6_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#UNX6WM>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#URI36W_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#URI36W_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#UTW8G7>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#V0U46A_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#V0U46A_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#V0UTIW_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#V0UTIW_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#V1NS2H_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#V1NS2H_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#V44ZEZ_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#V44ZEZ_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#V4YD0J_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#V4YD0J_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#V9NTAE>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#VEWMPQ_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#VEWMPQ_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#VG8H5R_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#VG8H5R_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#VIAXCT_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#VIAXCT_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#VM7Z6E_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#VM7Z6E_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#VNF97H>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#VP1M97_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#VP1M97_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#VXNCN6_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#VXNCN6_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#W2B8VJ_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#W2B8VJ_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#W30BHA_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#W30BHA_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#W3PG9C>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#W44KI6>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#W4LSJK>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#WC3QKD>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#WIZJJJ>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#WPCMWV_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#WPCMWV_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#WW0OJR_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#WW0OJR_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#WZX1A6_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#WZX1A6_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#X5NJES>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#XC4TGP>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#XC77OF>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#XCE8I2_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#XCE8I2_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#XMJIF0_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#XMJIF0_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#XNNJJX_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#XNNJJX_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#XQBXUF_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#XQBXUF_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Y08BPD_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Y08BPD_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Y0KTH8_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Y0KTH8_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Y2E9KZ>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Y5GJXJ_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Y5GJXJ_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Y91RNZ>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Y9BAQ7>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#YAKDZ9>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#YL088V_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#YL088V_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#YMBJZO_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#YMBJZO_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#YMK0NX>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#YRSWZT>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Z4TF6J_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Z4TF6J_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Z6QNCZ_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Z6QNCZ_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Z88UQG_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Z88UQG_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#ZA8Z94>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#ZHLDG6>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#ZNXI2Y>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#ZO82E9_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#ZO82E9_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#ZWPMUH_suniv0_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#ZWPMUH_suniv1_>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#angela-berthold>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#anja-gerber>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#build>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#christoph-klose>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#context>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#gabriele-zoellner>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#georg-gerleigner>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#joerg-drauschke>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#olivia-kaiser>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#prov-matrix>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#sabine-lang>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#sarah-wagner>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#ta2-prov-tools-services-matrix>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#type>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#workbook>,
+        <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#www.nfdi4objects.net> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#0000-0002-3246-3531> ns1:forClass foaf:Person ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//0000-0002-3246-3531> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#0000-0003-1349-2131> ns1:forClass foaf:Person ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//0000-0003-1349-2131> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#0009-0007-8926-5388> ns1:forClass foaf:Person ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//0009-0007-8926-5388> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#A0490U_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//A0490U_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#A0490U_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//A0490U_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#A0FPIT_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//A0FPIT_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#A0FPIT_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//A0FPIT_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#A97Q6Z_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//A97Q6Z_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#A97Q6Z_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//A97Q6Z_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#AD44PD_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//AD44PD_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#AD44PD_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//AD44PD_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#ADER6R_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//ADER6R_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#ADER6R_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//ADER6R_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#AFK28O_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//AFK28O_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#AFK28O_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//AFK28O_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#APADYR> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//APADYR> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#ATIXOG> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//ATIXOG> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#AUEFLK_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//AUEFLK_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#AUEFLK_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//AUEFLK_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#AXAL69> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//AXAL69> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#AZIKVC_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//AZIKVC_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#AZIKVC_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//AZIKVC_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Activity> ns1:forClass <#> ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//Activity> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Activity_collection> ns1:forClass skos:Collection ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//Activity_collection> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#B07WEJ> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//B07WEJ> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#B3351Y_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//B3351Y_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#B3351Y_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//B3351Y_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#B7OLG6_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//B7OLG6_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#B7OLG6_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//B7OLG6_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#BB2DUO_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//BB2DUO_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#BB2DUO_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//BB2DUO_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#BBQB01_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//BBQB01_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#BBQB01_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//BBQB01_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#BFFSF7_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//BFFSF7_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#BFFSF7_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//BFFSF7_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#BFJE57> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//BFJE57> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#BGJYK5_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//BGJYK5_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#BGJYK5_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//BGJYK5_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#BNHR9R_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//BNHR9R_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#BNHR9R_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//BNHR9R_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#BT1CIR_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//BT1CIR_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#BT1CIR_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//BT1CIR_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#BTOFRG_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//BTOFRG_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#BTOFRG_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//BTOFRG_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#BXCKBE_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//BXCKBE_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#BXCKBE_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//BXCKBE_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#C73G16> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//C73G16> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#CBF5S4> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//CBF5S4> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#CG66KS> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//CG66KS> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#CGHQCS> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//CGHQCS> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#CK7PIB> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//CK7PIB> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#CPPBM5_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//CPPBM5_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#CPPBM5_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//CPPBM5_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#CZDU2G_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//CZDU2G_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#CZDU2G_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//CZDU2G_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Catalog> ns1:forClass skos:Collection ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//Catalog> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Catalog_collection> ns1:forClass skos:Collection ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//Catalog_collection> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Collection> ns1:forClass <#> ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//Collection> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Concept> ns1:forClass <#> ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//Concept> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#ConceptScheme> ns1:forClass <#> ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//ConceptScheme> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#ConceptScheme_collection> ns1:forClass skos:Collection ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//ConceptScheme_collection> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Concept_collection> ns1:forClass skos:Collection ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//Concept_collection> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#D0SI4T_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//D0SI4T_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#D0SI4T_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//D0SI4T_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#D2PC9B_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//D2PC9B_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#D2PC9B_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//D2PC9B_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#D6NTL3_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//D6NTL3_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#D6NTL3_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//D6NTL3_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#D6TJWB> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//D6TJWB> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#DAGKBV> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//DAGKBV> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#DAOQKE_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//DAOQKE_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#DAOQKE_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//DAOQKE_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#DLCN7T_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//DLCN7T_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#DLCN7T_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//DLCN7T_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#DLMWN1_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//DLMWN1_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#DLMWN1_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//DLMWN1_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#DOF1Y0> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//DOF1Y0> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#DTSHQ3> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//DTSHQ3> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#DZRME1_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//DZRME1_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#DZRME1_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//DZRME1_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Dataset> ns1:forClass <#> ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//Dataset> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Dataset_collection> ns1:forClass dcat:Catalog ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//Dataset_collection> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#E0IE75> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//E0IE75> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#E0P693> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//E0P693> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#E5W9BC_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//E5W9BC_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#E5W9BC_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//E5W9BC_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#EA7BQO_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//EA7BQO_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#EA7BQO_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//EA7BQO_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#EG6L98_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//EG6L98_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#EG6L98_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//EG6L98_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#EL52VD_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//EL52VD_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#EL52VD_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//EL52VD_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#EVHJ63_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//EVHJ63_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#EVHJ63_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//EVHJ63_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Entity> ns1:forClass <#> ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//Entity> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Entity_collection> ns1:forClass skos:Collection ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//Entity_collection> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#F593UE> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//F593UE> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#F6XOKY> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//F6XOKY> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#FBGGIF_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//FBGGIF_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#FBGGIF_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//FBGGIF_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#FBOY2E_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//FBOY2E_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#FBOY2E_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//FBOY2E_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#FC693T_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//FC693T_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#FC693T_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//FC693T_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#FSUN7X_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//FSUN7X_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#FSUN7X_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//FSUN7X_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#FXUH5B_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//FXUH5B_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#FXUH5B_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//FXUH5B_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#G0YTCB_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//G0YTCB_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#G0YTCB_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//G0YTCB_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#G51RXW> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//G51RXW> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#G5R4TQ_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//G5R4TQ_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#G5R4TQ_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//G5R4TQ_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#GBU3JV_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//GBU3JV_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#GBU3JV_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//GBU3JV_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#GGVQLG> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//GGVQLG> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#GUD81T> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//GUD81T> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#GVN0JQ_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//GVN0JQ_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#GVN0JQ_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//GVN0JQ_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Group> ns1:forClass skos:Collection ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//Group> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#H16E7O_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//H16E7O_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#H16E7O_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//H16E7O_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#H16M8D_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//H16M8D_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#H16M8D_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//H16M8D_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#H1OJVU_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//H1OJVU_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#H1OJVU_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//H1OJVU_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#H2822O> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//H2822O> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#HJ602T> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//HJ602T> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#HNPN69_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//HNPN69_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#HNPN69_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//HNPN69_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#HO4BLV_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//HO4BLV_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#HO4BLV_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//HO4BLV_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#HQPUHX> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//HQPUHX> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#HSZK1U_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//HSZK1U_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#HSZK1U_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//HSZK1U_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#HU19AA_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//HU19AA_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#HU19AA_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//HU19AA_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#HZUO1H_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//HZUO1H_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#HZUO1H_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//HZUO1H_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#I86PSN_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//I86PSN_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#I86PSN_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//I86PSN_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#IBUA1A_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//IBUA1A_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#IBUA1A_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//IBUA1A_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#IBWGR6_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//IBWGR6_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#IBWGR6_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//IBWGR6_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#IDP2JN_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//IDP2JN_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#IDP2JN_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//IDP2JN_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#II9Z6B_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//II9Z6B_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#II9Z6B_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//II9Z6B_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#IIA9LB> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//IIA9LB> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#IJR6I0_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//IJR6I0_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#IJR6I0_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//IJR6I0_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#ILBUPS_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//ILBUPS_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#ILBUPS_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//ILBUPS_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#ILU941_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//ILU941_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#ILU941_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//ILU941_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#IN65B8_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//IN65B8_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#IN65B8_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//IN65B8_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#IQ3GP2> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//IQ3GP2> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#ITM7ZX> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//ITM7ZX> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#IVXK0K> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//IVXK0K> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#IYR4HC_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//IYR4HC_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#IYR4HC_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//IYR4HC_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#IZMSKQ_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//IZMSKQ_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#IZMSKQ_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//IZMSKQ_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#IZOTK5> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//IZOTK5> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#J603A1> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//J603A1> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#J6C5UK> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//J6C5UK> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#J9KMGB> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//J9KMGB> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#JDSXZC_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//JDSXZC_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#JDSXZC_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//JDSXZC_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#JF2OAR> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//JF2OAR> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#JNQ35F> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//JNQ35F> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#JREAD3_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//JREAD3_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#JREAD3_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//JREAD3_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#JS950W_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//JS950W_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#JS950W_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//JS950W_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#K077DZ> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//K077DZ> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#K5ES6E_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//K5ES6E_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#K5ES6E_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//K5ES6E_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#K5GAOS_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//K5GAOS_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#K5GAOS_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//K5GAOS_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#K7SN51_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//K7SN51_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#K7SN51_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//K7SN51_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#KFH87J> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//KFH87J> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#KFHAK9> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//KFHAK9> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#KGIKGS_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//KGIKGS_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#KGIKGS_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//KGIKGS_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#KHXINC_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//KHXINC_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#KHXINC_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//KHXINC_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#KK8KZ5_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//KK8KZ5_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#KK8KZ5_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//KK8KZ5_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#KMIIUX> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//KMIIUX> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#KRZZHH> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//KRZZHH> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#KU5E0O_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//KU5E0O_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#KU5E0O_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//KU5E0O_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#KU7V30_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//KU7V30_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#KU7V30_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//KU7V30_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#KUO3J7_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//KUO3J7_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#KUO3J7_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//KUO3J7_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#KUUBHA_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//KUUBHA_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#KUUBHA_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//KUUBHA_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#KUV8ZV_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//KUV8ZV_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#KUV8ZV_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//KUV8ZV_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Kind> ns1:forClass <#> ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//Kind> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Kind_collection> ns1:forClass skos:Collection ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//Kind_collection> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#L1YTDU_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//L1YTDU_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#L1YTDU_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//L1YTDU_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#L2C65C_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//L2C65C_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#L2C65C_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//L2C65C_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#L5A6H9_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//L5A6H9_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#L5A6H9_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//L5A6H9_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#LCP1O1_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//LCP1O1_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#LCP1O1_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//LCP1O1_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#LEL4KZ_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//LEL4KZ_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#LEL4KZ_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//LEL4KZ_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#LL972U> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//LL972U> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#LNYOFV> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//LNYOFV> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#LONMJG> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//LONMJG> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#LWBAS6_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//LWBAS6_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#LWBAS6_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//LWBAS6_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#LWPBD1> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//LWPBD1> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#M5QXWC_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//M5QXWC_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#M5QXWC_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//M5QXWC_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#M5VK4G_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//M5VK4G_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#M5VK4G_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//M5VK4G_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#M6K4JV_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//M6K4JV_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#M6K4JV_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//M6K4JV_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#MGQD3K_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//MGQD3K_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#MGQD3K_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//MGQD3K_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#MII4VK_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//MII4VK_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#MII4VK_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//MII4VK_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#MIISVM> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//MIISVM> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#MJ97V5_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//MJ97V5_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#MJ97V5_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//MJ97V5_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#MSRCHE> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//MSRCHE> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#MUS2Z0_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//MUS2Z0_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#MUS2Z0_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//MUS2Z0_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#MXH83G_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//MXH83G_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#MXH83G_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//MXH83G_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#MXLMB9> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//MXLMB9> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#MZ5VWG_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//MZ5VWG_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#MZ5VWG_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//MZ5VWG_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#MZJD4Q> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//MZJD4Q> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#N2XG9M> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//N2XG9M> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#N5MOJ9_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//N5MOJ9_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#N5MOJ9_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//N5MOJ9_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#N7D6CM_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//N7D6CM_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#N7D6CM_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//N7D6CM_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#N84WLO> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//N84WLO> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#N8NRYC_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//N8NRYC_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#N8NRYC_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//N8NRYC_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#NB74LH_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//NB74LH_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#NB74LH_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//NB74LH_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#NEH625_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//NEH625_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#NEH625_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//NEH625_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#NERQBV> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//NERQBV> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#NF5V4K_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//NF5V4K_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#NF5V4K_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//NF5V4K_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#NGTKPB> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//NGTKPB> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#NQYTW6> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//NQYTW6> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#O03LVZ_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//O03LVZ_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#O03LVZ_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//O03LVZ_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#O1DLP3_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//O1DLP3_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#O1DLP3_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//O1DLP3_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#O601JD> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//O601JD> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#O968YK_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//O968YK_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#O968YK_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//O968YK_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#O9PFNI_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//O9PFNI_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#O9PFNI_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//O9PFNI_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#OARVY7_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//OARVY7_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#OARVY7_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//OARVY7_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#OBH3BB_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//OBH3BB_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#OBH3BB_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//OBH3BB_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#OKIYL2_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//OKIYL2_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#OKIYL2_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//OKIYL2_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#ONLV6W_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//ONLV6W_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#ONLV6W_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//ONLV6W_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Organization> ns1:forClass <#> ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//Organization> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#P81F6G> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//P81F6G> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#PA3709> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//PA3709> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#PAL6KH_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//PAL6KH_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#PAL6KH_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//PAL6KH_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#PCDLSD_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//PCDLSD_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#PCDLSD_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//PCDLSD_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#PCL7J8> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//PCL7J8> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#PFP0QT_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//PFP0QT_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#PFP0QT_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//PFP0QT_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#PHE6HT_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//PHE6HT_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#PHE6HT_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//PHE6HT_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#PI046O_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//PI046O_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#PI046O_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//PI046O_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#PPIVKC> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//PPIVKC> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#PPYFQJ> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//PPYFQJ> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#PUBNZL_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//PUBNZL_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#PUBNZL_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//PUBNZL_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#PV5JPY_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//PV5JPY_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#PV5JPY_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//PV5JPY_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Person> ns1:forClass <#> ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//Person> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Person_collection> ns1:forClass <http://www.w3.org/2006/vcard/ns#Group> ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//Person_collection> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Q105525662> ns1:forClass skos:Concept ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//Q105525662> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Q107894005> ns1:forClass skos:Concept ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//Q107894005> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Q1172480> ns1:forClass skos:Concept ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//Q1172480> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Q122900864> ns1:forClass skos:Concept ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//Q122900864> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Q135493107> ns1:forClass skos:Concept ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//Q135493107> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Q135493136> ns1:forClass skos:Concept ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//Q135493136> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Q135493162> ns1:forClass skos:Concept ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//Q135493162> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Q135493175> ns1:forClass skos:Concept ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//Q135493175> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Q135493176> ns1:forClass skos:Concept ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//Q135493176> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Q135493179> ns1:forClass skos:Concept ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//Q135493179> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Q135493181> ns1:forClass skos:Concept ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//Q135493181> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Q1725664> ns1:forClass skos:Concept ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//Q1725664> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Q17637604> ns1:forClass skos:Concept ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//Q17637604> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Q472ET> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//Q472ET> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Q7991> ns1:forClass skos:Concept ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//Q7991> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Q8CDIR> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//Q8CDIR> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Q9465> ns1:forClass skos:Concept ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//Q9465> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#QA0VXX> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//QA0VXX> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#QDSZAZ> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//QDSZAZ> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#QECYTU> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//QECYTU> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#QEU5OO_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//QEU5OO_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#QEU5OO_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//QEU5OO_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#QFS7QO_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//QFS7QO_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#QFS7QO_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//QFS7QO_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#QK4Y1P_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//QK4Y1P_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#QK4Y1P_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//QK4Y1P_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#QNERDH_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//QNERDH_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#QNERDH_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//QNERDH_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#QO188L> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//QO188L> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#QP92UZ_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//QP92UZ_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#QP92UZ_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//QP92UZ_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#QV0OP6> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//QV0OP6> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#QWVCUN_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//QWVCUN_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#QWVCUN_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//QWVCUN_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#R3ZKT2> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//R3ZKT2> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#R58WY8> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//R58WY8> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#R6UZ41_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//R6UZ41_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#R6UZ41_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//R6UZ41_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#R75OS8> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//R75OS8> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#RB4P76> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//RB4P76> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#RC1TPD_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//RC1TPD_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#RC1TPD_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//RC1TPD_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#RC5RQ2_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//RC5RQ2_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#RC5RQ2_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//RC5RQ2_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#RE7O0H_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//RE7O0H_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#RE7O0H_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//RE7O0H_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#RF4E5E_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//RF4E5E_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#RF4E5E_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//RF4E5E_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#RI6OQ9_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//RI6OQ9_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#RI6OQ9_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//RI6OQ9_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#RTWFJM_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//RTWFJM_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#RTWFJM_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//RTWFJM_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Resource> ns1:forClass <#> ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//Resource> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Resource_collection> ns1:forClass skos:Collection ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//Resource_collection> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#S10XO8> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//S10XO8> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#S3O4XZ> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//S3O4XZ> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#S5Z65G_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//S5Z65G_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#S5Z65G_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//S5Z65G_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#S9EQY3_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//S9EQY3_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#S9EQY3_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//S9EQY3_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#SB8D7Q> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//SB8D7Q> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#SE76DJ_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//SE76DJ_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#SE76DJ_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//SE76DJ_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#SENDYJ> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//SENDYJ> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#SJTDH7_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//SJTDH7_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#SJTDH7_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//SJTDH7_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#SLW2WW_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//SLW2WW_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#SLW2WW_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//SLW2WW_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#SNYQCB> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//SNYQCB> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#SRM7R8_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//SRM7R8_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#SRM7R8_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//SRM7R8_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#SRMUIR_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//SRMUIR_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#SRMUIR_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//SRMUIR_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#SUGUJI> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//SUGUJI> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#SVIYS2_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//SVIYS2_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#SVIYS2_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//SVIYS2_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#SYD8UI> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//SYD8UI> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#SYKA1M> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//SYKA1M> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#SoftwareAgent> ns1:forClass <#> ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//SoftwareAgent> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#TDO7V0_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//TDO7V0_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#TDO7V0_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//TDO7V0_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#TGKUGW_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//TGKUGW_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#TGKUGW_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//TGKUGW_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#TJZBER_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//TJZBER_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#TJZBER_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//TJZBER_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#TMCK2I_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//TMCK2I_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#TMCK2I_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//TMCK2I_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#TN94J0_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//TN94J0_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#TN94J0_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//TN94J0_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#TSCZL6> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//TSCZL6> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#TSE4SG_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//TSE4SG_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#TSE4SG_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//TSE4SG_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#TT5D9V_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//TT5D9V_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#TT5D9V_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//TT5D9V_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#TVQEUV> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//TVQEUV> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#TVZUXD_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//TVZUXD_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#TVZUXD_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//TVZUXD_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#TZSXCJ> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//TZSXCJ> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#UAD9QJ_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//UAD9QJ_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#UAD9QJ_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//UAD9QJ_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#UBD8SN_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//UBD8SN_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#UBD8SN_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//UBD8SN_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#UHWPVU> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//UHWPVU> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#UILPLU_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//UILPLU_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#UILPLU_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//UILPLU_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#ULBJDK> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//ULBJDK> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#UNH33V_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//UNH33V_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#UNH33V_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//UNH33V_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#UNU1B6_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//UNU1B6_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#UNU1B6_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//UNU1B6_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#UNX6WM> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//UNX6WM> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#URI36W_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//URI36W_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#URI36W_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//URI36W_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#UTW8G7> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//UTW8G7> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#V0U46A_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//V0U46A_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#V0U46A_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//V0U46A_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#V0UTIW_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//V0UTIW_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#V0UTIW_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//V0UTIW_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#V1NS2H_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//V1NS2H_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#V1NS2H_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//V1NS2H_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#V44ZEZ_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//V44ZEZ_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#V44ZEZ_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//V44ZEZ_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#V4YD0J_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//V4YD0J_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#V4YD0J_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//V4YD0J_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#V9NTAE> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//V9NTAE> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#VEWMPQ_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//VEWMPQ_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#VEWMPQ_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//VEWMPQ_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#VG8H5R_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//VG8H5R_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#VG8H5R_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//VG8H5R_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#VIAXCT_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//VIAXCT_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#VIAXCT_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//VIAXCT_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#VM7Z6E_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//VM7Z6E_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#VM7Z6E_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//VM7Z6E_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#VNF97H> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//VNF97H> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#VP1M97_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//VP1M97_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#VP1M97_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//VP1M97_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#VXNCN6_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//VXNCN6_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#VXNCN6_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//VXNCN6_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#W2B8VJ_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//W2B8VJ_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#W2B8VJ_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//W2B8VJ_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#W30BHA_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//W30BHA_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#W30BHA_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//W30BHA_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#W3PG9C> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//W3PG9C> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#W44KI6> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//W44KI6> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#W4LSJK> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//W4LSJK> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#WC3QKD> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//WC3QKD> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#WIZJJJ> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//WIZJJJ> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#WPCMWV_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//WPCMWV_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#WPCMWV_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//WPCMWV_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#WW0OJR_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//WW0OJR_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#WW0OJR_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//WW0OJR_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#WZX1A6_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//WZX1A6_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#WZX1A6_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//WZX1A6_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#X5NJES> ns1:forClass skos:Concept ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//X5NJES> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#XC4TGP> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//XC4TGP> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#XC77OF> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//XC77OF> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#XCE8I2_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//XCE8I2_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#XCE8I2_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//XCE8I2_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#XMJIF0_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//XMJIF0_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#XMJIF0_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//XMJIF0_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#XNNJJX_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//XNNJJX_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#XNNJJX_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//XNNJJX_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#XQBXUF_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//XQBXUF_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#XQBXUF_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//XQBXUF_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Y08BPD_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//Y08BPD_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Y08BPD_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//Y08BPD_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Y0KTH8_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//Y0KTH8_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Y0KTH8_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//Y0KTH8_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Y2E9KZ> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//Y2E9KZ> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Y5GJXJ_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//Y5GJXJ_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Y5GJXJ_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//Y5GJXJ_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Y91RNZ> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//Y91RNZ> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Y9BAQ7> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//Y9BAQ7> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#YAKDZ9> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//YAKDZ9> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#YL088V_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//YL088V_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#YL088V_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//YL088V_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#YMBJZO_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//YMBJZO_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#YMBJZO_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//YMBJZO_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#YMK0NX> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//YMK0NX> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#YRSWZT> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//YRSWZT> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Z4TF6J_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//Z4TF6J_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Z4TF6J_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//Z4TF6J_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Z6QNCZ_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//Z6QNCZ_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Z6QNCZ_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//Z6QNCZ_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Z88UQG_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//Z88UQG_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#Z88UQG_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//Z88UQG_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#ZA8Z94> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//ZA8Z94> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#ZHLDG6> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//ZHLDG6> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#ZNXI2Y> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//ZNXI2Y> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#ZO82E9_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//ZO82E9_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#ZO82E9_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//ZO82E9_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#ZWPMUH_suniv0_> ns1:forClass dcat:Resource ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//ZWPMUH_suniv0_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#ZWPMUH_suniv1_> ns1:forClass dcat:Dataset ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//ZWPMUH_suniv1_> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#angela-berthold> ns1:forClass <http://www.w3.org/2006/vcard/ns#Kind> ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//angela-berthold> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#anja-gerber> ns1:forClass foaf:Person ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//anja-gerber> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#build> ns1:forClass prov:Activity ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//build> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#christoph-klose> ns1:forClass foaf:Person ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//christoph-klose> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#context> ns1:forClass skos:ConceptScheme ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//context> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#gabriele-zoellner> ns1:forClass foaf:Person ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//gabriele-zoellner> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#georg-gerleigner> ns1:forClass foaf:Person ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//georg-gerleigner> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#joerg-drauschke> ns1:forClass foaf:Person ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//joerg-drauschke> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#olivia-kaiser> ns1:forClass foaf:Person ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//olivia-kaiser> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#prov-matrix> ns1:forClass dcat:Catalog ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//prov-matrix> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#sabine-lang> ns1:forClass foaf:Person ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//sabine-lang> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#sarah-wagner> ns1:forClass foaf:Person ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//sarah-wagner> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#ta2-prov-tools-services-matrix> ns1:forClass prov:SoftwareAgent ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//ta2-prov-tools-services-matrix> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#type> ns1:forClass skos:ConceptScheme ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//type> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#workbook> ns1:forClass prov:Entity ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//workbook> .
+
+<https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//settings/publicTypeIndex.ttl#www.nfdi4objects.net> ns1:forClass foaf:Organization ;
+    ns1:instance <https://n4o-rse.github.io/ta2-prov-tools-services-matrix/lod//www.nfdi4objects.net> .
+

@@ -1,0 +1,23 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/W2B8VJ> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Deutsches Zeitungsportal (DDB)"@de ;
+    dcterms:description "Das Deutsche Zeitungsportal der Deutschen Digitalen Bibliothek (DDB) ermöglicht die Suche in den digitalisierten Beständen deutschsprachiger Zeitungen des Zeitraums zwischen 1671 und 1994. Eine Erschließung von Namen ist möglich und gewährt Informationen zu wichtigen Personendaten (Sterbeanzeigen, Erbschaften etc.). Auch wichtige Anzeigen jeder Art (z.B. Ausstellungen, Neuigkeiten aus Museen und dem kulturellen Leben) sind hierüber recherchierbar"@de,
+        "The Deutsche Zeitungsportal of the Deutsche Digitale Bibliothek (DDB) allows users to search the digitised collections of German-language newspapers from the period between 1671 and 1994. It is possible to search by name, providing information on key personal details (obituaries, inheritances, etc.). Important notices of all kinds (e.g. exhibitions, news from museums and cultural life) can also be searched for via this portal."@en ;
+    dcterms:identifier "W2B8VJ" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Deutsches Zeitungsportal (DDB)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.deutsche-digitale-bibliothek.de/newspaper> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179> .
+

@@ -1,0 +1,22 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/NEH625> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "ERR Database"@de ;
+    dcterms:description "Die im Oktober 2010 veröffentlichte „Database of Art Objects at the Jeu de Paume\" enthält Informationen zu Objekten, die zwischen 1940 und 1944 vom „Einsatzstab Reichsleiter Rosenberg“ (ERR) aus jüdischen Sammlungen in besetzten Ländern geraubt wurden. Der ERR war eine von Alfred Rosenberg geleitete Sondereinsatzgruppe. Die geraubten Wertgegenstände wurden ins Jeu de Paume in Paris gebracht, dort registriert und eingelagert. Die Datenbank umfasst Informationen zu über 40.000 Objekten und – soweit möglich – Links zu den digitalisierten Registrierungskarten und Fotografien."@de,
+        "The “Database of Art Objects at the Jeu de Paume” published in October 2010 contains information on objects which were plundered by the “Einsatzstab Reichsleiter Rosenberg” (ERR) from Jewish collections in occupied countries between 1940 and 1944. The ERR was a “Special Task Force” lead by Alfred Rosenberg ”. The plundered valuables were brought to the Jeu de Paume in Paris, where they were registered and stored. The database contains information on more than 40,000 objects with links to the digitized registration cards and photographs, where possible."@en ;
+    dcterms:identifier "NEH625" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "ERR Database"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.errproject.org/jeudepaume/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175> .
+

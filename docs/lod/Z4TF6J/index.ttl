@@ -1,0 +1,21 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/Z4TF6J> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Enzyklopädie des NS-Völkermords an den Sinti und Roma in Europa"@de ;
+    dcterms:description "Diese Enzyklopädie bietet einen umfassenden Überblick über das vorhandene Wissen zur Verfolgung und Ermordung der Sinti:ze und Rom:nja während Nationalsozialismus und Zweitem Weltkrieg (1933–1945) in Europa. Mehr als 100 Autor:innen aus 26 Ländern (Stand: Februar 2026) wirken daran mit. Die Beiträge über die Geschichte und die Nachwirkungen des Völkermordes, der auch als „Holocaust an den Sinti und Roma“ bezeichnet wird, werden laufend aktualisiert und auf etwa 1000 Artikel anwachsen."@de,
+        "This encyclopedia provides a comprehensive overview of the existing knowledge regarding the persecution and murder of Sinti and Roma during the Nazi era and World War II (1933–1945) in Europe. More than 100 authors from 26 countries (as of February 2026) are contributing to it. The entries on the history and aftermath of the genocide, also known as the “Holocaust of the Sinti and Roma,” are continuously updated and will grow to approximately 1,000 articles."@en ;
+    dcterms:identifier "Z4TF6J" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Enzyklopädie des NS-Völkermords an den Sinti und Roma in Europa"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://encyclopaedia-gsr.eu> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175> .
+

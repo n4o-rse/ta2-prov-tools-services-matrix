@@ -1,0 +1,20 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/W3PG9C> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Kulturgutentzug in der Sowjetischen Besatzungszone und der DDR: historische Hintergründe, Praxisbeispiele und Rechercheansätze ; eine Handreichung für Museen (2024)"@de ;
+    dcterms:description "Die Handreichung „Kulturgutentzug in der Sowjetischen Besatzungszone und in der DDR: Historische Hintergründe – Praxisbeispiele – Rechercheansätze“ trägt dem gewachsenen Interesse von Museumsmitarbeiterinnen und -mitarbeitern Rechnung, sich mit problematischen Sammlungszugängen nach 1945 zu beschäftigen. Sie richtet sich zwar vorrangig an Museen, ist aber auch grundsätzlich als Einstieg in den komplexen Themenbereich Kulturgutentzug in SBZ und DDR geeignet. Zitiervorschlag: Scheunemann, J., & Sachse, A. (2024). Kulturgutentzug in der Sowjetischen Besatzungszone und der DDR: Historische Hintergründe, Praxisbeispiele und Rechercheansätze ; eine Handreichung für Museen (Museumsverband Sachsen-Anhalt & Museumsverband des Landes Brandenburg, Hrsg.). https://www.museen-brandenburg.de/themen/provenienzforschung/handreichung-kulturgutentzug-sbz-ddr"@de,
+        "The handout \"Kulturgutentzug in der Sowjetischen Besatzungszone und in der DDR: Historische Hintergründe – Praxisbeispiele – Rechercheansätze (Confiscation of cultural property in the Soviet occupation zone and in the GDR: Historical background - practical examples - research approaches)\" takes into account the growing interest of museum employees in dealing with problematic additions to collections after 1945. Although it is primarily aimed at museums, it is also generally suitable as an introduction to the complex subject of the confiscation of cultural property in the Soviet Zone and the GDR. Suggested citation: Scheunemann, J., & Sachse, A. (2024). CKulturgutentzug in der Sowjetischen Besatzungszone und der DDR: Historische Hintergründe, Praxisbeispiele und Rechercheansätze ; eine Handreichung für Museen (Museumsverband Sachsen-Anhalt & Museumsverband des Landes Brandenburg, ed.). https://www.museen-brandenburg.de/themen/provenienzforschung/handreichung-kulturgutentzug-sbz-ddr \""@en ;
+    dcterms:identifier "W3PG9C" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Kulturgutentzug in der Sowjetischen Besatzungszone und der DDR: historische Hintergründe, Praxisbeispiele und Rechercheansätze ; eine Handreichung für Museen (2024)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q17637604> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.museen-brandenburg.de/themen/provenienzforschung/handreichung-kulturgutentzug-sbz-ddr> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493179> .
+

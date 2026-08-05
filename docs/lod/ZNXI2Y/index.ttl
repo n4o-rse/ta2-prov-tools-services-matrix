@@ -1,0 +1,20 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/ZNXI2Y> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "NatSCA – Natural Sciences Collections Association"@de ;
+    dcterms:description "Die Natural Sciences Collections Association (NatSCA) ist eine im Vereinigten Königreich ansässige Wohltätigkeitsorganisation, die von Freiwilligen aus den Reihen der Mitglieder geführt wird. Die NatSCA hat die Aufgabe, naturwissenschaftliche Sammlungen, die Institutionen, die sie beherbergen, und die Menschen, die mit ihnen arbeiten, zu fördern und zu unterstützen, um die Pflege, das Verständnis und die Zugänglichkeit der Sammlungen zu verbessern."@de,
+        "The Natural Sciences Collections Association (NatSCA) is a UK-based charity led by volunteers drawn from its membership. NatSCA’s mission is to promote and support natural science collections, the institutions that house them, and the people who work with them, in order to enhance the care, understanding, and accessibility of these collections."@en ;
+    dcterms:identifier "ZNXI2Y" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "NatSCA – Natural Sciences Collections Association"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493107> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://natsca.org> ;
+    dcat:theme <http://www.wikidata.org/entity/Q7991> .
+

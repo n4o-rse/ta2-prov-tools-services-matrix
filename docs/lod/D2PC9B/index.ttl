@@ -1,0 +1,22 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/D2PC9B> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Art Sales Catalogues Online"@de ;
+    dcterms:description "Die Publikation „Art Sales Catalogues Online“ (ASCO) bietet einfachen Zugang zu gescannten historischen Kunstauktionskatalogen aus dem Zeitraum von 1600 bis 1900. Die Online-Datenbank „Répertoire“ von Frits Lugt wurde in diese Publikation integriert und dient als „Zugangstor“ zu den Katalogen. Die Datenbank „Art Sales Catalogues Online“ präsentiert die Online-Ausgabe des „Répertoire des Catalogues de Ventes Publiques“ von Frits Lugt und bietet zudem die Möglichkeit, vollständige Kunstauktionskataloge einzusehen. Diese Datenbank bietet eine Vielzahl von Suchoptionen. Viele kürzlich entdeckte Kataloge wurden hinzugefügt, und es wurden Korrekturen am ursprünglichen „Répertoire“ vorgenommen."@de,
+        "The Art Sales Catalogues Online (ASCO) publication offers easy access to scanned historical art sales catalogues for the period 1600 to 1900. Lugt's Répertoire online database has been included in this publication and serves as the \"entrance gate\" to the catalogues. The Art Sales Catalogues Online database presents the online edition of the Répetoire des Catalogues de Ventes Publiques by Frits Lugt combined with the possibility to view complete art sales catalogues. This database provides a multitude of search options. Many recently discovered catalogues have been added and corrections to the original Répertoire have been made."@en ;
+    dcterms:identifier "D2PC9B" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Art Sales Catalogues Online"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://primarysources.brillonline.com/browse/art-sales-catalogues-online/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493181> .
+

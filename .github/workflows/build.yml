@@ -27,7 +27,13 @@ jobs:
       - run: python py/main.py --verbose
       - name: Fail if the rebuild changed anything
         run: |
-          git diff --exit-code -- dist data docs qmd || {
+          # Everything except the .xlsx, which is a ZIP archive whose deflate
+          # output depends on the zlib the interpreter was built against. Its
+          # content is checked all the same: the workbook is generated from
+          # dist/matrix-v2.csv, which this comparison does cover, so a change in
+          # the data cannot slip through unnoticed — only a difference in how
+          # the same data was compressed.
+          git diff --exit-code -- dist data docs qmd ':(exclude)**/*.xlsx' || {
             echo "::error::dist/, data/, docs/ or qmd/ differs from a clean rebuild."
             echo "Run 'python py/main.py' locally and commit the result."
             exit 1

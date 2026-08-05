@@ -1,0 +1,26 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/TJZBER> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Nomisma"@de ;
+    dcterms:description "Nomisma.org ist ein internationales kollaboratives Projekt, das nach den Grundsätzen von Linked Open Data (LOD) stabile digitale Datensätze numismatischer Konzepte in Form von URIs definiert mit verlinkt und der Community zur Weiternutzung bereitstellt (CC-BY). Es wird laufend erweitert. In verschiedenen Arbeitsgruppen (Griechen, Römer, Roman Provincials, Eisenzeit, Mittelalter & Neuzeit Europa, Medaillen, Ikonografie und Hortfunde) werden Desiderate festgelegt und entsprechende Datensätze erstellt. nomisma-URIs dienen als Bausteine und Datenaustauschformate für zahlreiche typologische Portale und Katalogprojekte. Bei den Personendaten besteht kein provenienzgeschichtlicher Fokus, z.B. über Sammlende oder Vorbesitzende."@de,
+        "Nomisma.org is an international collaborative project that, in accordance with the principles of Linked Open Data (LOD), defines and links stable digital records of numismatic concepts in the form of URIs and makes them available to the community for further use (CC-BY). It is continuously being expanded. In various working groups (Greeks, Romans, Roman Provincials, Iron Age, Medieval & Modern Europe, Medals, Iconography, and Hoards), data requirements are defined and corresponding datasets are created. Nomisma URIs serve as building blocks and data exchange formats for numerous typological portals and catalog projects. For personal data, there is no focus on provenance history, e.g., regarding collectors or previous owners."@en ;
+    dcterms:identifier "TJZBER" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Nomisma"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q107894005>,
+        <http://www.wikidata.org/entity/Q135493107>,
+        <http://www.wikidata.org/entity/Q1725664> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://nomisma.org/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181> .
+

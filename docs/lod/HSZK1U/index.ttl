@@ -1,0 +1,27 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/HSZK1U> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Datenbank Historischer Adressbücher"@de ;
+    dcterms:description "Historische Adressbücher, Einwohnerverzeichnisse, Bürgerbücher usw. sind wichtige Quellen für Historiker und Familienforscher. Der Verein für Computergenealogie hat sich zum Ziel gesetzt, möglichst viele dieser Quellen für Familienforscher auffindbar und durchsuchbar zu machen. Seit 2003 werden für die Datenbank Historischer Adressbücher Einwohnerverzeichnisse von Freiwilligen erfasst und zur Online-Recherche bereitgestellt."@de,
+        "Historical address books, directories of residents, citizenship registers, and similar records are vital sources for historians and genealogists. The Association for Computer Genealogy has set itself the goal of making as many of these sources as possible discoverable and searchable for family researchers. Since 2003, volunteers have been transcribing directories of residents for the Historical Address Books database, making them available for online research."@en ;
+    dcterms:identifier "HSZK1U" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Datenbank Historischer Adressbücher"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://adressbuecher.genealogy.net> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181>,
+        <http://www.wikidata.org/entity/Q7991> .
+

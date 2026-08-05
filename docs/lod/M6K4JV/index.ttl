@@ -1,0 +1,21 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/M6K4JV> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Perthes Digital: GlobMapLaboratory"@de ;
+    dcterms:description "Perthes.Digital ging aus dem Prototyp des Virtuellen Kartenlabors „GlobMapLab“ hervor. Das GlobMapLab wurde im Rahmen des von 2012 bis 2015 vom Freistaat Thüringen geförderten Projektes „Globalisierung und lokales Wissen. Sammlungsbezogene Forschungen zum Verlag Justus Perthes“ der Universität Erfurt entwickelt. Idee des Projektes war, ausgewählte digitalisierte Bestände der Sammlung Perthes zu präsentieren sowie Forscher:innen Recherchemöglichkeiten und eine Plattform netzbasierten Arbeitens zur Verfügung zu stellen. Das GlobMapLab bildet damit den spezifischen Charakter der Sammlung Perthes als einzigartiges Kartenproduktionsarchiv der neuzeitlichen Kartographie ab. Die mit ihren Kontextmaterialien in Beziehung gesetzten Karten werden als Zusammenhangsmaterial verstanden, das die Geschichte aller raumzentrierten und kartenbasierten Fachwissenschaften seit dem 19. Jahrhundert erhellt. Das GlobMapLab wurde 2017 in die von der ThULB Jena gehostete Digitale Historische Bibliothek Erfurt/Gotha integriert und als „Perthes.Digital“ weiterentwickelt, u.a. mit einem Kartentool."@de,
+        "Perthes.Digital emerged from the prototype of the virtual map laboratory “GlobMapLab.” GlobMapLab was developed as part of the University of Erfurt’s project “Globalization and Local Knowledge: Collection-Based Research on the Justus Perthes Publishing House,” which was funded by the Free State of Thuringia from 2012 to 2015. The project’s aim was to present selected digitized holdings from the Perthes Collection and to provide researchers with research opportunities and a platform for online collaboration. The GlobMapLab thus reflects the specific character of the Perthes Collection as a unique archive of map production in modern cartography. The maps, contextualized alongside their accompanying materials, are understood as interrelated material that sheds light on the history of all spatial and map-based disciplines since the 19th century. In 2017, the GlobMapLab was integrated into the Digital Historical Library Erfurt/Gotha, hosted by ThULB Jena, and further developed as “Perthes.Digital,” including a map tool."@en ;
+    dcterms:identifier "M6K4JV" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Perthes Digital: GlobMapLaboratory"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://gotha.digital/projekte/projekte-detail/content/139/2?cHash=52fc4523274c6c68fcc3ce4a353dd76c> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493176> .
+

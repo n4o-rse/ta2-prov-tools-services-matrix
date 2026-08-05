@@ -1,0 +1,21 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/LWPBD1> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Use of derogatory, racist and harmful language"@de ;
+    dcterms:description "Dieser Artikel untersucht die Verwendung abwertender, rassistischer und verletzender Sprache auf der Plattform „Digital Benin“. Die auf der Plattform angezeigten Begriffe und Ausdrücke stammen zwar direkt aus Drittquellen, z. B. Museumskatalogen, doch stellt sich die Frage, welche Verantwortung „Digital Benin“ für die Wiedergabe, Präsentation und Verbreitung dieses Materials trägt. Wie kann der Schaden, der durch verletzende und vorurteilsbehaftete Begriffe entsteht, angesichts der Sensibilität der Herkunftsgemeinschaften gemildert werden? Und schließlich: Welche praktischen Schritte können unternommen werden, um dies zu erreichen? Tayiana, Chao. „Digital Benin - Use of derogatory, racist and harmful language“. 7. November 2022. https://digitalbenin.org/documentation/use-of-derogatory-racist-and-harmful-language."@de,
+        "This article examines the use of derogatory, racist, and offensive language on the ”Digital Benin“ platform. Although the terms and expressions displayed on the platform are taken directly from third-party sources, such as museum catalogs, the question arises as to what responsibility ”Digital Benin\" bears for the reproduction, presentation, and dissemination of this material. Given the sensitivity of the communities of origin, how can the harm caused by offensive and prejudiced terms be mitigated? And finally: What practical steps can be taken to achieve this? Tayiana, Chao. “Digital Benin - Use of derogatory, racist, and harmful language.” November 7, 2022. https://digitalbenin.org/documentation/use-of-derogatory-racist-and-harmful-language."@en ;
+    dcterms:identifier "LWPBD1" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Use of derogatory, racist and harmful language"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q17637604>,
+        <http://www.wikidata.org/entity/Q9465> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://digitalbenin.org/documentation/use-of-derogatory-racist-and-harmful-language> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493176> .
+

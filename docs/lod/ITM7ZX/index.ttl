@@ -1,0 +1,21 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/ITM7ZX> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Rassismuskritische Dokumentation. Ein Handbuch für GLAM-Institutionen"@de ;
+    dcterms:description "Im September 2022 haben sich Fachpersonen aus den Bereichen Sammlung und Dokumentation aus acht Schweizer Gedächtnisinstitutionen zur Arbeitsgruppe «Critical GLAM» zusammengeschlossen. Die daraus entstandene Open-Access-Publikation «Rassismuskritische Dokumentation. Ein Handbuch für GLAM-Institutionen» ist digital verfügbar und unterstützt Mitarbeiter:innen in Museen, Sammlungen und Archiven bei der diskriminierungssensiblen Dokumentation ihrer Kulturgüter."@de,
+        "In September 2022, specialists in collections and documentation from eight Swiss memory institutions came together to form the “Critical GLAM” working group. The resulting open-access publication, «Rassismuskritische Dokumentation. Ein Handbuch für GLAM-Institutionen» is available digitally and supports staff at museums, collections, and archives in documenting their cultural assets in a manner sensitive to discrimination."@en ;
+    dcterms:identifier "ITM7ZX" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Rassismuskritische Dokumentation. Ein Handbuch für GLAM-Institutionen"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q17637604>,
+        <http://www.wikidata.org/entity/Q9465> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://criticalGLAM.ch> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493176> .
+

@@ -1,0 +1,26 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/WC3QKD> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Museumsverband Brandenburg e. V."@de ;
+    dcterms:description "Der Museumsverband des Landes Brandenburg e. V. ist ein privatrechtlicher Zusammenschluss von institutionellen und persönlichen Mitgliedern aus Museen und musealen Einrichtungen im Land Brandenburg. Der Verband gibt einen Rundbrief und die Zeitschrift „Museumsblätter“ heraus, berät in Hinsicht auf die musealen Kernaufgaben und bietet Weiterbildungsveranstaltungen an. Im Bereich Provenienzforschung sind Projekte mit NS, SBZ/DDR und kolonialen Kontexten gelistet. Hervorzuheben ist außerdem das Erstcheck-Format, das 2012 zusammen mit der damaligen Arbeitsstelle für Provenienzforschung entwickelt wurde, und zu dem es seit 2024 eine Handreichung gibt. Ebenso ist zu betonen, dass in demselben Jahr eine Handreichung für Museen zu Kulturgutentzug in der Sowjetischen Besatzungszone und der DDR herausgegeben wurde."@de,
+        "The Brandenburg Museum Association (Museumsverband des Landes Brandenburg e. V.) is an association of institutional and individual members from museums and museum in the state of Brandenburg. The association publishes a newsletter and the journal ‘Museumsblätter’, provides advice on core museum tasks and offers further training events. In the field of provenance research, projects relating to the Nazi era, the Soviet Occupation Zone/GDR and colonial contexts are listed. Also worth highlighting is the ‘Erstcheck’ format, which was developed in 2012 in collaboration with the then Arbeitsstelle für Provenienzforschung, and for which a guide has been available since 2024. It should also be noted that a guide for museums on the removal of cultural property in the Soviet Occupation Zone and the GDR was published in the same year."@en ;
+    dcterms:identifier "WC3QKD" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Museumsverband Brandenburg e. V."@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493107> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.museen-brandenburg.de/themen/provenienzforschung/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181>,
+        <http://www.wikidata.org/entity/Q7991> .
+

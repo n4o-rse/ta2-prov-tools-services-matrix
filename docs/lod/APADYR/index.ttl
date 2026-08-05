@@ -1,0 +1,20 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/APADYR> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Leitfaden Provenienzforschung. Zur Identifizierung von Kulturgut, das während der nationalsozialistischen Herrschaft verfolgungsbedingt entzogen wurde (2019)"@de ;
+    dcterms:description "Der Leitfaden Provenienzforschung versteht sich als ein Kompendium mit praktischen Hinweisen, Fallbeispielen, Adressen und (Internet-) Quellen. Er ist zusammengestellt für alle in der Provenienzforschung Tätigen, für Leiter:innen und Mitarbeitende von Museen, Bibliotheken und Archiven, für den Kunst- und Antiquariatshandel sowie für Privatsammler:innen. Allen, die sich mit der Herkunft ihrer Sammlungsobjekte oder Bestände auseinandersetzen wollen, soll dieser Leitfaden Anregung und Hilfe bieten. Thematisch liegt der Fokus auf die Suche nach und der Identifizierung von Kulturgütern, die ihren – meist jüdischen – Eigentümer:innen zwischen 1933 und 1945 entzogen oder geraubt wurden. Zitiervorschlag: Deutsches Zentrum Kulturgutverluste, Arbeitskreis Provenienzforschung e.V, Deutscher Bibliotheksverband, Deutscher Museumsbund, & ICOM Deutschland (Hrsg.). (2019). Leitfaden Provenienzforschung: Zur Identifizierung von Kulturgut, das während der nationalsozialistischen Herrschaft verfolgungsbedingt entzogen wurde. Deutsches Zentrum Kulturgutverluste. https://kulturgutverluste.de/sites/default/files/2023-04/Leitfaden-Anlage-Download.pdf"@de,
+        "The Leitfaden Provenienzforschung (Guide to Provenance Research) is intended as a compendium offering practical advice, case studies, contact details, and (online) resources. It has been compiled for all those active in the field of provenance research—including directors and staff at museums, libraries, and archives—as well as for the art and antiquarian trade and private collectors. This guide aims to offer guidance and assistance to anyone wishing to investigate the origins of their collection objects or holdings. Thematically, the guide focuses on the search for and identification of cultural property that was seized from—or looted from—its owners (who were predominantly Jewish) between 1933 and 1945. Suggested Citation:Deutsches Zentrum Kulturgutverluste, Arbeitskreis Provenienzforschung e.V, Deutscher Bibliotheksverband, Deutscher Museumsbund, & ICOM Deutschland (Hrsg.). (2019). Leitfaden Provenienzforschung: Zur Identifizierung von Kulturgut, das während der nationalsozialistischen Herrschaft verfolgungsbedingt entzogen wurde. Deutsches Zentrum Kulturgutverluste. https://kulturgutverluste.de/sites/default/files/2023-04/Leitfaden-Anlage-Download.pdf"@en ;
+    dcterms:identifier "APADYR" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Leitfaden Provenienzforschung. Zur Identifizierung von Kulturgut, das während der nationalsozialistischen Herrschaft verfolgungsbedingt entzogen wurde (2019)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q17637604> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://kulturgutverluste.de/sites/default/files/2023-04/Leitfaden-Download.pdf> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175> .
+

@@ -1,0 +1,20 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N84WLO> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Menschliche Überreste im Depot. Empfehlungen für Betreuung und Nutzung (2021)"@de ;
+    dcterms:description "Die Empfehlungen in diesem Leitfaden sind allgemein gehalten und gehen vor allem auf solche menschlichen Überreste ein, die von den Museen und Universitätssammlungen zu Unrecht erworben wurden oder deren Herkunft ungeklärt ist. Besonders ausführlich werden deshalb Aspekte des Besitzanspruchs, der Ausstellung und Kommunikation sowie der Repatriierung und Restitution diskutiert. Zitiervorschlag: Fuchs, J., Gabler, D., Markert, M., Herm, C., & Mühlenberend, S. (2021). Menschliche Überreste im Depot. Empfehlungen für Betreuung und Nutzung (Koordinierungsstelle für wissenschaftliche Universitätssammlungen in Deutschland, Hrsg.; 2. Aufl.). https://wissenschaftliche-sammlungen.de/files/4416/2140/5696/Menschliche_berreste_im_Depot_V2.pdf"@de,
+        "The recommendations in this guide are general in nature and focus primarily on human remains held by museums and university collections that were acquired illicitly or whose provenance remains unclear. Consequently, aspects regarding claims of ownership, exhibition and communication, as well as repatriation and restitution, are discussed in particular detail. Suggested citation: Fuchs, J., Gabler, D., Markert, M., Herm, C., & Mühlenberend, S. (2021).Menschliche Überreste im Depot. Empfehlungen für Betreuung und Nutzung (Koordinierungsstelle für wissenschaftliche Universitätssammlungen in Deutschland, Ed.; 2nd ed.). https://wissenschaftliche-sammlungen.de/files/4416/2140/5696/Menschliche_berreste_im_Depot_V2.pdf"@en ;
+    dcterms:identifier "N84WLO" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Menschliche Überreste im Depot. Empfehlungen für Betreuung und Nutzung (2021)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q17637604> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://wissenschaftliche-sammlungen.de/files/4416/2140/5696/Menschliche_berreste_im_Depot_V2.pdf> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662> .
+

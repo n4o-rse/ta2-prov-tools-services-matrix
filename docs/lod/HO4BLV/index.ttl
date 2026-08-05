@@ -1,0 +1,23 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/HO4BLV> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Wartime Losses"@de ;
+    dcterms:description "Die Datenbank Wartime Losses ist Teil der Division for Looted Art Poland und das einzige nationale Register für Kulturgüter, die infolge des Zweiten Weltkriegs innerhalb der Grenzen Polens nach 1945 verloren gingen. Hauptziel ist die Erfassung verfügbarer Informationen über im Krieg geplünderte Stätten. Alle in der Datenbank gespeicherten Daten bilden die Grundlage für die Recherchen zu Kriegsverlusten sowie für alle von der Abteilung durchgeführten Restitutionsmaßnahmen."@de,
+        "The electronic database of Wartime Losses belonging to the Division for Looted Art, which is part of the Department of Cultural Heritage, is the only national register of cultural property lost as a result of the Second World War from within the post 1945 borders of Poland. Its main aim is to inventory the best information gathered on the topic of sites, which were plundered as a result of warfare. All the data logged in the database forms the basis of searches for wartime losses and also any restitution activities undertaken by the Division."@en ;
+    dcterms:identifier "HO4BLV" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Wartime Losses"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <http://lootedart.gov.pl/en/product-war-losses> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493179> .
+

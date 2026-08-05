@@ -1,0 +1,27 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/FSUN7X> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Inventarbücher des Leibniz-Zentrums für Archäologie (LEIZA), ehemals Römisch-Germanisches Zentralmuseum (RGZM)"@de ;
+    dcterms:description "Das Leibniz-Zentrum für Archäologie (LEIZA), ehemals Römisch-Germanisches Zentralmuseum (RGZM), wurde 1852 als Forschungsmuseum gegründet, um eine Sammlung der wichtigsten archäologischen Funde zunächst Mittel- und Westeuropas anzulegen. Das Sammelgebiet wurde danach sukzessive auf ganz Europa, Vorderasien und Nordafrika erweitert. Bis um 1900 wurden vor allem Kopien von archäologischen Funden angefertigt, danach auch zunehmend Originale in die Sammlung integriert. In den Inventarbüchern des LEIZA sind alle Zugänge an Kopien und Originalobjekten verzeichnet inklusive Zeichnungen und - soweit aufgenommen - Angaben zu Vorbesitzer und Fundort. Das Portal bietet einen Zugang zu den Digitalisaten der Inventarbücher bis 2001 und eingeschränkte Suchmöglichkeiten."@de,
+        "The Leibniz-Zentrum für Archäologie (LEIZA), formerly Römisch-Germanisches Zentralmuseum (RGZM), was founded in 1852 as a research museum with the aim of establishing a collection of the most important archaeological finds, initially from Central and Western Europe. The scope of the collection was subsequently expanded to include all of Europe, the Near East, and North Africa. Until around 1900, copies of archaeological findings were mainly made; thereafter, original objects were increasingly incorporated into the collection. The LEIZA inventory books record all acquisitions of copies and original objects, including drawings and—where available—information on previous owners and the site of discovery. The portal provides access to digitized versions of the inventory books up to 2001 and offers limited search options."@en ;
+    dcterms:identifier "FSUN7X" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Inventarbücher des Leibniz-Zentrums für Archäologie (LEIZA), ehemals Römisch-Germanisches Zentralmuseum (RGZM)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.leiza.de/forschung/infrastrukturen/sammlungen/inventarbuecher> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181>,
+        <http://www.wikidata.org/entity/Q7991> .
+

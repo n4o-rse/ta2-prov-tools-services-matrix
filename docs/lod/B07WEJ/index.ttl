@@ -1,0 +1,26 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/B07WEJ> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "MuseumPlus"@de ;
+    dcterms:description "MuseumPlus ist eine umfassende Software zur Sammlungsverwaltung, die für Museen, Galerien und Archive entwickelt wurde, um die Dokumentation, den Erhalt und die Zugänglichkeit von Kulturgütern zu optimieren. Sie unterstützt Institutionen bei der Verwaltung vielfältiger Sammlungen, einschließlich Kunstwerken, historischen Objekten und digitalen Medien. Informationen zu Erwerbung und Provenienz können im Kernmodul von MuseumPlus dokumentiert werden."@de,
+        "MuseumPlus is a comprehensive collection management software package designed for museums, galleries and archives to optimise the documentation, preservation and accessibility of cultural assets. It supports institutions in managing diverse collections, including works of art, historical objects and digital media. Information on acquisitions and provenance can be recorded in the core module of MuseumPlus."@en ;
+    dcterms:identifier "B07WEJ" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "MuseumPlus"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q122900864> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.zetcom.com/museumplus-de/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181>,
+        <http://www.wikidata.org/entity/Q7991> .
+

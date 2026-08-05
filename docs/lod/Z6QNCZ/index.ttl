@@ -1,0 +1,22 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/Z6QNCZ> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "The cultural values – the victims of the war, Lost Art Russland"@de ;
+    dcterms:description "Das Kulturministerium der Russischen Föderation stellt in dem Projekt „Cultural values –the victims of the war“ Fakten über die russischen militärischen Verluste, betroffene Museen, Listen der geplünderten und zerstörten Kunstwerke, Bücher, Manuskripte, Archivbestände und deren restaurierten Abbildungen bereit. Zudem sind Daten zu Ausstellungen und wissenschaftlichen Publikationen zu mobilen Kulturgütern, die nach dem Ende des Zweiten Weltkrieges in russische Kultureinrichtungen als Entschädigung für erlittene Schäden gelangten, vertreten."@de,
+        "In the project \"Cultural Values ​​– The Victims of War,\" the Ministry of Culture of the Russian Federation provides information regarding Russian military losses, affected museums, and lists of looted and destroyed artworks, books, manuscripts, and archival holdings—along with images of their restored counterparts. Furthermore, the project includes data on exhibitions and scholarly publications concerning movable cultural property that entered Russian cultural institutions following the end of the Second World War as compensation for damages sustained."@en ;
+    dcterms:identifier "Z6QNCZ" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "The cultural values – the victims of the war, Lost Art Russland"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136>,
+        <http://www.wikidata.org/entity/Q17637604> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://lostart.ru/en/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493181> .
+

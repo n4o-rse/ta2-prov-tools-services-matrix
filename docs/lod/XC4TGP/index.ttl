@@ -1,0 +1,23 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/XC4TGP> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Digital Resources for Researching Materials from Colonial Contexts in Libraries, Archives and Museums & University Collections (2024)"@de ;
+    dcterms:description "Das Arbeitspapier gibt einen Überblick über Ressourcen zur Forschung zu Materialien aus kolonialen Kontexten in Bibliotheken, Archiven und Museen sowie Universitätssammlungen. Es basiert auf den Vorträgen der Autor:innen auf der digitalen Informationsveranstaltung \"Provenienzforschung und Fördermöglichkeiten in Deutschland\", die vom Netzwerk Koloniale Kontexte am 14. und 16. Februar 2024 veranstaltet wurde. Zitiervorschlag: Grimme, G., Hüsgen, J., & Müller, L. (2024). Digital Resources for Researching Materials from Colonial Contexts in Libraries, Archives and Museums & University Collections. https://doi.org/10.18452/30911"@de,
+        "This working paper provides an overview of resources for researching materials from colonial contexts in libraries, archives, museums, and university collections. It is based on presentations delivered by the authors at the digital information event \"Provenance Research and Funding Opportunities in Germany,\" organized by the Network Colonial Contexts on February 14 and 16, 2024. Suggested citation: Grimme, G., Hüsgen, J., & Müller, L. (2024). Digital Resources for Researching Materials from Colonial Contexts in Libraries, Archives and Museums & University Collections. https://doi.org/10.18452/30911"@en ;
+    dcterms:identifier "XC4TGP" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Digital Resources for Researching Materials from Colonial Contexts in Libraries, Archives and Museums & University Collections (2024)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q17637604> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://doi.org/10.18452/30911> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q7991> .
+

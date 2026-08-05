@@ -1,0 +1,23 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/NF5V4K> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Ethnografische Museen oder Einrichtungen mit bedeutenden ethnografischen Sammlungen"@de ;
+    dcterms:description "Diese Liste der Museen für Völkerkunde enthält Völkerkundemuseen (Ethnologie), teils auch unter der Bezeichnung Ethnographisches Museum oder Museum für Anthropologie (Wissenschaft vom Menschen). Sie alle zeigen Sammlungen von Artefakten und Ethnographien (Völkerbeschreibungen) verschiedener Ethnien und indigener Völker und ihrer Kulturen."@de,
+        "This list of ethnographic museums includes museums of ethnology, some of which are also known as ethnographic museums or museums of anthropology (the study of humankind). They all display collections of artifacts and ethnographic accounts (descriptions of peoples) from various ethnic groups and indigenous peoples and their cultures."@en ;
+    dcterms:identifier "NF5V4K" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Ethnografische Museen oder Einrichtungen mit bedeutenden ethnografischen Sammlungen"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://de.wikipedia.org/wiki/Liste_von_Museen_f%C3%BCr_V%C3%B6lkerkunde> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493176> .
+

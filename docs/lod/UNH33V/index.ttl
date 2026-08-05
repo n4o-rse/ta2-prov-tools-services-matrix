@@ -1,0 +1,23 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/UNH33V> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Art Loss Register"@de ;
+    dcterms:description "Das Art Loss Register (ALR) wurde 1990 in London gegründet und verfügt über die weltweit größte private Datenbank für verlorene, gestohlene und geraubte Kunstwerke, Antiquitäten und Sammlerstücke. Derzeit sind mehr als 700.000 Objekte erfasst. Der Kunsthandel kann in dieser Datenbank gebührenpflichtig seine Angebote prüfen lassen, auch Unternehmen und Privatpersonen können gegen eine Gebühr gestohlene Kunstwerke registrieren oder prüfen lassen, ob es sich bei einzelnen Werken um Diebesgut handelt oder Restitutionsansprüche vorliegen."@de,
+        "The Art Loss Register (ALR) was founded in 1990 in London and maintains the world’s largest private database of lost, stolen and looted works of art, antiques and collectables. Currently, more than 700,000 items are listed. Art dealers can have their listings checked against this database for a fee; companies and private individuals can also, for a fee, register stolen artworks or check whether individual works are stolen property or subject to restitution claims."@en ;
+    dcterms:identifier "UNH33V" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Art Loss Register"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.artloss.com> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493181> .
+

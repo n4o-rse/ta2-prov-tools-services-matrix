@@ -1,0 +1,22 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/E5W9BC> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Sammlung Linz"@de ;
+    dcterms:description "Datenbank zur Sammlung Linz: Seit Juli 2008 ist die Datenbank zur Sammlung Linz online und wird vom Bundesamt für zentrale Dienste und offene Vermögensfragen (BADV) bzw. seit 2017 Bundesverwaltungsamt (BVA) sowie Deutsches Historisches Museum (DHM) betrieben. Die Datenbank enthält Datensätze zu circa 6.700 Kunstwerken, die für das geplante Führermuseum (aber auch für andere Sammlungen und Museen) von Adolf Hitler und seinen Sonderbeauftragten zusammengetragen wurden. Neben den Objektinformationen befinden sich in der Datenbank noch Fotografien, wenn vorhanden."@de,
+        "Database on the Linz Collection: The database on the Linz Collection has been online since July 2008 and is operated by the Federal Office for Central Services and Unresolved Property Issues (BADV) – which became the Federal Office of Administration (BVA) in 2017 – and the German Historical Museum (DHM). The database contains records for approximately 6,700 works of art that were collected by Adolf Hitler and his special representatives for the planned Führer Museum (as well as for other collections and museums). In addition to information about the objects, the database also includes photographs, where available."@en ;
+    dcterms:identifier "E5W9BC" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Sammlung Linz"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.dhm.de/datenbank/linzdb/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493181> .
+

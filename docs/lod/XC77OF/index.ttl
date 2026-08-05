@@ -1,0 +1,21 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/XC77OF> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Koloniale Kontexte in Bibliotheken. Ein Leitfaden (2026)"@de ;
+    dcterms:description "Bestände aus kolonialen Kontexten finden sich in vielen Bibliotheken. Sie umfassen unter anderem Bücher, Handschriften, Fotografien, Filme, Tonaufnahmen und Archivmaterialien, die im Zusammenhang mit kolonialer Herrschaft, Wissensproduktion und kultureller Aneignung entstanden sind oder koloniale Perspektiven und Machtverhältnisse dokumentieren. Der vorliegende Leitfaden bietet Bibliotheken eine praxisorientierte Orientierung für den Umgang mit solchen Beständen. Er behandelt Fragen der Provenienzforschung, Bestandspräsentation und digitaler Bereitstellung, der Erwerbung sowie der Erschließung und Metadatenarbeit. Dabei werden rechtliche, ethische und organisatorische Aspekte ebenso berücksichtigt wie die Einbeziehung unterschiedlicher Perspektiven und die Bedeutung internationaler Kooperationen. Zitiervorschlag: Deutscher Bibliotheksverband e. V. (dbv) & Vereinigung Österreichischer Bibliothekarinnen und Bibliothekare (VÖB) (Hrsg.). (2026). Koloniale Kontexte in Bibliotheken. Ein Leitfaden. https://doi.org/10.18452/37497"@de,
+        "Many libraries hold collections from colonial contexts. These include books, manuscripts, photographs, films, sound recordings and archival materials that were produced in connection with colonial rule, the production of knowledge and cultural appropriation, or that document colonial perspectives and power relations. This guide offers libraries practical guidance on how to handle such collections. It addresses issues of provenance research, collection presentation and digital access, acquisition, as well as cataloguing and metadata work. In doing so, it takes into account legal, ethical and organisational aspects, as well as the inclusion of diverse perspectives and the importance of international cooperation. Suggested citation: German Library Association (dbv) & Association of Austrian Librarians (VÖB) (eds.). (2026). Colonial Contexts in Libraries. A Guide. https://doi.org/10.18452/37497"@en ;
+    dcterms:identifier "XC77OF" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Koloniale Kontexte in Bibliotheken. Ein Leitfaden (2026)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q17637604>,
+        <http://www.wikidata.org/entity/Q9465> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://doi.org/10.18452/37497> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493176> .
+

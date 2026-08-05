@@ -1,0 +1,26 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/IVXK0K> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Projektbericht Provenienzforschung in NRW: Informationen und Empfehlungen für eine systematische, flächendeckende und nachhaltige Provenienzforschung (2019)"@de ;
+    dcterms:description "Die Ergebnisse des Projekts „Provenienzforschung in NRW“ (2017 – 2019) sind im Projektabschlussbericht „Provenienzforschung in NRW – Informationen und Empfehlungen für eine systematische, flächendeckende und nachhaltige Provenienzforschung“ publiziert. Als praktisches Nachschlagewerk liefert er wichtige Informationen zu Strukturen, Akteuren und Methoden der Provenienzforschung sowie die Erkenntnisse und Empfehlungen des Projekts. Zitiervorschlag: Türnich, R., Heckötter, A., & Offergeld, A. (2019). Projektbericht Provenienzforschung in NRW: Informationen und Empfehlungen für eine systematische, flächendeckende und nachhaltige Provenienzforschung (Landschaftsverband Rheinland, Hrsg.)."@de,
+        "The results of the project \"Provenienzforschung in NRW (Provenance Research in NRW) (2017–2019)\" are published in the final project report, \"Provenienzforschung in NRW – Informationen und Empfehlungen für eine systematische, flächendeckende und nachhaltige Provenienzforschung\" (Provenance Research in NRW: Information and Recommendations for Systematic, Comprehensive, and Sustainable Provenance Research). Serving as a practical reference guide, the report provides key information regarding the structures, stakeholders, and methodologies of provenance research, as well as the project’s findings and recommendations. Suggested citation: Türnich, R., Heckötter, A., & Offergeld, A. (2019). Projektbericht Provenienzforschung in NRW: Informationen und Empfehlungen für eine systematische, flächendeckende und nachhaltige Provenienzforschung (Ed. by Landschaftsverband Rheinland)."@en ;
+    dcterms:identifier "IVXK0K" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Projektbericht Provenienzforschung in NRW: Informationen und Empfehlungen für eine systematische, flächendeckende und nachhaltige Provenienzforschung (2019)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q17637604> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.lvr.de/de/nav_main/kultur/berdasdezernat_1/frderungen/museumsberatung/provenienzforschung/projektbericht_und_arbeitshilfen/inhaltsseite_181.jsp> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181>,
+        <http://www.wikidata.org/entity/Q7991> .
+

@@ -1,0 +1,24 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/PFP0QT> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "DDB Provenienz: Ausgewähltes Vokabular"@de ;
+    dcterms:description "Entwickelt im Projekt \"Sammlungsgut aus kolonialen Kontexten\", dient das Vokabular dazu, den Objekterwerb in Unrechtskontexten digital zu dokumentieren. Kontexte beziehen sich sowohl auf den NS-Kontext, koloniale Kontexte sowie SBZ und DDR. Das Vokabular wird nicht als geschlossen gedacht, sondern steht für Erweiterungen offen. Die im Vokabular gelisteten Begriffe sind zudem Werte für \"Event Methode\", eines Elements von Lightweight Information Describing Objects (LIDO)."@de,
+        "Developed as part of the project \"Sammlungsgut aus kolonialen Kontexten\" (Collection Items from Colonial Contexts) this vocabulary is designed to digitally document the acquisition of objects in contexts of injustice. These contexts include the Nazi era, colonial contexts, as well as the Soviet Occupation Zone and the GDR. The vocabulary is not intended to be closed but is open to expansion. The terms listed in the vocabulary also serve as values for the “Event Method,” an element of Lightweight Information Describing Objects (LIDO)."@en ;
+    dcterms:identifier "PFP0QT" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "DDB Provenienz: Ausgewähltes Vokabular"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q1725664> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://xtree-public.digicult-verbund.de/vocnet/?uriVocItem=http://ddb.vocnet.org/provenance/&startNode=p0030&lang=de&d=n> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181> .
+

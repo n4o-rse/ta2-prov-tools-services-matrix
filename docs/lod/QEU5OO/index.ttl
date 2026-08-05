@@ -1,0 +1,24 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/QEU5OO> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Deutsche Fotothek | Provenienzmerkmale"@de ;
+    dcterms:description "Das Online-Portal der Deutschen Fotothek in der SLUB Dresden ermöglicht den Zugang zu einem rund sieben Millionen Fotografien umfassenden Bildbestand. Die in der SLUB Dresden angesiedelte Deutsche Fotothek zählt damit zu den wichtigsten Bildarchiven Europas. In der Bildsuche des Online-Angebots werden mittels des Suchbegriffs „Provenienzmerkmal“ über 11.000 Provenienzmerkmale wie Stempel, Exlibris, Etiketten, Widmungen, Autogramme erfasst und über deskriptive Merkmale und Abbildungen erschlossen. Werke mit NS-Raubgut-Verdacht und -Nachweis werden eigens ausgezeichnet."@de,
+        "The Deutsche Fotothek’s online portal at the SLUB Dresden provides access to an image collection comprising around seven million photographs. Based at the SLUB Dresden, the Deutsche Fotothek is thus one of Europe’s most important image archives. In the image search function of the online service, over 11,000 provenance markers – such as stamps, bookplates, labels, dedications and autographs – are recorded using the search term ‘Provenienzmerkmal’ and indexed via descriptive features and images. Works suspected of being Nazi-looted or confirmed as such are specifically marked."@en ;
+    dcterms:identifier "QEU5OO" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Deutsche Fotothek | Provenienzmerkmale"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.deutschefotothek.de/gallery/freitext/provenienzmerkmale> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181> .
+

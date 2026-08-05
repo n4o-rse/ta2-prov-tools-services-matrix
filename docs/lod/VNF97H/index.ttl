@@ -1,0 +1,20 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/VNF97H> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "New York Archaeology: Referencing Indigenous Communities"@de ;
+    dcterms:description "Ziel des NYAC Nomenclature Committee ist es, einen Leitfaden zu erstellen, der einen respektvollen Umgang mit der in der archäologischen Berichterstattung auf allen Ebenen der Branche verwendeten Sprache beschreibt. Sowohl das Leitliniendokument als auch die Excel-Tabelle können heruntergeladen werden. Bei der Excel-Tabelle handelt es sich um eine durchsuchbare (und filterbare) Liste, die den Benutzer zu einer geeigneteren Wortwahl führt, sowie um Referenzinformationen und Links zu weiteren Quellen."@de,
+        "The goal of the NYAC Nomenclature Committee is to create a guide that outlines respectful language practices in archaeological reporting across all levels of the profession. Both the guideline document and the Excel spreadsheet are available for download. The Excel spreadsheet is a searchable (and filterable) list that guides users toward more appropriate word choices, as well as providing reference information and links to additional resources."@en ;
+    dcterms:identifier "VNF97H" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "New York Archaeology: Referencing Indigenous Communities"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q17637604> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://nysarchaeology.org/nyac/nyac-nomenclature-committee/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493176> .
+

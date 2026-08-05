@@ -1,0 +1,26 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/IZOTK5> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Forschungsverbund Provenienzforschung Bayern"@de ;
+    dcterms:description "Der Forschungsverbund Provenienzforschung Bayern (FPB) ist 2015 auf Initiative des Bayerischen Staatsministeriums für Bildung und Kultus, Wissenschaft und Kunst gegründet worden. Er dient der Vernetzung und dem Austausch von Archiven, Bibliotheken, Museen und Forschungsinstituten, die sich mit Provenienzforschung befassen. Derzeit gehören dem Forschungsverbund 26 Institutionen an, deren Ansprechpartner:innen auf der Webseite hinterlegt sind. Zudem sind die bisher erfolgten Restitutionen, Fundmeldungen der Bayerischen Einrichtungen in die Lost Art-Datenbank sowie digitale Quellen und Tätigkeitsberichte der Mitglieder und Kooperationspartner:innen verzeichnet."@de,
+        "The Forschungsverbund Provenienzforschung Bayern (FPB) was founded in 2015 on the initiative of the Bavarian State Ministry of Education, Culture, Science and the Arts. Its purpose is to facilitate networking and exchange among archives, libraries, museums and research institutes engaged in provenance research. The research network currently comprises 26 institutions, whose contact details are listed on the website. The site also records restitutions made to date, reports of discoveries by Bavarian institutions submitted to the Lost Art database, as well as digital sources and activity reports from members and cooperation partners."@en ;
+    dcterms:identifier "IZOTK5" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Forschungsverbund Provenienzforschung Bayern"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493107> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://provenienzforschungsverbund-bayern.de/de/home> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181>,
+        <http://www.wikidata.org/entity/Q7991> .
+

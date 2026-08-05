@@ -1,0 +1,20 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/R3ZKT2> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "LexiQamus"@de ;
+    dcterms:description "LexiQamus ist Teil des MENALIB Fachinformationsdienst Nahost-, Nordafrika- und Islamstudien. LexiQamus ist ein Online-Tool, das helfen kann, unleserliche Wörter aus osmanisch-türkischen Texten zu identifizieren."@de,
+        "LexiQamus is part of MENALIB, the specialized information service for Middle Eastern, North African, and Islamic studies. LexiQamus is an online tool that can help identify illegible words in Ottoman Turkish texts."@en ;
+    dcterms:identifier "R3ZKT2" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "LexiQamus"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q107894005> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.lexiqamus.com/en> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493176> .
+

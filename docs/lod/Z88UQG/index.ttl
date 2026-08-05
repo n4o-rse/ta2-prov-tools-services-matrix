@@ -1,0 +1,21 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/Z88UQG> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Biographische Datenbanken | Bundesstiftung zur Aufarbeitung der SED-Diktatur"@de ;
+    dcterms:description "„Wer war wer in der DDR? Ein Lexikon ostdeutscher Biographien\" und „Deutsche Kommunisten: Biographisches Handbuch 1918 bis 1945\" – zwei Standardwerke, deren insgesamt rund 5400 Biographien hier online als Datenbank zur Recherche bereitstehen. Sie können nach Nachname, Vorname, Pseodoymn, Position oder im Volltext suchen."@de,
+        "\"Wer war wer in der DDR? Ein Lexikon ostdeutscher Biographien\" and \"Deutsche Kommunisten: Biographisches Handbuch 1918 bis 1945\"—two standard reference works whose combined total of approximately 5,400 biographies are available here online as a searchable database. You can search by surname, first name, pseudonym, position, or full text."@en ;
+    dcterms:identifier "Z88UQG" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Biographische Datenbanken | Bundesstiftung zur Aufarbeitung der SED-Diktatur"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.bundesstiftung-aufarbeitung.de/de/recherche/kataloge-datenbanken/biographische-datenbanken> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493179> .
+

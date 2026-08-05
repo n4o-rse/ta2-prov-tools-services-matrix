@@ -1,0 +1,21 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/ILU941> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "MIDA ─ Das Moderne Indien in Deutschen Archiven 1706-1989"@de ;
+    dcterms:description "Ziel des Langfristvorhabens „Das Moderne Indien in Deutschen Archiven“ (MIDA) ist es, die Bestände deutscher Archive zur Geschichte des modernen Indiens und zur deutsch-indischen Verflechtungsgeschichte von 1706 bis 1989/90 systematisch in einer Datenbank zu erfassen und inhaltlich zu erschließen. Über diese Erfassung der relevanten Bestände hinaus soll deren Aufbereitung in einem digitalen Archivführer gewährleisten, diese Archivdaten langfristig verfügbar zu machen."@de,
+        "The goal of the long-term project “Modern India in German Archives” (MIDA) is to systematically catalog and index the holdings of German archives relating to the history of modern India and the history of German-Indian relations from 1706 to 1989/90 in a database. In addition to cataloging the relevant holdings, their presentation in a digital archive guide is intended to ensure the long-term availability of this archival data."@en ;
+    dcterms:identifier "ILU941" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "MIDA ─ Das Moderne Indien in Deutschen Archiven 1706-1989"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.projekt-mida.de/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493176> .
+

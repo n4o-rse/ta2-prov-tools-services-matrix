@@ -1,0 +1,21 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/ZO82E9> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Damaged cultural sites in Ukraine verified by UNESCO"@de ;
+    dcterms:description "Die UNESCO führt eine vorläufige Schadensbewertung von Kulturgütern durch, indem sie gemeldete Vorfälle mit mehreren glaubwürdigen Quellen abgleicht. Diese veröffentlichten Daten, die regelmäßig aktualisiert werden, stellen keine Verpflichtung seitens der Organisation dar. Die UNESCO arbeitet zudem mit ihren Partnerorganisationen zusammen, um einen Mechanismus für die unabhängige, koordinierte Auswertung von Daten in der Ukraine zu entwickeln, einschließlich der Analyse von Satellitenbildern, im Einklang mit den Bestimmungen des Haager Abkommens von 1954 zum Schutz von Kulturgut bei bewaffneten Konflikten."@de,
+        "UNESCO is conducting a preliminary damage assessment for cultural properties by cross-checking the reported incidents with multiple credible sources. These published data which will be regularly updated do not commit the Organization. UNESCO is also developing, with its partner organizations, a mechanism for independent coordinated assessment of data in Ukraine, including satellite image analysis, in line with provisions of the 1954 Hague Convention for the Protection of Cultural Property in the Event of Armed Conflict."@en ;
+    dcterms:identifier "ZO82E9" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Damaged cultural sites in Ukraine verified by UNESCO"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.unesco.org/en/ukraine-war/damaged-cultural-sites> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493181> .
+

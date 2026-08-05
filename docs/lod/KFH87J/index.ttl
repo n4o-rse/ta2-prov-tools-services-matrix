@@ -1,0 +1,20 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/KFH87J> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Nazi-Era Provenance of Museum Collections. A research guide (2024)"@de ;
+    dcterms:description "Das Buch Nazi-Era Provenance of Museum Collections vermittelt das Wissen und die Strategien, die für die Auseinandersetzung mit dem Schatten der nationalsozialistischen Vergangenheit in Museumssammlungen unerlässlich sind. Jacques Schuhmacher bietet die notwendige historische Orientierung, um die komplexe Kampagne der systematischen Enteignung und Vernichtung durch die Nationalsozialisten zu verstehen, und beleuchtet das aktuelle Umfeld, in dem die museale Provenienzforschung zur NS-Zeit stattfindet. Dabei führt das Buch in die Forschungsmethoden und -mittel ein, mit denen die Geschichten hinter den Objekten aufgedeckt werden können. Zitiervorschlag: Schuhmacher, J. (2024). Nazi-Era Provenance of Museum Collections. A research guide. UCL Press, V&A London. https://doi.org/10.14324/111.9781800086890"@de,
+        "The book Nazi-Era Provenance of Museum Collections provides the knowledge and strategies essential for confronting the shadow of the National Socialist past within museum collections. Jacques Schuhmacher offers the necessary historical orientation to understand the complex campaign of systematic expropriation and destruction carried out by the National Socialists, and sheds light on the current environment in which museum provenance research regarding the Nazi era takes place. In doing so, the book introduces the research methods and resources that enable the stories behind the objects to be uncovered. Suggested citation: Schuhmacher, J. (2024). Nazi-Era Provenance of Museum Collections: A Research Guide. UCL Press, V&A London. https://doi.org/10.14324/111.9781800086890"@en ;
+    dcterms:identifier "KFH87J" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Nazi-Era Provenance of Museum Collections. A research guide (2024)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q17637604> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://uclpress.co.uk/book/nazi-era-provenance-of-museum-collections/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175> .
+

@@ -1,0 +1,26 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/KHXINC> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Categories for the Description of Works of Art (CDWA)"@de ;
+    dcterms:description "Die \"Categories for the Description of Works of Art\" (CDWA) umfassen eine Reihe von Richtlinien für best practice beim Katalogisieren und Beschreiben von Kunstwerken, Architektur, anderem materiellen Kulturerbe, Gruppen und Sammlungen von Werken sowie anderen Bildern. CDWA umfassen c. 540 Kategorien und Subkategorieren. Eine kleine Gruppe gilt als Kernkategorien, da sie die Mindestinformationen enthalten, die zur Identifizierung und Beschreibung eines Werks erforderlich sind."@de,
+        "The “Categories for the Description of Works of Art” (CDWA) comprise a set of best-practice guidelines for cataloging and describing works of art, architecture, other tangible cultural heritage, groups and collections of works, and other images. CDWA includes approximately 540 categories and subcategories. A small group is considered core categories, as they contain the minimum information required to identify and describe a work."@en ;
+    dcterms:identifier "KHXINC" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Categories for the Description of Works of Art (CDWA)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q1725664> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.getty.edu/research/publications/electronic_publications/cdwa/definitions.html> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181> .
+

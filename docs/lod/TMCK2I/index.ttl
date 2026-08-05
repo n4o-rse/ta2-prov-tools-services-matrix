@@ -1,0 +1,27 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/TMCK2I> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Proveana Glossar"@de ;
+    dcterms:description "Im Glossar der Datenbank Provena vom Deutschen Zentrum Kulturgutverluste sind Erklärungen zu Begriffen aus dem Bereich der Provenienzforschung und den vier Forschungskontexten von Proveana (NS, Koloniale Kontexte, SBZ/DDR, kreigsbedingt verlagertes Kulturgut) aufgeführt."@de,
+        "The glossary of the Provena database, maintained by the Deutsches Zentrum Kulturgutverluste, contains explanations of terms relating to provenance research and Provena’s four research contexts (Nazi era, colonial contexts, the Soviet Occupation Zone/GDR, and cultural property displaced as a result of the war)."@en ;
+    dcterms:identifier "TMCK2I" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Proveana Glossar"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q1725664> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.proveana.de/de/glossar> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181>,
+        <http://www.wikidata.org/entity/Q7991> .
+

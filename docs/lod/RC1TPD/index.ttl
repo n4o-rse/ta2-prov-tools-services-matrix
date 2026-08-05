@@ -1,0 +1,24 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/RC1TPD> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Online Collection der Staatlichen Kunstsammlungen Dresden"@de ;
+    dcterms:description "Die Staatlichen Kunstsammlungen Dresden haben über 1 Million Objekte, davon befinden sich in der Online Collection 402.866. Nicht nur Kunstobjekte sind in der Datenbank zu finden. Auch die Staatlichen Ethnographischen Sammlungen Sachsen (SES) veröffentlichen Objektinformationen über die Online-Sammlung."@de,
+        "The Dresden State Art Collections hold over 1 million objects, 402,866 of which are available in the Online Collection. The database contains more than just works of art. The Saxon State Ethnographic Collections (SES) also publish information about their objects through the Online Collection."@en ;
+    dcterms:identifier "RC1TPD" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Online Collection der Staatlichen Kunstsammlungen Dresden"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://skd-online-collection.skd.museum> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179> .
+

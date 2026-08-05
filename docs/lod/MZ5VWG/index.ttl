@@ -1,0 +1,21 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/MZ5VWG> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "DocQuest"@de ;
+    dcterms:description "DocQuest ist ein digitales Tool der Koordinationsstelle für Provenienzforschung NRW (KPF.NRW), das Archivrecherchen für die Provenienzforschung grundlegend verbessert. Ausgewählte digitalisierte Archivbestände wurden mittels KI-gestützter Sprachmodelle erschlossen. Die Archivalien lassen sich auf Einzelblatt-Ebene durchsuchen. Die Datenbasis umfasst relevante Bestände aus Bundes-, Landes- und ersten Kommunalarchiven – darunter Bundesarchivakten der Treuhandverwaltung für Kulturgut (B 323), des Amtes für Äußere Restitutionen und des Propagandaministeriums sowie kommunale Überlieferungen wie die Angebots- und Ankaufsakten der Städtischen Kunstsammlungen Düsseldorf aus der NS-Zeit. Der Bestand wird kontinuierlich erweitert."@de,
+        "DocQuest is a digital tool developed by the Coordination Office for Provenance Research in North Rhine-Westphalia (KPF.NRW) that significantly improves archival research for provenance studies. Selected digitized archival collections have been indexed using AI-powered language models. The archival records can be searched at the individual-page level. The database includes relevant collections from federal, state, and select municipal archives—including federal archive files from the Trust Administration for Cultural Property (B 323), the Office for External Restitution, and the Ministry of Propaganda, as well as municipal records such as the offer and purchase files of the Düsseldorf Municipal Art Collections from the Nazi era. The collection is continuously being expanded."@en ;
+    dcterms:identifier "MZ5VWG" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "DocQuest"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493181> .
+

@@ -1,0 +1,26 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/JF2OAR> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Leitfaden zur Standardisierung von Provenienzangaben (2018)"@de ;
+    dcterms:description "Der Leitfaden zur Standardisierung von Provenienzangaben stellt eine Empfehlungen für eine standardisierte Schreibweise von Provenienzangaben durch den Arbeitskreis Provenienzforschung e.V. dar. Er wurde als praktische Orientierungshilfe konzipiert, die sowohl den Einstieg in das Feld der Provenienzforschung erleichtern soll, als auch erfahrenen KollegInnen Impulse für die Dokumentation und Vermittlung ihrer Forschungsergebnisse liefern kann. Anhand von Beispielen zeigt der Leitfaden auf, wie sich die ermittelten Segmente einer Provenienzangabe ebenso detailliert wie nachvollziehbar zusammenfassen lassen. Der vorliegende Leitfaden versteht sich als ausbaufähiges Denkmodell und praktische Empfehlung und nicht als starres Regelwerk. Zitiervorschlag: Andratschke, C., Hartmann, J., Poltermann, J., Reuter, B., Schmeisser, I., & Schöddert, W. (2018). Leitfaden zur Standardisierung von Provenienzangaben (Arbeitskreis Provenienzforschung e. V., Hrsg.). https://www.arbeitskreis-provenienzforschung.org/wp-content/uploads/2022/10/Leitfaden_APFeV_online.pdf"@de,
+        "The Leitfaden zur Standardisierung von Provenienzangaben (Guidelines for the Standardization of Provenance Records) presents recommendations for the standardized formatting of provenance information, issued by the Working Group on Provenance Research (Arbeitskreis Provenienzforschung e. V.). It was conceived as a practical guide intended both to facilitate entry into the field of provenance research and to offer experienced colleagues fresh perspectives on the documentation and dissemination of their research findings. Through the use of examples, the guidelines demonstrate how the identified segments of a provenance record can be synthesized in a manner that is simultaneously detailed and comprehensible. These guidelines are intended to serve as an adaptable conceptual model and practical recommendation, rather than as a rigid set of rules. Suggested Citation: Andratschke, C., Hartmann, J., Poltermann, J., Reuter, B., Schmeisser, I., & Schöddert, W. (2018). Leitfaden zur Standardisierung von Provenienzangaben [Guidelines for the Standardization of Provenance Records] (Arbeitskreis Provenienzforschung e. V., Ed.). https://www.arbeitskreis-provenienzforschung.org/wp-content/uploads/2022/10/Leitfaden_APFeV_online.pdf"@en ;
+    dcterms:identifier "JF2OAR" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Leitfaden zur Standardisierung von Provenienzangaben (2018)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q17637604> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.arbeitskreis-provenienzforschung.org/wp-content/uploads/2022/10/Leitfaden_APFeV_online.pdf> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181>,
+        <http://www.wikidata.org/entity/Q7991> .
+

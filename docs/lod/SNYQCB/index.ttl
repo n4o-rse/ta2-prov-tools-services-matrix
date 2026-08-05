@@ -1,0 +1,26 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/SNYQCB> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Landesstelle für die nichtstaatlichen Museen in Bayern"@de ;
+    dcterms:description "Die Landesstelle für nichtstaatliche Museen in Bayern richtet sich an Häuser in kommunaler, kirchlicher, privater oder Vereinsträgerschaft. Als Fachbehörde und Serviceeinrichtung des Freistaats Bayern steht sie den Museen mit Beratung und Hilfen in allen Arbeitsbereichen zur Seite. Im Bereich der Provenienzforschung unterstützt die Landessstelle u.a. bei der Durchführung von NS-Erstchecks, bei der Antragstellung bei der Stiftung Deutsches Zentrum Kulturgutverluste, berät zur Thematik kritische DDR-Provenienzen und führt in die praktische Provenienzforschung und in den Umgang mit sensiblen Objekten vor Ort ein. Im Rahmen der Fortbildungsreihe MuseumsPraxis werden regelmäßig Grundlagen-Workshops angeboten."@de,
+        "The Landesstelle für nichtstaatliche Museen in Bayern is aimed at museums run by local authorities, churches, private individuals or associations. As a specialist authority and service provider for the Free State of Bavaria, it supports museums by offering advice and assistance across all areas of their work. In the field of provenance research, the Landesstelle provides support with carrying out initial Nazi-era checks, submitting applications to the Deutsches Zentrum Kulturgutverluste, offers advice on the subject of critical GDR provenances, and provides on-site training in practical provenance research and the handling of sensitive objects. Basic workshops are offered regularly as part of the MuseumsPraxis training series."@en ;
+    dcterms:identifier "SNYQCB" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Landesstelle für die nichtstaatlichen Museen in Bayern"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493107> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://museumsberatung-bayern.de/provenienzforschung> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181>,
+        <http://www.wikidata.org/entity/Q7991> .
+

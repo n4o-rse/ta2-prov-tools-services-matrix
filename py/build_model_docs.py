@@ -164,8 +164,9 @@ MERMAID = """flowchart LR
 # ---------------------------------------------------------------------------
 def load_graph() -> Graph:
     if not paths.GRAPH.exists():
-        raise SystemExit("dist/matrix-v2.ttl is missing — run "
-                         "`python py/build_rdf.py` first")
+        raise SystemExit(f"{paths.GRAPH} is missing — run "
+                         f"`python py/build_rdf.py` first "
+                         f"(working directory: {Path.cwd()})")
     return Graph().parse(paths.GRAPH, format="turtle")
 
 
@@ -485,7 +486,8 @@ def main() -> int:
            {"href": "filter.html", "label": "Filtern"},
            {"href": "sparql.html", "label": "SPARQL"},
            {"href": "schema.html", "label": "CSV & JSON"},
-           {"href": "model.html", "label": "Datenmodell"}]
+           {"href": "model.html", "label": "Datenmodell"},
+           {"href": "lod/", "label": "LOD-Browser"}]
 
     pages = [
         ("schema", "Schema der Tabellen- und JSON-Ausgabe",

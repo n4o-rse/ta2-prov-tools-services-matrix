@@ -1,0 +1,26 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/ADER6R> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Erwerbungsbücher der Staatlichen Museen zu Berlin"@de ;
+    dcterms:description "Bereitstellung der Erwerbungsbücher aller Häuser der Staatlichen Museen als pdf. Seit dem 17. Jahrhundert wird in handschriftlich verfassten Bänden über die Zugangskonditionen, den Vorbesitz und die Fundumstände sowie über spätere Verluste oder Verlagerungen des Sammlungsbestands berichtet. Die Erwerbungsbücher der Staatlichen Museen zu Berlin bilden bis heute den Bestandsnachweis der Museumssammlungen und spiegeln die wechselvolle Geschichte des Sammlungsaufbaus und der Provenienz der Bestände. Das Projekt „Provenienz und Bestand. Online Publikation der Erwerbungsbücher der Staatlichen Museen zu Berlin“ stellt den historischen Gesamtbestand von mehr als 1.000 Bänden bereit. Enthalten sind: Nationalgalerie, Kupferstichkabinett, Antikensammlung, Kunstgewerbemuseum, Ethnologisches Museum, Museum für Asiatische Kunst, Museum Europäischer Kulturen, Ägyptsiches Museum und Papyrussammlung, Gemäldegalerie, Kunstbibliothek, Museum für Islamische Kunst, Museum für Vor- und Frühgeschichte."@de,
+        "The acquisition records of all institutions within the Staatliche Museen zu Berlin are now available as PDF files. Since the 17th century, handwritten volumes have documented the terms of acquisition, previous ownership, and circumstances of discovery, as well as subsequent losses or relocations of the collection holdings. To this day, the acquisition records of the Staatliche Museen zu Berlin serve as the inventory of the museum collections and reflect the eventful history of the collections’ development and the provenance of the holdings. The project “Provenienz und Bestand. Online Publikation der Erwerbungsbücher der Staatlichen Museen zu Berlin” makes the entire historical collection of more than 1,000 volumes available. Included are: the National Gallery, the Print Room, the Collection of Antiquities, the Museum of Applied Arts, the Ethnological Museum, the Museum of Asian Art, the Museum of European Cultures, the Egyptian Museum and Papyrus Collection, the Picture Gallery, the Art Library, the Museum of Islamic Art, and the Museum of Prehistory and Early History."@en ;
+    dcterms:identifier "ADER6R" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Erwerbungsbücher der Staatlichen Museen zu Berlin"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.smb.museum/forschung/erwerbungsbuecher/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181> .
+

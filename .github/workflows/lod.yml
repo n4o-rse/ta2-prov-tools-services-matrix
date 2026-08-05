@@ -1,0 +1,124 @@
+name: LOD documentation
+
+# Generates the browsable Linked-Data documentation from the published graph
+# into docs/lod/ and commits it.
+#
+# Why not the reusable sparqlunicorn workflow: it deploys its output to the
+# gh-pages branch, by default into the root, which replaced the whole Pages
+# site — the pipeline's own pages were never served. With ghpages disabled it
+# generates the files and then discards them, because it has no commit step.
+#
+# Committing instead of deploying also matches how the rest of this repository
+# works: everything that is published is in the repository, reviewable in a
+# diff and archived with the Zenodo release. Pages then serves one directory,
+# main:/docs, and there is only one thing that can write to it.
+
+on:
+  push:
+    branches: ["main"]
+    paths:
+      - "dist/matrix-v2.ttl"
+      - ".github/workflows/lod.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lod-documentation
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch the ontdoc generator
+        uses: actions/checkout@v4
+        with:
+          repository: sparqlunicorn/sparqlunicornGoesGIS-ontdoc
+          # Pinned. An unpinned generator changes the published pages without
+          # anything in this repository having changed.
+          ref: v017
+          path: ontdocscript
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install rdflib pillow shapely requests
+
+      - name: Generate
+        run: |
+          rm -rf docs/lod
+          python ontdocscript/src/sparqlunicorn_ontdoc/docgeneration.py \
+            --input dist/matrix-v2.ttl \
+            --output docs/lod \
+            --prefixns https://w3id.org/n4o-metadata/prov-matrix/ \
+            --prefixnsshort base \
+            --createIndexPages true \
+            --createCollections true \
+            --createvowl true \
+            --metadatatable true \
+            --nonnspages false \
+            --labellang de \
+            --license https://creativecommons.org/licenses/by/4.0/ \
+            --exports ttl \
+            --iiif false \
+            --ckan false \
+            --ogcapifeatures false \
+            --offlinecompat false \
+            --datasettitle "N4O TA2 PROV Matrix Tools & Services (v2)" \
+            --publisher "NFDI4Objects" \
+            --publishingorg "NFDI4Objects" \
+            --repository "${{ github.server_url }}/${{ github.repository }}" \
+            --deploypath "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/lod/" \
+            --logourl https://raw.githubusercontent.com/n4o-rse/unicorn-ontdoc-template-n4o-metadata/main/icons/n4o_icon.png \
+            --templatepath https://github.com/n4o-rse/unicorn-ontdoc-template-n4o-metadata/archive/refs/tags/n4omd-v0.0.2.zip
+
+      - name: Drop pages Windows cannot check out
+        run: |
+          # The generator names a directory after the resource it documents, and
+          # it does that for every URI the graph mentions — including the
+          # mailto: addresses behind the contact details and a handful of landing
+          # pages carrying a query string. The resulting names contain : ? & * ,
+          # all legal on Linux and none of them legal on Windows, so Git refuses
+          # the whole checkout and the repository becomes unusable for half the
+          # team. There is no generator option for this (--nonnspages only
+          # removes the separate nonns_* files), so the pages are deleted here.
+          #
+          # What is lost: a stub page per external URI, saying little more than
+          # "this URI appears in this graph". The pages that matter — one per
+          # catalogue entry and per vocabulary term — all live under our own
+          # namespace and have portable names.
+          before=$(find docs/lod -type f | wc -l)
+          find docs/lod -depth -name '*[<>:"|?*]*' -exec rm -rf {} +
+          after=$(find docs/lod -type f | wc -l)
+          echo "removed $((before - after)) file(s) with unportable names, $after left"
+
+      - name: Refuse paths Windows cannot check out
+        run: |
+          # Belt and braces: if the deletion above ever stops matching, this
+          # fails the run rather than letting a broken checkout reach anybody.
+          bad=$(find docs/lod -name '*[<>:"|?*]*' || true)
+          if [ -n "$bad" ]; then
+            echo "::error::Paths that Windows cannot check out are still present:"
+            echo "$bad"
+            exit 1
+          fi
+          echo "All generated paths are portable."
+
+      - name: Commit if anything changed
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/lod
+          # An unchanged graph produces unchanged pages, so most runs have
+          # nothing to commit. Committing anyway would append an empty change to
+          # the history on every push and re-trigger this workflow.
+          if git diff --cached --quiet; then
+            echo "docs/lod is unchanged."
+          else
+            git commit -m "docs(lod): regenerate from dist/matrix-v2.ttl [skip ci]"
+            git push
+          fi

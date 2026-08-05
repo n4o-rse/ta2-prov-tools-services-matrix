@@ -1,0 +1,25 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/QO188L> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "dbv - Empfehlung Sammlungen in der Provenienzerschließung (2020)"@de ;
+    dcterms:description "Die dbv-Kommission Provenienzforschung und Provenienzerschließung empfiehlt, Sammlungen im Rahmen der Provenienzerschließung über Werksätze in der GND zu erfassen und bei der Provenienzerschließung mit den zugehörigen Objekten zu verknüpfen. Gleichzeitig sind diese Empfehlungen grundsätzlich als Option zu verstehen. Sie können und sollen angesichts begrenzter Ressourcen nach Maßgabe eigener Priorisierung und selbstverständlich nach Maßgabe des zu beschreibenden Materials umgesetzt werden. Zitiervorschlag: Deutscher Bibliotheksverband, & Kommission Provenienzforschung und Provenienzerschließung. (2020). Empfehlungen Sammlungen in der Provenienzerschließung. https://www.bibliotheksverband.de/sites/default/files/2020-12/Empfehlungen%20Sammlungen%20in%20der%20Provenienzerschließung.pdf"@de,
+        "The dbv Kommission Provenienzforschung und Provenienzerschließung (Commission on Provenance Research and Provenance Description) recommends that, within the scope of provenance description, collections be recorded via \"work sets\" in the GND and linked to their associated objects. At the same time, these recommendations are fundamentally to be understood as optional guidelines. Given limited resources, they may—and indeed should—be implemented in accordance with an institution's own priorities and, naturally, in accordance with the specific nature of the material being described. Suggested Citation: Deutscher Bibliotheksverband, & Kommission Provenienzforschung und Provenienzerschließung. (2020). Empfehlungen Sammlungen in der Provenienzerschließung. https://www.bibliotheksverband.de/sites/default/files/2020-12/Empfehlungen%20Sammlungen%20in%20der%20Provenienzerschließung.pdf"@en ;
+    dcterms:identifier "QO188L" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "dbv - Empfehlung Sammlungen in der Provenienzerschließung (2020)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q17637604> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.bibliotheksverband.de/sites/default/files/2020-12/Empfehlungen%20Sammlungen%20in%20der%20Provenienzerschlie%C3%9Fung.pdf> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181>,
+        <http://www.wikidata.org/entity/Q7991> .
+

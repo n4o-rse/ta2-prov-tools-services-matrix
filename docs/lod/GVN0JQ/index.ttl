@@ -1,0 +1,22 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/GVN0JQ> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Normdatenportal des Münzkabinetts, Staatliche Museen zu Berlin"@de ;
+    dcterms:description "Das Portal definiert und verwaltet vielfältige Konzepte, die mit Münzen und Medaillen in Verbindung stehen (de/en); dazu gehören u.a. Personen, die an der Konzeption oder Herstellung beteiligt waren, sowie Personen und Körperschaften, in deren Besitz sich numismatische Objekte befunden haben. Das Normdatenportal des Münzkabinetts Berlin (NDP) ist mit einer Schnittstelle ausgestattet, die ein Auslesen der für die Dokumentation numismatischer Objekte benötigten Konzepte, Definitionen und Linked Open Data ermöglicht. Die Einträge sind mit weiteren numismatischen (nomisma.org), geografischen (geonames u.a.) oder Personen-Normdaten (GND, VIAF) verlinkt, seit 10/2024 sind die NDP-IDs auch bei Wikidata gelistet und werden in unregelmäßigen Abständen zu DANTE (dante.gbv.de) ausgespielt."@de,
+        "\"The portal defines and manages a wide range of concepts related to coins and medals (de/en); these include, among others, individuals involved in their design or production, as well as individuals and organizations that have owned numismatic objects. The Berlin Coin Cabinet’s Authority Data Portal (NDP) is equipped with an interface that enables the extraction of the concepts, definitions, and Linked Open Data required for the documentation of numismatic objects. The entries are linked to additional numismatic (nomisma.org), geographic (Geonames, etc.), or personal authority data (GND, VIAF); since October 2024, the NDP IDs have also been listed on Wikidata and are exported to DANTE (dante.gbv.de) at irregular intervals.\""@en ;
+    dcterms:identifier "GVN0JQ" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Normdatenportal des Münzkabinetts, Staatliche Museen zu Berlin"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q1725664> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://ikmk.smb.museum/ndp> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493179> .
+

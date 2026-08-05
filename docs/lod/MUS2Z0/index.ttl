@@ -1,0 +1,21 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/MUS2Z0> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Rechercheratgeber Zwangsarbeiterinnen und Zwangsarbeiter"@de ;
+    dcterms:description "Während des Zweiten Weltkriegs wurden im nationalsozialistischen Deutschland ca. 13 Millionen Menschen zur Zwangsarbeit verpflichtet. Durch die Einrichtung der Stiftung \"Erinnerung, Verantwortung und Zukunft\" (EVZ) im Jahr 2000 wurde der Blick der Öffentlichkeit auf das Schicksal der Überlebenden der NS-Zwangsarbeit gelenkt. Die Entschädigung der ehemaligen Zwangsarbeiterinnen und Zwangsarbeiter erfolgte bis 2007. Aber auch weiterhin besteht ein großes persönliches und wissenschaftliches Interesse, mehr über die Lebensläufe dieser Menschen zu erfahren. Unterlagen zur Zwangsarbeit haben sich in vielen verschiedenen Archiven und Einrichtungen erhalten. Dieser Rechercheratgeber hilft Ihnen bei der Suche nach Informationen."@de,
+        "During the Second World War, approximately 13 million people were conscripted into forced labour in Nazi Germany. The establishment of the Foundation “Remembrance, Responsibility and Future” (EVZ) in 2000 drew public attention to the fate of the survivors of Nazi forced labour. Compensation for former forced labourers was paid out until 2007. However, there remains a great deal of personal and academic interest in learning more about these people’s life stories. Records relating to forced labour have been preserved in many different archives and institutions. This research guide will help you in your search for information."@en ;
+    dcterms:identifier "MUS2Z0" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Rechercheratgeber Zwangsarbeiterinnen und Zwangsarbeiter"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.landesarchiv-bw.de/de/recherche/rechercheratgeber/58185> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175> .
+

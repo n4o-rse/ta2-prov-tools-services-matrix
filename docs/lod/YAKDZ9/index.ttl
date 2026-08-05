@@ -1,0 +1,23 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/YAKDZ9> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Dokumentation des CCC-LIDO-Anwendungsprofils"@de ;
+    dcterms:description "Für Datenlieferungen an das Portal Sammlungsgut aus kolonialen Kontexten (englisch= Collections from Colonial Contexts [CCC]) innerhalb der Deutsche Digitalen Bibliothek wird das CCC-LIDO-Anwendungsprofil als Importformat verwendet. In dieser Dokumentation sind Hinweise zur Erfassung und Weitergabe von Objektdaten an das Portal hinterlegt. Das Portal hat insbesondere zum Ziel, außerhalb Deutschlands für Transparenz über die Herkunft und den Verbleib von entsprechendem Sammlungsgut zu sorgen."@de,
+        "The CCC-LIDO application profile is used as the import format for data submissions to the “Collections from Colonial Contexts” (CCC) portal within the German Digital Library. This documentation provides guidance on the collection and submission of object data to the portal. The portal’s primary goal is to ensure transparency regarding the provenance and current location of such collection items outside of Germany."@en ;
+    dcterms:identifier "YAKDZ9" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Dokumentation des CCC-LIDO-Anwendungsprofils"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q1172480> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://deutsche-digitale-bibliothek.atlassian.net/wiki/spaces/DFD/pages/263487538/Dokumentation+des+CCC-LIDO-Anwendungsprofils> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q7991> .
+

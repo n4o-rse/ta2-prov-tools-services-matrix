@@ -1,0 +1,21 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/UBD8SN> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Bildindex Foto Marburg"@de ;
+    dcterms:description "Der Bildindex Foto Marburg ist ein Portal, in dem Bild- und Datenbestände von über 80 Einrichtungen aus dem Bereich Kunst und Architektur publiziert und zur Nachnutzung angeboten werden."@de,
+        "The Bildindex Foto Marburg is a portal that publishes image and data collections from over 80 institutions in the fields of art and architecture and makes them available for reuse."@en ;
+    dcterms:identifier "UBD8SN" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Bildindex Foto Marburg"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.bildindex.de/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175> .
+
