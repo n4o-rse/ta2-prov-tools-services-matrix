@@ -60,7 +60,7 @@ jobs:
             --createCollections true \
             --createvowl true \
             --metadatatable true \
-            --nonnspages true \
+            --nonnspages false \
             --labellang de \
             --license https://creativecommons.org/licenses/by/4.0/ \
             --exports ttl \
@@ -75,6 +75,23 @@ jobs:
             --deploypath "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/lod/" \
             --logourl https://raw.githubusercontent.com/n4o-rse/unicorn-ontdoc-template-n4o-metadata/main/icons/n4o_icon.png \
             --templatepath https://github.com/n4o-rse/unicorn-ontdoc-template-n4o-metadata/archive/refs/tags/n4omd-v0.0.2.zip
+
+      - name: Refuse paths Windows cannot check out
+        run: |
+          # The generator names a directory after the resource it documents. For
+          # resources outside our namespace that means mailto: addresses and URLs
+          # with query strings, so the path ends up containing : ? & — all legal
+          # on Linux, none of them legal on Windows. Git then refuses the
+          # checkout entirely and the repository becomes unusable on half the
+          # team's machines. --nonnspages false prevents it; this checks that it
+          # stayed prevented.
+          bad=$(find docs/lod -regex '.*[<>:"|?*\\].*' || true)
+          if [ -n "$bad" ]; then
+            echo "::error::Generated paths that Windows cannot check out:"
+            echo "$bad"
+            exit 1
+          fi
+          echo "All generated paths are portable."
 
       - name: Commit if anything changed
         run: |
