@@ -30,6 +30,8 @@ page:
     - {href: "index.html", label: "Überblick"}
     - {href: "filter.html", label: "Filtern"}
     - {href: "sparql.html", label: "SPARQL", active: true}
+    - {href: "schema.html", label: "CSV & JSON"}
+    - {href: "model.html", label: "Datenmodell"}
 
 qmd:
   file: n4o-prov-matrix-sparql-live.qmd

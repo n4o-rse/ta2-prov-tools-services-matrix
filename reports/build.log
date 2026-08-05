@@ -1,6 +1,6 @@
 # build_data — workbook to CSV/JSON
 
-Started 2026-08-05 09:16:52 UTC
+Started 2026-08-05 09:30:46 UTC
 
 
 == Source workbook =============================================
@@ -27,13 +27,10 @@ Started 2026-08-05 09:16:52 UTC
 
 == Identifiers =================================================
    275 of 275 rows arrived with a pool ID
-   WARN  [retired-id] MSRCHE (museum-digital) is no longer in the workbook — marked deprecated, the URI stays resolvable
    registry: 275 active, 2 deprecated
 
 == Change check against the previous export ====================
-   workbook has changed since the previous run:
-   rows 276 -> 275 (-1)
-   column set unchanged; only cell values differ
+   workbook is byte-identical to the previous run
 
 == Content checks ==============================================
    WARN  [no-url] MZ5VWG (DocQuest) has no URL
@@ -67,8 +64,8 @@ Started 2026-08-05 09:16:52 UTC
    wrote reports\diff_v1_v2.md
 
 == Summary =====================================================
-   275 entries, 0 error(s), 4 warning(s), 5 fix(es)
+   275 entries, 0 error(s), 3 warning(s), 5 fix(es)
    wrote reports\id_column.csv (275 IDs, rows 2-276)
    wrote reports\spreadsheet_todo.md
 
-Finished 2026-08-05 09:16:53 UTC
+Finished 2026-08-05 09:30:47 UTC

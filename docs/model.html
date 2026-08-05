@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datenmodell der RDF-Ausgabe &mdash; Matrix: Tools und Services für Sammlungs- und Provenienzforschung</title>
+<link rel="stylesheet" href="style.css">
+<script type="module">
+  import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+  /* Colours from the stylesheet, so the diagram cannot drift from the site. */
+  const css = getComputedStyle(document.documentElement);
+  mermaid.initialize({
+    startOnLoad: true,
+    theme: 'base',
+    themeVariables: {
+      fontFamily: css.getPropertyValue('--font').trim(),
+      primaryColor: css.getPropertyValue('--sand').trim(),
+      primaryTextColor: css.getPropertyValue('--navy').trim(),
+      primaryBorderColor: css.getPropertyValue('--sand-dk').trim(),
+      lineColor: css.getPropertyValue('--muted').trim(),
+      secondaryColor: css.getPropertyValue('--mist').trim(),
+      tertiaryColor: css.getPropertyValue('--zebra').trim()
+    }
+  });
+</script>
+</head>
+<body>
+
+<div class="band">
+  <div class="band-inner">
+    <span class="band-title">NFDI4Objects &middot; TA2 &middot; Tools &amp; Services Matrix</span>
+    <span class="band-right">
+      Version 2.0 &middot;
+      <a href="https://github.com/n4o-rse/ta2-prov-tools-services-matrix/">Repository</a>
+    </span>
+  </div>
+</div>
+<div class="container">
+  <nav class="nav">
+    
+    <a href="index.html">Überblick</a>
+    
+    <a href="filter.html">Filtern</a>
+    
+    <a href="sparql.html">SPARQL</a>
+    
+    <a href="schema.html">CSV & JSON</a>
+    
+    <a href="model.html" class="active">Datenmodell</a>
+    
+  </nav>
+
+  <header class="page-head">
+    <span class="badge">Dokumentation</span>
+    <h1>Datenmodell der RDF-Ausgabe</h1>
+    <p class="intro">Wie der Katalog als Graph modelliert ist: DCAT für die Struktur, SKOS für die Facetten, PROV für die Herkunft.</p>
+    <p class="note">
+      Diese Seite wird bei jedem Build aus <code>config/columns.yaml</code> und
+      aus den erzeugten Dateien selbst geschrieben. Sie kann deshalb nicht
+      veralten, ohne dass der Build es meldet.
+    </p>
+  </header>
+
+  <nav class="nav toc">
+    <a href="#grundidee">Grundidee</a>
+    <a href="#doppelte-typisierung">Doppelte Typisierung</a>
+    <a href="#beispiel">Ein Eintrag</a>
+    <a href="#klassen">Verwendete Klassen</a>
+    <a href="#praedikate">Verwendete Prädikate</a>
+    <a href="#zurueckgezogen">Zurückgezogene Einträge</a>
+    <a href="#validierung">Validierung</a>
+  </nav>
+
+  
+  <section class="section" id="grundidee">
+    <h2>Grundidee</h2>
+    <p class="intro">Der Graph ist ein DCAT-Katalog: ein <code>dcat:Catalog</code> unter einer eigenen URI, darunter 275 Einträge, dazu die beiden Facetten als SKOS-Begriffsschemata und die Herkunftsangaben in PROV. Insgesamt 4 672 Tripel.</p>
+    <div class="diagram"><pre class="mermaid">flowchart LR
+  CAT["dcat:Catalog<br/>w3id.org/n4o-metadata/prov-matrix/"]
+  RES["dcat:Resource<br/>(+ dcat:Dataset)<br/>base:JREAD3 …"]
+  TYP["skos:Concept<br/>Typ"]
+  CTX["skos:Concept<br/>Kontext"]
+  STY["skos:ConceptScheme<br/>Typen"]
+  SCX["skos:ConceptScheme<br/>Kontexte"]
+  ACT["prov:Activity<br/>der Build"]
+  SRC["prov:Entity<br/>Tabelle"]
+  V1["Zenodo DOI v1"]
+
+  CAT -->|dcat:resource| RES
+  CAT -->|dcat:dataset| RES
+  RES -->|dct:isPartOf| CAT
+  RES -->|dct:type| TYP
+  RES -->|dcat:theme| CTX
+  TYP -->|skos:inScheme| STY
+  CTX -->|skos:inScheme| SCX
+  CAT -->|prov:wasGeneratedBy| ACT
+  ACT -->|prov:used| SRC
+  CAT -->|prov:wasRevisionOf| V1
+</pre></div>
+  </section>
+  
+  <section class="section" id="doppelte-typisierung">
+    <h2>Doppelte Typisierung</h2>
+    <p class="intro">Jeder Eintrag wird zweimal typisiert, und das ist Absicht. <code>rdf:type</code> trägt die DCAT-Klasse, damit ein beliebiger DCAT-Client den Katalog versteht, ohne dieses Projekt zu kennen. <code>dct:type</code> zeigt auf den Wikidata-Begriff und sagt, welcher der acht redaktionellen Typen gemeint ist. Kontexte hängen an <code>dcat:theme</code>.</p>
+    <div class="table-scroll">
+      <table class="data">
+        <thead><tr><th>Typ</th><th>rdf:type</th><th>dct:type</th></tr></thead>
+        <tbody>
+          <tr><td>Netzwerke und Services</td><td><code>dcat:Resource</code></td><td><code>wd:Q135493107</code></td></tr>
+          <tr><td>Recherche und Ressourcen</td><td><code>dcat:Dataset</code></td><td><code>wd:Q135493136</code></td></tr>
+          <tr><td>Empfehlungen</td><td><code>dcat:Resource</code></td><td><code>wd:Q17637604</code></td></tr>
+          <tr><td>Terminologien</td><td><code>dcat:Dataset</code></td><td><code>wd:Q1725664</code></td></tr>
+          <tr><td>Datenmodelle</td><td><code>dcat:Resource</code></td><td><code>wd:Q1172480</code></td></tr>
+          <tr><td>Tools</td><td><code>dcat:Resource</code></td><td><code>wd:Q107894005</code></td></tr>
+          <tr><td>Datenmanagement-Systeme</td><td><code>dcat:Resource</code></td><td><code>wd:Q122900864</code></td></tr>
+          <tr><td>Ethik</td><td><code>dcat:Resource</code></td><td><code>wd:Q9465</code></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <ul class="notes">
+      <li><code>dcat:Dataset</code> ist zwar Unterklasse von <code>dcat:Resource</code>, aber ohne Inferenz zieht das niemand — deshalb steht bei jedem Eintrag beides.</li>
+    </ul>
+  </section>
+  
+  <section class="section" id="beispiel">
+    <h2>Ein Eintrag</h2>
+    <p class="intro">So sieht ein vollständiger Eintrag aus:</p>
+    <pre class="code"><code>base:JREAD3 a dcat:Dataset, dcat:Resource ;
+    dct:identifier &quot;JREAD3&quot; ;
+    dct:title &quot;Proveana&quot;@de ;
+    rdfs:label &quot;Proveana&quot;@de ;
+    dct:description &quot;Proveana ist die Datenbank …&quot;@de,
+                    &quot;Proveana is the database …&quot;@en ;
+    dct:type wd:Q135493136 ;
+    dcat:theme wd:Q105525662, wd:Q135493175 ;
+    dcat:landingPage &lt;https://www.proveana.de/de/start&gt; ;
+    dct:license &lt;https://creativecommons.org/licenses/by/4.0/&gt; ;
+    dct:isPartOf base: .</code></pre>
+  </section>
+  
+  <section class="section" id="klassen">
+    <h2>Verwendete Klassen</h2>
+    <p class="intro">Die Zahl ist die Anzahl der Vorkommen im aktuellen Graphen; sie wird bei jedem Build neu gezählt.</p>
+    <div class="table-scroll">
+      <table class="data">
+        <thead><tr><th>Klasse</th><th>wofür</th><th>Anzahl</th></tr></thead>
+        <tbody>
+          <tr><td><code>dcat:Catalog</code></td><td>der Katalog selbst, unter einer eigenen URI</td><td>1</td></tr>
+          <tr><td><code>dcat:Dataset</code></td><td>zusätzlich für Einträge, deren Typ eine Datensammlung meint</td><td>175</td></tr>
+          <tr><td><code>dcat:Resource</code></td><td>ein Eintrag — jeder Eintrag trägt diese Klasse</td><td>277</td></tr>
+          <tr><td><code>foaf:Organization</code></td><td>der Herausgeber</td><td>1</td></tr>
+          <tr><td><code>foaf:Person</code></td><td>eine Verfasserin oder ein Verfasser</td><td>11</td></tr>
+          <tr><td><code>prov:Activity</code></td><td>der Build, der diese Datei erzeugt hat</td><td>1</td></tr>
+          <tr><td><code>prov:Entity</code></td><td>die redaktionelle Tabelle</td><td>1</td></tr>
+          <tr><td><code>prov:SoftwareAgent</code></td><td>die Pipeline</td><td>1</td></tr>
+          <tr><td><code>skos:Concept</code></td><td>ein Begriff einer der beiden Facetten</td><td>16</td></tr>
+          <tr><td><code>skos:ConceptScheme</code></td><td>die beiden Facetten: Typen und Kontexte</td><td>2</td></tr>
+          <tr><td><code>vcard:Kind</code></td><td>der Kontaktpunkt des Katalogs</td><td>1</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+  
+  <section class="section" id="praedikate">
+    <h2>Verwendete Prädikate</h2>
+    <p class="intro">Vollständig — der Build meldet es, wenn im Graphen ein Prädikat auftaucht, das hier fehlt, oder wenn eines beschrieben ist, das nirgends mehr vorkommt.</p>
+    <div class="table-scroll">
+      <table class="data">
+        <thead><tr><th>Prädikat</th><th>an</th><th>Bedeutung</th><th>Anzahl</th></tr></thead>
+        <tbody>
+          <tr><td><code>adms:identifier</code></td><td>Person</td><td>Einrichtung</td><td>4</td></tr>
+          <tr><td><code>adms:status</code></td><td>zurückgezogener Eintrag, Begriff</td><td><code>withdrawn</code> für zurückgezogene Einträge, <code>provisional</code> für Begriffe ohne Wikidata-Item</td><td>2</td></tr>
+          <tr><td><code>dcat:contactPoint</code></td><td>Katalog</td><td>Ansprechpartnerin als vCard</td><td>1</td></tr>
+          <tr><td><code>dcat:dataset</code></td><td>Katalog</td><td>zusätzlich für die Einträge, die als <code>dcat:Dataset</code> typisiert sind</td><td>175</td></tr>
+          <tr><td><code>dcat:keyword</code></td><td>Katalog</td><td>Schlagworte</td><td>6</td></tr>
+          <tr><td><code>dcat:landingPage</code></td><td>Eintrag, Katalog</td><td>URL der Ressource</td><td>277</td></tr>
+          <tr><td><code>dcat:resource</code></td><td>Katalog</td><td>jeder Eintrag des Katalogs</td><td>275</td></tr>
+          <tr><td><code>dcat:theme</code></td><td>Eintrag</td><td>der Entzugs- bzw. Sammlungskontext als SKOS-Begriff</td><td>962</td></tr>
+          <tr><td><code>dcat:version</code></td><td>Katalog</td><td>Version des Katalogs</td><td>1</td></tr>
+          <tr><td><code>dct:creator</code></td><td>Katalog</td><td>die Mitglieder der TWG, per ORCID wo vorhanden</td><td>11</td></tr>
+          <tr><td><code>dct:description</code></td><td>Eintrag, Katalog, Quelle</td><td>Beschreibung, je einmal <code>@de</code> und <code>@en</code></td><td>553</td></tr>
+          <tr><td><code>dct:identifier</code></td><td>Eintrag, Begriff, Katalog</td><td>der sechsstellige Projektcode bzw. der Begriffs-Slug</td><td>292</td></tr>
+          <tr><td><code>dct:isPartOf</code></td><td>Eintrag</td><td>Rückverweis auf den Katalog</td><td>277</td></tr>
+          <tr><td><code>dct:isReplacedBy</code></td><td>zurückgezogener Begriff</td><td>die Begriffe, die einen abgelösten ersetzen</td><td>4</td></tr>
+          <tr><td><code>dct:isVersionOf</code></td><td>Katalog</td><td>der Zenodo-Concept-DOI</td><td>1</td></tr>
+          <tr><td><code>dct:issued</code></td><td>Katalog</td><td>Erstveröffentlichung</td><td>1</td></tr>
+          <tr><td><code>dct:language</code></td><td>Katalog</td><td>Sprachen des Katalogs</td><td>2</td></tr>
+          <tr><td><code>dct:license</code></td><td>Eintrag, Katalog</td><td>CC BY 4.0</td><td>276</td></tr>
+          <tr><td><code>dct:modified</code></td><td>Katalog</td><td>Stand dieser Fassung</td><td>1</td></tr>
+          <tr><td><code>dct:provenance</code></td><td>Katalog</td><td>Hinweis zur Entstehung der englischen Beschreibungen</td><td>2</td></tr>
+          <tr><td><code>dct:publisher</code></td><td>Katalog</td><td>NFDI4Objects</td><td>1</td></tr>
+          <tr><td><code>dct:replaces</code></td><td>Katalog</td><td>die abgelöste Version</td><td>1</td></tr>
+          <tr><td><code>dct:rights</code></td><td>Katalog</td><td>Rechteangabe im Klartext</td><td>1</td></tr>
+          <tr><td><code>dct:title</code></td><td>Eintrag, Katalog</td><td>Bezeichnung, sprachmarkiert</td><td>283</td></tr>
+          <tr><td><code>dct:type</code></td><td>Eintrag</td><td>der redaktionelle Typ als SKOS-Begriff</td><td>314</td></tr>
+          <tr><td><code>foaf:familyName</code></td><td>Person</td><td>Nachname</td><td>11</td></tr>
+          <tr><td><code>foaf:givenName</code></td><td>Person</td><td>Vorname</td><td>11</td></tr>
+          <tr><td><code>foaf:mbox</code></td><td>Person</td><td>E-Mail-Adresse</td><td>4</td></tr>
+          <tr><td><code>foaf:name</code></td><td>Person, Organisation</td><td>Name</td><td>12</td></tr>
+          <tr><td><code>owl:deprecated</code></td><td>zurückgezogener Eintrag, zurückgezogener Begriff</td><td>markiert, was publiziert war und nicht mehr Teil des aktuellen Katalogs ist</td><td>3</td></tr>
+          <tr><td><code>prov:endedAtTime</code></td><td>Aktivität</td><td>der Stand der Daten, nicht der Zeitpunkt des Laufs — sonst wäre die Datei nach jedem Build verändert</td><td>1</td></tr>
+          <tr><td><code>prov:used</code></td><td>Aktivität</td><td>die redaktionelle Tabelle als Eingabe</td><td>1</td></tr>
+          <tr><td><code>prov:wasAssociatedWith</code></td><td>Aktivität</td><td>das Repository als Software-Agent</td><td>1</td></tr>
+          <tr><td><code>prov:wasGeneratedBy</code></td><td>Katalog</td><td>der Build, aus dem diese Datei stammt</td><td>1</td></tr>
+          <tr><td><code>prov:wasRevisionOf</code></td><td>Katalog</td><td>der DOI der Vorgängerversion</td><td>1</td></tr>
+          <tr><td><code>rdf:type</code></td><td>alle</td><td>Klasse des Knotens; Einträge tragen immer <code>dcat:Resource</code>, zusätzlich <code>dcat:Dataset</code>, wo der Typ das vorsieht</td><td>487</td></tr>
+          <tr><td><code>rdfs:comment</code></td><td>zurückgezogener Eintrag, Begriff, Person</td><td>Erklärung im Klartext, warum ein Knoten so aussieht, wie er aussieht</td><td>6</td></tr>
+          <tr><td><code>rdfs:label</code></td><td>Eintrag, Begriff, Aktivität</td><td>dieselbe Bezeichnung nochmals als <code>rdfs:label</code>, damit generische RDF-Browser etwas anzuzeigen haben</td><td>308</td></tr>
+          <tr><td><code>skos:broadMatch</code></td><td>Begriff</td><td>Verweis auf den in v1 abgelösten, weiter gefassten Begriff</td><td>4</td></tr>
+          <tr><td><code>skos:definition</code></td><td>Begriff</td><td>die Definition aus dem Definitionsblatt der Tabelle</td><td>30</td></tr>
+          <tr><td><code>skos:hasTopConcept</code></td><td>Begriffsschema</td><td>die Begriffe des Schemas</td><td>15</td></tr>
+          <tr><td><code>skos:inScheme</code></td><td>Begriff</td><td>Zuordnung zu Typen bzw. Kontexten</td><td>15</td></tr>
+          <tr><td><code>skos:prefLabel</code></td><td>Begriff, Begriffsschema</td><td>Vorzugsbezeichnung, zweisprachig</td><td>36</td></tr>
+          <tr><td><code>vcard:fn</code></td><td>Kontakt</td><td>Name der Ansprechpartnerin</td><td>1</td></tr>
+          <tr><td><code>vcard:hasEmail</code></td><td>Kontakt</td><td>E-Mail-Adresse</td><td>1</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+  
+  <section class="section" id="zurueckgezogen">
+    <h2>Zurückgezogene Einträge</h2>
+    <p class="intro">Einträge, die einmal publiziert waren und nicht mehr Teil der Matrix sind, bleiben im Graphen: mit <code>owl:deprecated true</code>, <code>adms:status "withdrawn"</code> und einem <code>rdfs:comment</code>, der das erklärt. Eine persistente URI muss weiterhin auf etwas auflösen, das sich selbst erklärt — ein Verschwinden wäre ein 404 ohne Begründung.</p>
+    <ul class="notes">
+      <li>Dasselbe gilt für abgelöste Begriffe: der in v2 aufgeteilte Typ *Digitale Anwendungen* trägt <code>dct:isReplacedBy</code> auf seine vier Nachfolger.</li>
+    </ul>
+  </section>
+  
+  <section class="section" id="validierung">
+    <h2>Validierung</h2>
+    <p class="intro">Der Graph wird bei jedem Build gegen <code>config/shapes.ttl</code> geprüft. Die Shapes sind enger gefasst als DCAT-AP erlaubt, weil sie das prüfen sollen, was dieser Katalog über sich selbst zusagt. Lücken, die die Redaktion bewusst in Kauf nimmt — etwa ein Eintrag, dessen Link noch nicht bekannt ist — sind als <code>sh:Warning</code> deklariert: sie werden gemeldet, machen den Graphen aber nicht ungültig. Alles, was als Verstoß zählt, lässt den Build fehlschlagen.</p>
+    <ul class="notes">
+      <li>Der Graph ist ohne Endpoint abfragbar: siehe die <a href="sparql.html">SPARQL-Seite</a>.</li>
+    </ul>
+  </section>
+  
+
+  <footer class="page-foot">
+    <p>
+      Als Markdown:
+      <a href="downloads/matrix-v2-schema.md">Schema</a> &middot;
+      <a href="downloads/matrix-v2-model.md">Datenmodell</a> &middot;
+      Daten CC BY 4.0 &middot;
+      <a href="https://github.com/n4o-rse/ta2-prov-tools-services-matrix/">Repository</a>
+    </p>
+  </footer>
+</div>
+</body>
+</html>

@@ -177,6 +177,8 @@ def main() -> int:
         {"href": "index.html", "label": "Überblick"},
         {"href": "filter.html", "label": "Filtern"},
         {"href": "sparql.html", "label": "SPARQL"},
+        {"href": "schema.html", "label": "CSV & JSON"},
+        {"href": "model.html", "label": "Datenmodell"},
     ]
 
     def render(template: str, target: Path, **context) -> None:
@@ -189,6 +191,15 @@ def main() -> int:
     render("filter.html.j2", paths.DOCS / "filter.html",
            site=site, data_file=DATA_FILE,
            nav=[dict(link, active=(link["href"] == "filter.html")) for link in nav])
+
+    # The version diff is generated into reports/, which is not versioned —
+    # yet it is exactly the document the working group wants to look at and a
+    # release wants to link to. Publishing a copy makes it citable without
+    # committing a directory full of timestamped logs.
+    diff = paths.REPORTS / "diff_v1_v2.md"
+    if diff.exists():
+        shutil.copyfile(diff, paths.DOWNLOADS / "diff_v1_v2.md")
+        log.info("wrote docs/downloads/diff_v1_v2.md")
 
     shutil.copyfile(paths.TEMPLATES / "style.css", paths.DOCS / "style.css")
     log.info(f"wrote {(paths.DOCS / 'style.css').relative_to(paths.ROOT)}")

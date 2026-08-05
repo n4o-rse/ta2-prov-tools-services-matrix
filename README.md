@@ -1,5 +1,10 @@
 # ta2-prov-tools-services-matrix
 
+[![Build](https://github.com/n4o-rse/ta2-prov-tools-services-matrix/actions/workflows/build.yml/badge.svg)](https://github.com/n4o-rse/ta2-prov-tools-services-matrix/actions/workflows/build.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17151594.svg)](https://doi.org/10.5281/zenodo.17151594)
+[![Daten: CC BY 4.0](https://img.shields.io/badge/Daten-CC%20BY%204.0-blue.svg)](LICENSE-DATA)
+[![Code: MIT](https://img.shields.io/badge/Code-MIT-green.svg)](LICENSE)
+
 Ein Katalog von Diensten und Werkzeugen für Forschungssammlungen und
 Provenienzforschung, zusammengetragen von der Temporary Working Group
 „Services and Tools for Research Collections and Provenance Research“ in
@@ -31,7 +36,7 @@ aufrufbar (`python py/main.py rdf`), jedes Skript auch direkt
 | `rdf` | `dist/matrix-v2.csv` | `dist/matrix-v2.ttl` (DCAT + SKOS + PROV, SHACL-geprüft) |
 | `pronto` | `dist/matrix-v2.csv` | `dist/pronto/` (Frontend-Export + Migrationsdoku) |
 | `xlsx` | `dist/matrix-v2.csv` | `dist/xlsx/` (formatierte Arbeitsmappe → PDF) |
-| `docs` | alles davor + `config/queries.yaml` | `docs/` (Überblick, Filteransicht, SPARQL-Seite, Downloads), `qmd/` |
+| `docs` | alles davor + `config/queries.yaml` | `docs/` (Überblick, Filteransicht, SPARQL-Seite, Schema- und Modelldoku, Downloads), `qmd/` |
 
 Nützliche Schalter: `--list`, `--dry-run`, `--verbose`, `--strict` (macht aus
 Warnungen und SHACL-Verstößen Build-Fehler).
@@ -59,6 +64,7 @@ py/
   build_xlsx.py    CSV → formatierte Arbeitsmappe
   build_docs.py    → docs/index.html, docs/filter.html, docs/downloads/
   build_sparql.py  config/queries.yaml → docs/sparql.html, *.rq, qmd/
+  build_model_docs.py → docs/schema.html, docs/model.html und beide als .md
   templates/       Jinja2-Templates und das zentrale style.css
 dist/              generiert; die publizierten Artefakte
 docs/              generiert; die GitHub-Pages-Seite
@@ -148,6 +154,9 @@ dass etwas gemeldet hätte.
   Browser gegen `matrix-v2.json`. Der Filterzustand steht in der Adresszeile,
   ein Ergebnis ist also teilbar; jeder Eintrag hat über seine ID einen
   dauerhaften Anker.
+- **CSV & JSON** — das Schema der Tabellen- und JSON-Ausgabe, Spalte für Spalte.
+- **Datenmodell** — der RDF-Graph mit Mermaid-Diagramm, allen verwendeten
+  Klassen und Prädikaten samt Vorkommen im aktuellen Graphen.
 - **SPARQL** — neun Beispielabfragen, editierbar, ausgeführt von `rdflib` unter
   Pyodide gegen die statische Turtle-Datei. Kein Endpoint, kein Server; eine
   archivierte Kopie bleibt abfragbar, und nichts verlässt den Rechner.
@@ -157,6 +166,15 @@ echten Graphen ausgeführt. Eine Abfrage ohne Treffer lässt den Build
 fehlschlagen.** Das ist kein Formalismus: SPARQL scheitert nicht an einer
 vertippten IRI, es liefert nichts zurück — ein leeres Ergebnis ist also das
 normale Symptom eines kaputten Graphen und nicht einer langweiligen Frage.
+
+Beide Dokumentationsseiten werden **erzeugt**, nicht geschrieben — aus
+`config/columns.yaml` und aus den Artefakten selbst. Dazu prüft der Build, dass
+jedes Prädikat und jede Klasse des Graphen beschrieben ist und jede Beschreibung
+noch etwas trifft. Wächst das Modell, ohne dass jemand die Doku nachzieht, sagt
+es der Build; wird etwas entfernt, ebenso. Handgeschriebene Schema-Doku ist nach
+der dritten Änderung falsch, und falsche Doku ist schlimmer als keine, weil man
+ihr glaubt. Es gibt sie zusätzlich als Markdown unter
+`docs/downloads/matrix-v2-{schema,model}.md`.
 
 Die Ontologie-Dokumentation unter `docs/ontology/` erzeugt die
 SPARQL-Unicorn-CI aus `dist/matrix-v2.ttl`, nicht diese Pipeline.

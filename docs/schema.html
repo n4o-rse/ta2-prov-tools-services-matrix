@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Schema der Tabellen- und JSON-Ausgabe &mdash; Matrix: Tools und Services für Sammlungs- und Provenienzforschung</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="band">
+  <div class="band-inner">
+    <span class="band-title">NFDI4Objects &middot; TA2 &middot; Tools &amp; Services Matrix</span>
+    <span class="band-right">
+      Version 2.0 &middot;
+      <a href="https://github.com/n4o-rse/ta2-prov-tools-services-matrix/">Repository</a>
+    </span>
+  </div>
+</div>
+<div class="container">
+  <nav class="nav">
+    
+    <a href="index.html">Überblick</a>
+    
+    <a href="filter.html">Filtern</a>
+    
+    <a href="sparql.html">SPARQL</a>
+    
+    <a href="schema.html" class="active">CSV & JSON</a>
+    
+    <a href="model.html">Datenmodell</a>
+    
+  </nav>
+
+  <header class="page-head">
+    <span class="badge">Dokumentation</span>
+    <h1>Schema der Tabellen- und JSON-Ausgabe</h1>
+    <p class="intro">Was in welcher Spalte steht — für alle, die <code>matrix-v2.csv</code> oder <code>matrix-v2.json</code> weiterverarbeiten.</p>
+    <p class="note">
+      Diese Seite wird bei jedem Build aus <code>config/columns.yaml</code> und
+      aus den erzeugten Dateien selbst geschrieben. Sie kann deshalb nicht
+      veralten, ohne dass der Build es meldet.
+    </p>
+  </header>
+
+  <nav class="nav toc">
+    <a href="#ueberblick">Überblick</a>
+    <a href="#csv-text">CSV — Textspalten</a>
+    <a href="#csv-facetten">CSV — Facettenspalten</a>
+    <a href="#json">JSON — Aufbau</a>
+    <a href="#stabilitaet">Was sich ändern darf und was nicht</a>
+  </nav>
+
+  
+  <section class="section" id="ueberblick">
+    <h2>Überblick</h2>
+    <p class="intro">Beide Dateien enthalten dieselben 275 Einträge und werden im selben Schritt aus der redaktionellen Tabelle erzeugt. Die CSV ist flach und für Tabellenwerkzeuge gedacht, die JSON ist selbstbeschreibend und trägt die Begriffe mit Bezeichnung, URI und Definition bei sich.</p>
+    <div class="table-scroll">
+      <table class="data">
+        <thead><tr><th>Datei</th><th>Format</th><th>Zeilen bzw. Einträge</th></tr></thead>
+        <tbody>
+          <tr><td><code>dist/matrix-v2.csv</code></td><td>CSV, UTF-8, LF, alle Felder in Anführungszeichen</td><td>275</td></tr>
+          <tr><td><code>dist/matrix-v2.json</code></td><td>JSON, UTF-8, LF, eingerückt</td><td>275</td></tr>
+          <tr><td><code>dist/matrix-v2.ttl</code></td><td>RDF Turtle</td><td>4 672 Tripel</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+  
+  <section class="section" id="csv-text">
+    <h2>CSV — Textspalten</h2>
+    <p class="intro">Die Kopfzeile trägt Slugs statt der deutschen Überschriften der Tabelle, weil diese Datei von Programmen gelesen wird. Die lesbaren Varianten stehen in der Excel-Ausgabe und im pronto-Export.</p>
+    <div class="table-scroll">
+      <table class="data">
+        <thead><tr><th>Spalte</th><th>in der Tabelle</th><th>Inhalt</th><th>Beispiel</th></tr></thead>
+        <tbody>
+          <tr><td><code>id</code></td><td>ID</td><td>Text, 6 Zeichen, <code>^[A-Z][A-Z0-9]{5}$</code></td><td>JREAD3</td></tr>
+          <tr><td><code>label</code></td><td>Bezeichnung</td><td>Text</td><td>Proveana</td></tr>
+          <tr><td><code>description_de</code></td><td>Beschreibung</td><td>Text (de)</td><td>Proveana ist die Datenbank des Deutschen Zentrums Kulturgutv…</td></tr>
+          <tr><td><code>description_en</code></td><td>Description</td><td>Text (en)</td><td>Proveana is the database of the German Center for Lost Cultu…</td></tr>
+          <tr><td><code>url</code></td><td>URL</td><td>URL, kann leer sein</td><td>https://www.proveana.de/de/start</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+  
+  <section class="section" id="csv-facetten">
+    <h2>CSV — Facettenspalten</h2>
+    <p class="intro">Danach folgen 8 Typ- und 7 Kontextspalten. Jede enthält <code>x</code>, wenn die Facette zutrifft, sonst nichts. Ein Eintrag kann mehrere Typen und mehrere Kontexte haben.</p>
+    <div class="table-scroll">
+      <table class="data">
+        <thead><tr><th>Spalte</th><th>Bezeichnung</th><th>Facette</th><th>Werte</th></tr></thead>
+        <tbody>
+          <tr><td><code>netzwerke-services</code></td><td>Netzwerke und Services</td><td>Typ</td><td><code>x</code> oder leer</td></tr>
+          <tr><td><code>recherche-ressourcen</code></td><td>Recherche und Ressourcen</td><td>Typ</td><td><code>x</code> oder leer</td></tr>
+          <tr><td><code>empfehlungen</code></td><td>Empfehlungen</td><td>Typ</td><td><code>x</code> oder leer</td></tr>
+          <tr><td><code>terminologien</code></td><td>Terminologien</td><td>Typ</td><td><code>x</code> oder leer</td></tr>
+          <tr><td><code>datenmodelle</code></td><td>Datenmodelle</td><td>Typ</td><td><code>x</code> oder leer</td></tr>
+          <tr><td><code>tools</code></td><td>Tools</td><td>Typ</td><td><code>x</code> oder leer</td></tr>
+          <tr><td><code>datenmanagement-systeme</code></td><td>Datenmanagement-Systeme</td><td>Typ</td><td><code>x</code> oder leer</td></tr>
+          <tr><td><code>ethik</code></td><td>Ethik</td><td>Typ</td><td><code>x</code> oder leer</td></tr>
+          <tr><td><code>koloniale-kontexte</code></td><td>Kultur- und Sammlungsgut aus kolonialen Kontexten</td><td>Kontext</td><td><code>x</code> oder leer</td></tr>
+          <tr><td><code>ns-entzug</code></td><td>NS-verfolgungsbedingt entzogenes Kulturgut</td><td>Kontext</td><td><code>x</code> oder leer</td></tr>
+          <tr><td><code>sbz-ddr</code></td><td>Kulturgutentziehungen in SBZ und DDR</td><td>Kontext</td><td><code>x</code> oder leer</td></tr>
+          <tr><td><code>kriegsbedingt-verlagert</code></td><td>Kriegsbedingt verlagertes Kulturgut</td><td>Kontext</td><td><code>x</code> oder leer</td></tr>
+          <tr><td><code>human-remains</code></td><td>Human Remains</td><td>Kontext</td><td><code>x</code> oder leer</td></tr>
+          <tr><td><code>secret-sacred</code></td><td>Secret / Sacred Objects</td><td>Kontext</td><td><code>x</code> oder leer</td></tr>
+          <tr><td><code>naturkunde</code></td><td>Naturkunde / Naturwissenschaft</td><td>Kontext</td><td><code>x</code> oder leer</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+  
+  <section class="section" id="json">
+    <h2>JSON — Aufbau</h2>
+    <p class="intro">Drei Blöcke: <code>meta</code> mit Angaben zur Datei, <code>vocabulary</code> mit beiden Facetten samt Definitionen, und <code>entries</code>. Jeder Begriff steht beim Eintrag vollständig — Slug, Bezeichnung in beiden Sprachen, URI und ob er provisorisch ist. Ein Konsument, der nur die Booleschen Werte der CSV braucht, kann sie daraus ableiten; umgekehrt ginge es nicht.</p>
+    <pre class="code"><code>{
+  &quot;meta&quot;: {
+    &quot;version&quot;: 2,
+    &quot;entries&quot;: 275,
+    &quot;…&quot;: &quot;…&quot;
+  },
+  &quot;vocabulary&quot;: {
+    &quot;types&quot;: [
+      &quot;…&quot;
+    ],
+    &quot;contexts&quot;: [
+      &quot;…&quot;
+    ]
+  },
+  &quot;entries&quot;: [
+    {
+      &quot;id&quot;: &quot;JREAD3&quot;,
+      &quot;uri&quot;: &quot;https://w3id.org/n4o-metadata/prov-matrix/JREAD3&quot;,
+      &quot;label&quot;: &quot;Proveana&quot;,
+      &quot;description&quot;: {
+        &quot;de&quot;: &quot;…&quot;,
+        &quot;en&quot;: &quot;…&quot;
+      },
+      &quot;url&quot;: &quot;https://www.proveana.de/de/start&quot;,
+      &quot;types&quot;: [
+        {
+          &quot;slug&quot;: &quot;recherche-ressourcen&quot;,
+          &quot;label&quot;: {
+            &quot;de&quot;: &quot;Recherche und Ressourcen&quot;,
+            &quot;en&quot;: &quot;Research and Resources&quot;
+          },
+          &quot;uri&quot;: &quot;http://www.wikidata.org/entity/Q135493136&quot;,
+          &quot;provisional&quot;: false
+        }
+      ],
+      &quot;contexts&quot;: [
+        &quot;…&quot;
+      ]
+    }
+  ]
+}</code></pre>
+  </section>
+  
+  <section class="section" id="stabilitaet">
+    <h2>Was sich ändern darf und was nicht</h2>
+    <p class="intro">Die <code>id</code> eines Eintrags ist dauerhaft: sie wird nie neu vergeben und wandert nicht. Bezeichnung, Beschreibung und URL können sich zwischen Versionen ändern. Ein Eintrag, der aus der Matrix verschwindet, taucht in CSV und JSON nicht mehr auf, behält seine URI aber im Graphen — dort mit <code>owl:deprecated</code>.</p>
+    <ul class="notes">
+      <li>Als Schlüssel eignet sich ausschließlich <code>id</code>, nie Bezeichnung oder URL.</li>
+      <li>Neue Facettenspalten können hinzukommen; die Reihenfolge der Spalten ist nicht garantiert, die Kopfzeile ist maßgeblich.</li>
+    </ul>
+  </section>
+  
+
+  <footer class="page-foot">
+    <p>
+      Als Markdown:
+      <a href="downloads/matrix-v2-schema.md">Schema</a> &middot;
+      <a href="downloads/matrix-v2-model.md">Datenmodell</a> &middot;
+      Daten CC BY 4.0 &middot;
+      <a href="https://github.com/n4o-rse/ta2-prov-tools-services-matrix/">Repository</a>
+    </p>
+  </footer>
+</div>
+</body>
+</html>

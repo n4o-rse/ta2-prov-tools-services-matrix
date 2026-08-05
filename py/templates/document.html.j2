@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ title }} &mdash; {{ site.title }}</title>
+<link rel="stylesheet" href="style.css">
+{%- if has_mermaid %}
+<script type="module">
+  import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+  /* Colours from the stylesheet, so the diagram cannot drift from the site. */
+  const css = getComputedStyle(document.documentElement);
+  mermaid.initialize({
+    startOnLoad: true,
+    theme: 'base',
+    themeVariables: {
+      fontFamily: css.getPropertyValue('--font').trim(),
+      primaryColor: css.getPropertyValue('--sand').trim(),
+      primaryTextColor: css.getPropertyValue('--navy').trim(),
+      primaryBorderColor: css.getPropertyValue('--sand-dk').trim(),
+      lineColor: css.getPropertyValue('--muted').trim(),
+      secondaryColor: css.getPropertyValue('--mist').trim(),
+      tertiaryColor: css.getPropertyValue('--zebra').trim()
+    }
+  });
+</script>
+{%- endif %}
+</head>
+<body>
+{% include "_header.html.j2" %}
+
+  <header class="page-head">
+    <span class="badge">{{ badge }}</span>
+    <h1>{{ title }}</h1>
+    <p class="intro">{{ intro }}</p>
+    <p class="note">
+      Diese Seite wird bei jedem Build aus <code>config/columns.yaml</code> und
+      aus den erzeugten Dateien selbst geschrieben. Sie kann deshalb nicht
+      veralten, ohne dass der Build es meldet.
+    </p>
+  </header>
+
+  <nav class="nav toc">
+    {%- for section in sections %}
+    <a href="#{{ section.id }}">{{ section.title }}</a>
+    {%- endfor %}
+  </nav>
+
+  {% for section in sections %}
+  <section class="section" id="{{ section.id }}">
+    <h2>{{ section.title }}</h2>
+    <p class="intro">{{ section.intro }}</p>
+
+    {%- if section.mermaid %}
+    <div class="diagram"><pre class="mermaid">{{ section.mermaid }}</pre></div>
+    {%- endif %}
+
+    {%- if section.table %}
+    <div class="table-scroll">
+      <table class="data">
+        <thead><tr>{% for cell in section.table.head %}<th>{{ cell }}</th>{% endfor %}</tr></thead>
+        <tbody>
+        {%- for row in section.table.rows %}
+          <tr>{% for cell in row %}<td>{{ cell }}</td>{% endfor %}</tr>
+        {%- endfor %}
+        </tbody>
+      </table>
+    </div>
+    {%- endif %}
+
+    {%- if section.code %}
+    <pre class="code"><code>{{ section.code.text }}</code></pre>
+    {%- endif %}
+
+    {%- if section.notes %}
+    <ul class="notes">
+      {%- for note in section.notes %}
+      <li>{{ note }}</li>
+      {%- endfor %}
+    </ul>
+    {%- endif %}
+  </section>
+  {% endfor %}
+
+  <footer class="page-foot">
+    <p>
+      Als Markdown:
+      <a href="downloads/matrix-v2-schema.md">Schema</a> &middot;
+      <a href="downloads/matrix-v2-model.md">Datenmodell</a> &middot;
+      Daten CC BY 4.0 &middot;
+      <a href="{{ site.landing_page }}">Repository</a>
+    </p>
+  </footer>
+</div>
+</body>
+</html>
