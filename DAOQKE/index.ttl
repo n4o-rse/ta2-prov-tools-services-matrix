@@ -1,17 +1,28 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/DAOQKE> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/DAOQKE> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-YBBA5L>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/A01ISV>,
-        <http://www.w3id.org/objectcore/terminology/A0VF7A>,
-        <http://www.w3id.org/objectcore/terminology/D1ZG69>,
-        <http://www.w3id.org/objectcore/terminology/IP5W9R>,
-        <http://www.w3id.org/objectcore/terminology/IVETAX>,
-        <http://www.w3id.org/objectcore/terminology/SZMZE4>,
-        <http://www.w3id.org/objectcore/terminology/Z5V1LB> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "CMOA Digital Provenance Standard"@de ;
+    dcterms:description "Digitales Modell für die Speicherung und Erfassung der Daten der Provenienz in einem maschinenlesbaren Format. Dieses Dokument enthält unser bestes Verständnis dieses Modells, zusammen mit unterstützenden Informationen und Beispielen. Es gibt drei Ausprägungen dieses Standards. Die eine ist ein Textmodell, das als Erweiterung des von der AAM empfohlenen Provenance-Textes fungiert. Die zweite Form ist ein abstraktes Datenmodell in JSON. Die dritte ist als Linked Open Data, als RDF-Modell unter Verwendung des CIDOC-CRM verfügbar. Alle drei sind kompatibel und können ineinander umgewandelt werden."@de,
+        "A digital model for storing and recording provenance data in a machine-readable format. This document presents our current understanding of this model, along with supporting information and examples. There are three versions of this standard. One is a text model that serves as an extension of the provenance text recommended by the AAM. The second form is an abstract data model in JSON. The third is available as Linked Open Data, in the form of an RDF model using CIDOC-CRM. All three are compatible and can be converted into one another."@en ;
+    dcterms:identifier "DAOQKE" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "CMOA Digital Provenance Standard"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q1172480>,
+        <http://www.wikidata.org/entity/Q1725664> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <http://www.museumprovenance.org/reference/standard/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181>,
+        <http://www.wikidata.org/entity/Q7991> .
 

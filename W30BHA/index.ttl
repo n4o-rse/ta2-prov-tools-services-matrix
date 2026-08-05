@@ -1,11 +1,21 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/W30BHA> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/W30BHA> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/A01ISV> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "RKD Research"@de ;
+    dcterms:description "RKD Research ist die Online-Forschungsplattform des RKD - Niederländisches Institut für Kunstgeschichte, in der eine unendliche Menge an Daten und Quellen zu Kunstwerken und Künstlern zugänglich ist. Forscher aus der ganzen Welt können auf der Plattform komplexe Forschungsfragen stellen und beantworten und Bilder visuell vergleichen. Die wichtigsten Vorteile von RKD Research: Alle RKD-Datenbanken sind in Linked Open Data umgewandelt und unter https://rkd.triply.cc/ öffentlich zugänglich. Die visuelle Suche ermöglicht es den Abonnenten, ein Bild einzugeben und die Datenbanken nach ähnlichen Bildern zu durchsuchen. In meinem Arbeitsbereich können die Abonnenten Bilder ansehen, vergleichen und bearbeiten."@de,
+        "RKD Research is the online research platform of the RKD – Netherlands Institute for Art History, providing access to an infinite amount of data and sources on artworks and artists. Researchers from around the world can use the platform to ask and answer complex research questions and visually compare images. The key benefits of RKD Research: All RKD databases have been converted to Linked Open Data and are publicly accessible at https://rkd.triply.cc/. The visual search allows subscribers to upload an image and search the databases for similar images. In their workspace, subscribers can view, compare, and edit images."@en ;
+    dcterms:identifier "W30BHA" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "RKD Research"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://research.rkd.nl/en/search?size=n_20_n&filters%5B0%5D%5Bfield%5D=db&filters%5B0%5D%5Bvalues%5D%5B0%5D=rkdimages&filters%5B0%5D%5Btype%5D=all> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175> .
 

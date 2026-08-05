@@ -1,14 +1,24 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/S5Z65G> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/S5Z65G> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
-        <https://w3id.org/objectcoreont/F-R7HUAW>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/IP5W9R>,
-        <http://www.w3id.org/objectcore/terminology/SZMZE4>,
-        <http://www.w3id.org/objectcore/terminology/Z5V1LB> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Erweitertes Findbuch zum historischen Archiv und den historischen Sammlungsverzeichnissen im Ethnologischen Museum Berlin"@de ;
+    dcterms:description "Das \"Erweitertes Findbuch zum historischen Archiv und den historischen Sammlungsverzeichnissen im Ethnologischen Museum\". Ein wahrer Schatz für die digitale Provenienzrecherche ethnologischer Objekte in deutschen Museen. Dem ehemaligen Museum für Völkerkunde kam durch einen Bundesratsbeschluss des Deutschen Reiches ab 1889 eine außergewöhnliche Rolle bei der Verwahrung von Objekten aus den deutschen Kolonien zu. Jeder Eintrag im Onlinefindbuch führt auf das vollständige Digitlisat der Akte. Insgesamt sind so Digtialisate zu 1603 historischen Dokumente mit einer Gesamtzahl von über 588.000 Seiten.zugänglich. Abgedeckt wird die Laufzeit von 1830 bis 1947."@de,
+        "The \"Extended Finding Aid for the Historical Archive and Historical Collection Inventories at the Ethnological Museum\" represents a true treasure for the digital provenance research of ethnological objects in German museums. By virtue of a Federal Council decree of the German Empire dating from 1889, the former Museum of Ethnology was assigned an exceptional role regarding the custodianship of objects from the German colonies. Each entry in the online finding aid links directly to the complete digital facsimile of the corresponding file. In total, digital facsimiles of 1,603 historical documents—comprising a grand total of over 588,000 pages—are thus made accessible. The collection covers the period from 1830 to 1947."@en ;
+    dcterms:identifier "S5Z65G" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Erweitertes Findbuch zum historischen Archiv und den historischen Sammlungsverzeichnissen im Ethnologischen Museum Berlin"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493107>,
+        <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.smb.museum/fileadmin/website/Museen_und_Sammlungen/Ethnologisches_Museum/02_Sammeln_und_Forschen/Forschung/Digitalisierung/Findbuch_Tektonik.pdf> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493176> .
 

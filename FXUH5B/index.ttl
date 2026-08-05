@@ -1,16 +1,27 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/FXUH5B> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/FXUH5B> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
-        <https://w3id.org/objectcoreont/F-YBBA5L>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/A01ISV>,
-        <http://www.w3id.org/objectcore/terminology/D1ZG69>,
-        <http://www.w3id.org/objectcore/terminology/IP5W9R>,
-        <http://www.w3id.org/objectcore/terminology/SZMZE4>,
-        <http://www.w3id.org/objectcore/terminology/Z5V1LB> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Propylaeum-VITAE: Akteure - Netzwerke - Praktiken"@de ;
+    dcterms:description "Propylaeum-VITAE ist eine Open-Access-Datenbank mit biographischen Informationen zu Persönlichkeiten, die durch ihre Leistungen in altertumswissenschaftlichen Disziplinen hervorgetreten sind. Die Datenbank ist aus einem von 2021-2024 geförderten DFG-Projekt zur gemeinsamen Erschließung archivalischer Bestände der Römisch-Germanischen Kommission (RGK) und des Leibniz-Zentrums für Archäologie (LEIZA) hervorgegangen und wird durch ein Autorenteam kontinuierlich ergänzt und erweitert. Da alle hier mit biografischen Angaben verzeichneten Personen und Institutionen auch eine GND-ID haben bzw. erhalten, ist diese Quelle zur Gewinnung näherer Informationen über diese Personen nützlich und kann beispielsweise Angaben zur Sammeltätigkeit oder zur Verknüpfung mit anderen Personen und Körperschaften enthalten. Unter “Weitere Personen” werden mit diesen verbundene Personen verzeichnet, die ggf. (bislang) weniger bekannt sind und ansonsten über keine referenzierbaren Identifier verfügen."@de,
+        "Propylaeum-VITAE is an open-access database containing biographical information on individuals who have distinguished themselves through their achievements in disciplines related to classical studies. The database emerged from a DFG-funded project (2021–2024) aimed at the joint cataloging of archival holdings of the Roman-Germanic Commission (RGK) and the Leibniz Center for Archaeology (LEIZA) and is continuously supplemented and expanded by a team of authors. Since all individuals and institutions listed here with biographical information also have or will receive a GND ID, this source is useful for obtaining further information about these individuals and may, for example, contain details regarding their collecting activities or connections to other individuals and organizations. Under “Additional Persons,” individuals associated with them are listed who may be (as yet) less well-known and otherwise lack referenceable identifiers."@en ;
+    dcterms:identifier "FXUH5B" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Propylaeum-VITAE: Akteure - Netzwerke - Praktiken"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136>,
+        <http://www.wikidata.org/entity/Q1725664> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://sempub.ub.uni-heidelberg.de/propylaeum_vitae/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q7991> .
 

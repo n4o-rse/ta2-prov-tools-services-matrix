@@ -1,15 +1,26 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/XMJIF0> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/XMJIF0> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-E5JM9H>,
-        <https://w3id.org/objectcoreont/F-YBBA5L>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/A0VF7A>,
-        <http://www.w3id.org/objectcore/terminology/IP5W9R>,
-        <http://www.w3id.org/objectcore/terminology/SZMZE4>,
-        <http://www.w3id.org/objectcore/terminology/Z5V1LB> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "DE-BIAS - Detecting and Cur(at)Ing Harmful Language in Cultural Heritage Collections"@de ;
+    dcterms:description "Das Projekt DE-BIAS hat das Ziel, einen integrativeren und respektvolleren Ansatz für die Beschreibung digitaler Sammlungen und die Erzählung von Geschichte und Geschichten von Minderheiten zu fördern. DE-BIAS verfolgte einen Bottom-up-Ansatz und arbeitete mit marginalisierten Gemeinschaften zusammen, um die Vertretung und Beteiligung von Menschen zu verbessern, die das Gefühl haben, dass Museen und Archive nicht über sie sprechen oder, schlimmer noch, nicht für sie da sind. DE-BIAS konzentriert sich auf die Themen Migration und Kolonialgeschichte, Geschlecht und sexuelle Identität sowie ethnische und ethnisch-religiöse Identität und hat eine Reihe von Ressourcen entwickelt, darunter eine Reihe von Empfehlungen zur Darstellung von Vielfalt in Metadaten des kulturellen Erbes, eine wiederholbare Methodik für Institutionen des kulturellen Erbes zur Einbindung von Gemeinschaften, verschiedene Materialien zum Aufbau von Kapazitäten, die Sie selbst anwenden oder auf Ihren eigenen Kontext übertragen können, das DE-BIAS-Vokabular (mit Begriffen in fünf Sprachen), das beleidigende Sprache mit kontextuellen Informationen und Vorschlägen für geeignete Begriffe kombiniert, sowie das KI-gestützte DE-BIAS-Tool zur Verwendung."@de,
+        "The DE-BIAS project aims to promote a more inclusive and respectful approach to describing digital collections and telling the history and stories of minority groups. DE-BIAS took a bottom-up approach and collaborated with marginalized communities to improve the representation and participation of people who feel that museums and archives do not speak about them or, worse still, are not there for them. DE-BIAS focuses on the themes of migration and colonial history, gender and sexual identity, as well as ethnic and ethno-religious identity, and has developed a range of resources, including a set of recommendations for representing diversity in cultural heritage metadata, a replicable methodology for cultural heritage institutions to engage communities, various capacity-building materials that you can apply yourself or adapt to your own context, the DE-BIAS Vocabulary (with terms in five languages), which combines offensive language with contextual information and suggestions for appropriate terms, as well as the AI-powered DE-BIAS Tool for use."@en ;
+    dcterms:identifier "XMJIF0" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "DE-BIAS - Detecting and Cur(at)Ing Harmful Language in Cultural Heritage Collections"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q107894005>,
+        <http://www.wikidata.org/entity/Q1725664>,
+        <http://www.wikidata.org/entity/Q9465> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://pro.europeana.eu/project/de-bias> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q7991> .
 

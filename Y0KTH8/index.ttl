@@ -1,9 +1,26 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/Y0KTH8> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/Y0KTH8> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Handschriftenportal"@de ;
+    dcterms:description "Das Handschriftenportal dient als zentrales Online-Portal für die Digitalisate der Buchhandschriften in deutschen Sammlungen. Es werden Handschriften oder Fragmente und andere Überreste von Manuskripten zusammen mit ersten Basisdaten unter ihrer jeweiligen Signatur online nachgewiesen und mit den vorhandenen Erschließungsdaten und Digitalisaten verknüpft. Die Erschließungsdaten (=Handschriftenbeschreibungen) umfassen Angaben zum Inhalt, zur Materialität und der Geschichte der Handschriften, die digitalisierten Manuskripte (bevorzugt als IIIF) werden auf die Präsentationssysteme der besitzenden Häuser und anderer Anbieter verlinkt. Eine alphabetisch geordnete Übersicht zu den Beständen besitzender Einrichtungen erleichtert die Suche nach Inhalten, etwa durch Findbücher oder Bestandsverzeichnisse noch nicht digitalisierter Manuskripte."@de,
+        "The \"Handschriften Portal\" (Manuscript Portal) serves as a central online portal for digitized versions of book manuscripts in German collections. Manuscripts, fragments, and other remnants of manuscripts are cataloged online along with basic metadata under their respective call numbers and linked to existing descriptive data and digitized versions. The cataloging data (i.e., manuscript descriptions) include information on the content, physical characteristics, and history of the manuscripts; the digitized manuscripts (preferably in IIIF format) are linked to the systems of the holding institutions and other providers. An alphabetically ordered overview of the holdings of the institutions facilitates an easier search for content, for example through finding aids or catalogs of not yet digitized manuscripts."@en ;
+    dcterms:identifier "Y0KTH8" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Handschriftenportal"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://handschriftenportal.de/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181>,
+        <http://www.wikidata.org/entity/Q7991> .
 

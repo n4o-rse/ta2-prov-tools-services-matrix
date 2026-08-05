@@ -1,0 +1,19 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/O601JD> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Wissenschaftliche Kommunikationsinfrastruktur (WissKI)"@de ;
+    dcterms:description "Die Wissenschaftliche Kommunikationsinfrastruktur (WissKI) ist eine virtuelle Forschungsumgebung und eine Linked Open Data Management Software. Neben den grundlegenden Möglichkeiten, Inhalte zu erstellen, zu lesen, zu bearbeiten und zu löschen, bietet WissKI Lösungen für alle Phasen des Forschungsdatenlebenszyklus und unterstützt Nutzer:innen bei der Erstellung und Veröffentlichung von FAIR-Daten. Die Datenmodellierung folgt vorzugsweise, wenn auch nicht ausschließlich, einem ontologischen Ansatz gemäß CIDOC CRM. Es wurde für wissenschaftliche Projekte – insbesondere im Umfeld von Gedächtnisinstitutionen (Galerien, Bibliotheken, Archive, Museen) – konzipiert, um Wissen zu sammeln, zu speichern, zu verwalten und zu vermitteln. Damit adressiert es zahlreiche Aspekte der Forschung in einer vernetzten Umgebung, wie etwa die Persistenz von Informationen, Langzeitarchivierung und Zugänglichkeit, Standards für die digitale Dokumentation sowie E-Publishing. Dadurch das die meisten WissKI-Projekte das ereigniszentrierte CIDOC CRM verwenden, lassen sich Provenienzen als Ereignisse abbilden."@de,
+        "The \"Wissenschaftliche Kommunikationsinfrastructure\" (WissKI, Scientific Communication Infrastructure) is a virtual research environment and a Linked Open Data management software platform. In addition to the basic functions of creating, reading, editing and deleting content, WissKI offers solutions for all phases of the research data lifecycle and supports users in the creation and publication of FAIR data. Data modelling follows, preferably though not exclusively, an ontological approach in accordance with CIDOC CRM. It was designed for academic projects – particularly within the context of memory institutions (galleries, libraries, archives, museums) – to collect, store, manage and disseminate knowledge. It thus addresses numerous aspects of research in a networked environment, such as the persistence of information, long-term archiving and accessibility, standards for digital documentation, and e-publishing. As most WissKI projects use the event-centred CIDOC CRM, provenance can be expressed as events."@en ;
+    dcterms:identifier "O601JD" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Wissenschaftliche Kommunikationsinfrastruktur (WissKI)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q122900864> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://wiss-ki.eu/de> .
+

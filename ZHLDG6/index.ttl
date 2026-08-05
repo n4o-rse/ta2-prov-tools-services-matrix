@@ -1,15 +1,24 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
 <https://w3id.org/n4o-metadata/prov-matrix/ZHLDG6> a dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-E5JM9H>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/A01ISV>,
-        <http://www.w3id.org/objectcore/terminology/A0VF7A>,
-        <http://www.w3id.org/objectcore/terminology/D1ZG69>,
-        <http://www.w3id.org/objectcore/terminology/IP5W9R>,
-        <http://www.w3id.org/objectcore/terminology/IVETAX> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Leitfaden Provenienzforschung und Restitution (2014)"@de ;
+    dcterms:description "Im Leitfaden Provenienzforschung und Restitution wurde sich auf vier Themen fokussiert: Provenienzforschung NS-Zeit bedingter Enteignungen, Provenienzforschung „Schlossbergung“ bedingter Enteignungen, Rückführung von ausländischem Sammlungsmaterial (Typenmaterial/Referenzstücke) „on demand“, Rückgaben kriegsbedingt ausgelagerter Sammlungen an deutsche Naturkundemuseen. Dieser Leitfaden enthält zu allen vier Themen Empfehlungen; er erhebt keinen Anspruch auf Vollständigkeit und will nicht als starres Regelwerk verstanden werden. Zitiervorschlag: Peter-René, B., Schmitz, M., & Stoll, S. (2014). Leitfaden Provenienzforschung und Restitution. https://www.museumsbund.de/wp-content/uploads/2017/11/dmb-provenienzforschung.pdf"@de,
+        "The Leitfaden Provenienzforschung und Restitution (Guidelines on Provenance Research and Restitution) focused on four key themes: provenance research regarding expropriations under the Nazi regime; provenance research regarding expropriations resulting from \"castle salvage\" operations; the repatriation of foreign collection material (type specimens/reference pieces) \"on demand\"; and the return of collections—relocated during the war for safekeeping—to German natural history museums. These guidelines offer recommendations on all four topics; they do not claim to be exhaustive, nor are they intended to be interpreted as a rigid set of rules. Suggested citation: Peter-René, B., Schmitz, M., & Stoll, S. (2014). Leitfaden Provenienzforschung und Restitution. https://www.museumsbund.de/wp-content/uploads/2017/11/dmb-provenienzforschung.pdf"@en ;
+    dcterms:identifier "ZHLDG6" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Leitfaden Provenienzforschung und Restitution (2014)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q17637604> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.museumsbund.de/wp-content/uploads/2017/11/dmb-provenienzforschung.pdf> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181>,
+        <http://www.wikidata.org/entity/Q7991> .
 

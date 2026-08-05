@@ -1,16 +1,26 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/N5MOJ9> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/N5MOJ9> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/A01ISV>,
-        <http://www.w3id.org/objectcore/terminology/A0VF7A>,
-        <http://www.w3id.org/objectcore/terminology/IP5W9R>,
-        <http://www.w3id.org/objectcore/terminology/IVETAX>,
-        <http://www.w3id.org/objectcore/terminology/SZMZE4>,
-        <http://www.w3id.org/objectcore/terminology/Z5V1LB> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Kulturgüterportal Nordwestschweiz"@de ;
+    dcterms:description "Die Kantone Aargau, Basel-Landschaft, Bern und Solothurn betreiben ein gemeinsames Portal und Museumsnetzwerk, das allen interessierten Museen und Kulturinstitutionen offensteht. Zusammen werden Sammlungsbestände online erfasst und veröffentlicht."@de,
+        "The cantons of Aargau, Basel-Landschaft, Bern, and Solothurn operate a joint portal and museum network that is open to all interested museums and cultural institutions. Together, they catalog and publish their collections online."@en ;
+    dcterms:identifier "N5MOJ9" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Kulturgüterportal Nordwestschweiz"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.kimnet.ch/objects> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493181>,
+        <http://www.wikidata.org/entity/Q7991> .
 

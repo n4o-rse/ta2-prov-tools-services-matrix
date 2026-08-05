@@ -1,17 +1,27 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/GBU3JV> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/GBU3JV> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/A01ISV>,
-        <http://www.w3id.org/objectcore/terminology/A0VF7A>,
-        <http://www.w3id.org/objectcore/terminology/D1ZG69>,
-        <http://www.w3id.org/objectcore/terminology/IP5W9R>,
-        <http://www.w3id.org/objectcore/terminology/IVETAX>,
-        <http://www.w3id.org/objectcore/terminology/SZMZE4>,
-        <http://www.w3id.org/objectcore/terminology/Z5V1LB> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Universitätssammlungen in Deutschland. Informationssystem zu Sammlungen und Museen an deutschen Universitäten"@de ;
+    dcterms:description "Das Informationssystem zu Sammlungen und Museen an deutschen Universitäten wird zwar nicht mehr aktualisiert, bietet aber immer noch umfangreiche Informationen in deutscher und englischer Sprache über deutsche Universitätssammlungen und Museen. Aktuelle Daten können im Portal der Koordinierungsstelle für wissenschaftliche Universitätssammlungen in Deutschland (https://portal.wissenschaftliche-sammlungen.de/) abgerufen werden."@de,
+        "Although the information system on collections and museums at German universities is no longer being updated, it still offers comprehensive information—in both German and English—regarding German university collections and museums. Up-to-date data can be accessed via the portal of the Coordination Office for Scientific University Collections in Germany (https://portal.wissenschaftliche-sammlungen.de/)."@en ;
+    dcterms:identifier "GBU3JV" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Universitätssammlungen in Deutschland. Informationssystem zu Sammlungen und Museen an deutschen Universitäten"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <http://www.universitaetssammlungen.de> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181>,
+        <http://www.wikidata.org/entity/Q7991> .
 

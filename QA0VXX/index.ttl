@@ -1,11 +1,21 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
 <https://w3id.org/n4o-metadata/prov-matrix/QA0VXX> a dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/IP5W9R> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Mission Archives Series - University of Leipzig papers on Africa"@de ;
+    dcterms:description "Diese Reihe von Leitfäden zu Materialien über Afrika in ausgewählten deutschsprachigen Missionsarchiven begann als Pilotprojekt der Universitäten Bayreuth und Leipzig mit Unterstützung der Volkswagen Stiftung (1998-2000). Die Führer erleichtern Anthropologen, Historikern, Sprachwissenschaftlern und anderen an Afrika Interessierten die Suche nach schriftlichem (ungedrucktem) oder fotografischem Material vor dem Besuch des jeweiligen Archivs. Zu den bisher behandelten Archiven gehören Basel, Bremen, Herrnhut, Leipzig, Neuendettelsau, Nürnberg und St. Ottilien sowie Moshi in Tansania. Die Reihe umfasst auch zwei Nachlasssammlungen zur Geschichte und zum Archivwesen der deutschen Missionen."@de,
+        "This series of guides to materials concerning Africa in selected German-speaking mission archives began as a pilot project of the Universities of Bayreuth and Leipzig, with support from the Volkswagen Foundation (1998–2000). These guides facilitate the search for written (unpublished) or photographic materials—prior to a visit to the respective archive—for anthropologists, historians, linguists, and others interested in Africa. The archives covered to date include Basel, Bremen, Herrnhut, Leipzig, Neuendettelsau, Nuremberg, and St. Ottilien, as well as Moshi in Tanzania. The series also encompasses two collections of personal papers relating to the history and archival administration of German missions."@en ;
+    dcterms:identifier "QA0VXX" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Mission Archives Series - University of Leipzig papers on Africa"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q17637604> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://nbn-resolving.org/urn:nbn:de:bsz:15-qucosa2-323801> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493176> .
 

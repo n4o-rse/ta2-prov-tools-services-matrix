@@ -1,13 +1,24 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/BT1CIR> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/BT1CIR> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
-        <https://w3id.org/objectcoreont/F-R7HUAW>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/A01ISV>,
-        <http://www.w3id.org/objectcore/terminology/IVETAX> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Lost Art-Datenbank"@de ;
+    dcterms:description "Die Lost Art-Datenbank ist seit April 2000 online und wird vom Deutschen Zentrum Kulturgutverluste betrieben. Sie enthält Such- und Fundmeldungen von Kulturgütern, die von Privatpersonen oder Institutionen gemeldet wurden. Suchmeldungen beziehen sich auf Kulturgüter, die ihren Eigentümern NS-verfolgungsbedingt zwischen 1933 und 1945 entzogen wurden; Fundmeldungen dokumentieren entsprechend Kulturgüter, für die ein Entzugskontext bekannt ist, oder bei denen Lücken oder Unsicherheiten in den Provenienzen vorhanden sind, die auf einen unrechtmäßigen Entzug hindeuten. Lost Art verzeichnet zudem (mögliches) kriegsbedingt verlagertes Kulturgut (entzogen während oder infolge des Zweiten Weltkrieges)."@de,
+        "The Lost Art database has been online since April 2000 and is operated by the German Center for Lost Cultural Property (Deutschen Zentrum Kulturgutverluste). It contains reports of cultural property sought and found, submitted by private individuals or institutions. Reports of cultural property sought refer to items that were taken from their owners between 1933 and 1945 as a result of Nazi persecution; reports of discoveries document cultural property for which a context of confiscation is known, or where there are gaps or uncertainties in the provenance that indicate unlawful confiscation. Lost Art also records cultural property that may have been displaced due to the war (confiscated during or as a result of World War II)."@en ;
+    dcterms:identifier "BT1CIR" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Lost Art-Datenbank"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493107>,
+        <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.lostart.de/de/start> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493181> .
 

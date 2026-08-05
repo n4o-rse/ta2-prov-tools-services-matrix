@@ -1,11 +1,23 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
 <https://w3id.org/n4o-metadata/prov-matrix/IIA9LB> a dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-R7HUAW>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/IP5W9R> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Kontaktstelle für Sammlungsgut aus kolonialen Kontexten in Deutschland"@de ;
+    dcterms:description "Die Kontaktstelle für Sammlungsgut aus kolonialen Kontexten in Deutschland richtet sich insbesondere an Personen und Institutionen aus Herkunftsstaaten und Herkunftsgesellschaften. Sie ist die erste Anlaufstelle für alle Fragen zu Sammlungsgut aus kolonialen Kontexten in Deutschland. Zu den Aufgaben gehören: Vernetzung, Vermittlung sowie Sammlung, Strukturierung, Dokumentation, Veröffentlichung und statistische Auswertung von Daten und Informationen."@de,
+        "The Contact Point for Collections from Colonial Contexts in Germany is aimed in particular at individuals and institutions from countries and communities of origin. It serves as the first point of contact for all enquiries regarding collections from colonial contexts in Germany. Its tasks include: networking, outreach, as well as the collection, organisation, documentation, publication and statistical analysis of data and information."@en ;
+    dcterms:identifier "IIA9LB" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Kontaktstelle für Sammlungsgut aus kolonialen Kontexten in Deutschland"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493107> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.cp3c.de/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q7991> .
 

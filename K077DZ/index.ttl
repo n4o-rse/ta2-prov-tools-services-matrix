@@ -1,12 +1,21 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
 <https://w3id.org/n4o-metadata/prov-matrix/K077DZ> a dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-E5JM9H>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/IP5W9R>,
-        <http://www.w3id.org/objectcore/terminology/SZMZE4> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Interdisziplinäre Provenienzforschung zu menschlichen Überresten aus kolonialen Kontexten: Eine methodische Arbeitshilfe des Deutschen Zentrums Kulturgutverluste, des Berliner Medizinhistorischen Museums der Charité und von ICOM Deutschland (2022)"@de ;
+    dcterms:description "Die Arbeitshilfe bietet eine praktische Einführung in die Provenienzforschung zu menschlichen Überresten aus kolonialen Kontexten. Sie fokussiert auf deutsche Institutionen mit einem Appendix zur Situation in Österreich. Die Arbeitshilfe bezieht sich auf biologisch-anthropologische, anatomische und medizinhistorische Sammlungen menschlicher Überreste vor allem an Universitäten und Museen. Die Interdisziplinarität und das Zusammenspiel der Methoden stehen im Vordergrund. Sie enthält ausführliche Hinweise zu historischen und anthropologisch-naturwissenschaftlichen Methoden der Provenienzforschung, sowie zur Dokumentation der Rechercheergebnisse. Erörtert werden ebenso die transkulturellen und transnationalen Dimensionen von Provenienzforschung. Zitiervorschlag: Winkelmann, A., Stoecker, H., Fründt, S., & Förster, L. (2022). Interdisziplinäre Provenienzforschung zu menschlichen Überresten aus kolonialen Kontexten: Eine methodische Arbeitshilfe des Deutschen Zentrums Kulturgutverluste, des Berliner Medizinhistorischen Museums der Charité und von ICOM Deutschland. arthistoricum.net. https://doi.org/10.11588/arthistoricum.893"@de,
+        "This practical guide offers an introduction to provenance research regarding human remains from colonial contexts. It focuses on German institutions, with an appendix addressing the situation in Austria. The guide specifically concerns biological-anthropological, anatomical, and medical-historical collections of human remains, primarily those held in universities and museums. A central focus is placed on interdisciplinarity and the interplay of various methodologies. The guide provides detailed instructions on historical and anthropological-scientific methods of provenance research, as well as on the documentation of research findings. The transcultural and transnational dimensions of provenance research are also discussed. Suggested Citation: Winkelmann, A., Stoecker, H., Fründt, S., & Förster, L. (2022). Interdisziplinäre Provenienzforschung zu menschlichen Überresten aus kolonialen Kontexten: Eine methodische Arbeitshilfe des Deutschen Zentrums Kulturgutverluste, des Berliner Medizinhistorischen Museums der Charité und von ICOM Deutschland. arthistoricum.net. https://doi.org/10.11588/arthistoricum.893"@en ;
+    dcterms:identifier "K077DZ" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Interdisziplinäre Provenienzforschung zu menschlichen Überresten aus kolonialen Kontexten: Eine methodische Arbeitshilfe des Deutschen Zentrums Kulturgutverluste, des Berliner Medizinhistorischen Museums der Charité und von ICOM Deutschland (2022)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q17637604> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://books.ub.uni-heidelberg.de//arthistoricum/catalog/book/893> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493176> .
 

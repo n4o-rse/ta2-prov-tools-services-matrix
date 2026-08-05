@@ -1,13 +1,21 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
 <https://w3id.org/n4o-metadata/prov-matrix/PA3709> a dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
-        <https://w3id.org/objectcoreont/F-R7HUAW>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/A01ISV>,
-        <http://www.w3id.org/objectcore/terminology/IVETAX> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Spoliation Advisory Panel (GB)"@de ;
+    dcterms:description "Das Gremium Spoliation Advisory Panel (GB) klärt Ansprüche von Personen oder deren Erben, die während der NS-Zeit Kulturgüter verloren haben, die sich heute in nationalen Sammlungen des Vereinigten Königreichs befinden."@de,
+        "The Spoliation Advisory Panel (SAP) investigates claims by individuals or their heirs who lost cultural property during the Nazi era that is now held in national collections in the United Kingdom."@en ;
+    dcterms:identifier "PA3709" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Spoliation Advisory Panel (GB)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493107> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.gov.uk/government/groups/spoliation-advisory-panel> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493181> .
 

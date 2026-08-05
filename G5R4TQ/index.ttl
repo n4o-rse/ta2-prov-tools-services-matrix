@@ -1,11 +1,22 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/G5R4TQ> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/G5R4TQ> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/IP5W9R> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Digital Benin"@de ;
+    dcterms:description "Die Plattform \"Digital Benin\" vereint alle Objekteinträge von allen Artefakten, die Ende des 19. Jahrhunderts aus dem Königreich Benin geplündert wurden und die sich heute in verschiedenen Sammlungen weltweit befinden. Hinzukommen historische Fotografien und andere Dokumente zu den insgesamt 5,285 Objekten."@de,
+        "The “Digital Benin” platform brings together all the entries for artifacts looted from the Kingdom of Benin in the late 19th century and now held in various collections around the world. It also includes historical photographs and other documents related to the 5,285 objects in total."@en ;
+    dcterms:identifier "G5R4TQ" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Digital Benin"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://digitalbenin.org> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493176> .
 

@@ -1,9 +1,25 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/IBUA1A> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/IBUA1A> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Kulturgutschutz - Datenbank geschützter Kulturgüter"@de ;
+    dcterms:description "In Deutschland besteht bereits seit 1919 ein Verzeichnissystem, wonach Kulturgüter von besonders herausragender Bedeutung für Deutschland durch eine individuelle Listung einen besonderen Schutzstatus erhalten. Auch wenn sich die Inhalte der heute in den Bundesländern geführten Verzeichnisse in den vergangenen fast 100 Jahren gewandelt haben, so besteht das Grundsystem der individuellen Listung bis heute fort. In der Datenbank national wertvolles Kulturgut sind alle Kulturgüter zusammengefasst, die in einem der von den Bundesländern geführten Verzeichnisse national wertvollen Kulturgutes enthalten sind. „National wertvolles“ Kulturgut bezeichnet somit all jenes Kulturgut, welches in die Verzeichnisse national wertvollen Kulturgutes eingetragen ist. EU- und völkerrechtliche Hintergründe hat dagegen der durch das Kulturgutschutzgesetz (KGSG) eingeführte Oberbegriff des „nationalen Kulturgutes“."@de,
+        "A registration system has been in place in Germany since 1919, under which cultural assets of particular significance to Germany are granted special protection status through individual listing. Although the contents of the registers maintained by the federal states today have changed over the past nearly 100 years, the basic system of individual listing remains in place to this day. The database of nationally valuable cultural property includes all cultural property listed in one of the registers of nationally valuable cultural property maintained by the federal states. “Nationally valuable” cultural property thus refers to all cultural property entered in the registers of nationally valuable cultural property. In contrast, the umbrella term “national cultural property,” introduced by the Cultural Property Protection Act (KGSG), has its roots in EU and international law."@en ;
+    dcterms:identifier "IBUA1A" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Kulturgutschutz - Datenbank geschützter Kulturgüter"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.kulturgutschutz-deutschland.de/DE/3_Datenbank/dbgeschuetzterkulturgueter.html;jsessionid=5E6EC9CD0D3FDEA15AF8088F7A98A227.1_cid322?nn=8513344> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181> .
 

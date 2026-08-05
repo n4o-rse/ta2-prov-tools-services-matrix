@@ -1,0 +1,25 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/TN94J0> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "WPI Sales Catalogues Database"@de ;
+    dcterms:description "In der WPI Sales Catalogues Database vom Wildenstein Plattner Institute können etwa 23.000 Verkaufskataloge zur Bildenden Kunst aus dem 17. Jahrhundert bis 1945, von denen viele mit Annotationen versehen sind, durchsucht werden."@de,
+        "The WPI Sales Catalogues Database of the Wildenstein Plattner Institute allows users to search through approximately 23,000 fine art sales catalogs dating from the 17th century to 1945, many of which include annotations."@en ;
+    dcterms:identifier "TN94J0" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "WPI Sales Catalogues Database"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://digitalprojects.wpi.art/auctions> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181> .
+

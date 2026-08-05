@@ -1,17 +1,26 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
 <https://w3id.org/n4o-metadata/prov-matrix/S10XO8> a dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-E5JM9H>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/A01ISV>,
-        <http://www.w3id.org/objectcore/terminology/A0VF7A>,
-        <http://www.w3id.org/objectcore/terminology/D1ZG69>,
-        <http://www.w3id.org/objectcore/terminology/IP5W9R>,
-        <http://www.w3id.org/objectcore/terminology/IVETAX>,
-        <http://www.w3id.org/objectcore/terminology/SZMZE4>,
-        <http://www.w3id.org/objectcore/terminology/Z5V1LB> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Standards on Accessioning of the International Council of Museums (2020)"@de ;
+    dcterms:description "Die Standards on Accessioning of the International Council of Museums sind eine Richtlinie des International Council of Museums (ICOM) zu Erwerbungen in Museen und Sammlungen (verabschiedet 2020). Entsprechend den ethischen Prinzipien des ICOM verpflichtet er sammelnde Einrichtungen zu einem code of conduct, der u.a. die Rechtmäßigkeit des Besitzes, Provenienzerschließung und Dokumentation gewährleisten soll. Der Leitfaden nennt u.a. rechtliche Grundlagen, wichtige Online-Datenbanken und gängige Praktiken. Zitiervorschlag: ICOM - International Council of Museums (Hrsg.). (2020). Standards on Accessioning of the International Council of Museums. https://icom.museum/wp-content/uploads/2022/02/Accessioning-Standards_EN.pdf"@de,
+        "The Standards on Accessioning of the International Council of Museums constitute a guideline issued by the International Council of Museums (ICOM) regarding acquisitions in museums and collections (adopted in 2020). In accordance with ICOM’s ethical principles, the document commits collecting institutions to a code of conduct designed—among other things—to ensure legality of ownership, provenance research, and documentation. The guide outlines legal frameworks, key online databases, and standard practices. Suggested Citation: ICOM – International Council of Museums (Ed.). (2020). Standards on Accessioning of the International Council of Museums. https://icom.museum/wp-content/uploads/2022/02/Accessioning-Standards_EN.pdf"@en ;
+    dcterms:identifier "S10XO8" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Standards on Accessioning of the International Council of Museums (2020)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q17637604> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://icom.museum/wp-content/uploads/2022/02/Accessioning-Standards_EN.pdf> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181>,
+        <http://www.wikidata.org/entity/Q7991> .
 

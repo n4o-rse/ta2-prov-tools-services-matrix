@@ -1,12 +1,21 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/O9PFNI> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/O9PFNI> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/A01ISV>,
-        <http://www.w3id.org/objectcore/terminology/IVETAX> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Inventar “Entartete Kunst”, Harry-Fischer Liste, Victoria and Albert Museum"@de ;
+    dcterms:description "Das V&A besitzt das einzige bekannte Exemplar eines vollständigen Inventars der Entarteten Kunst, die vom NS-Regime aus öffentlichen Einrichtungen in Deutschland beschlagnahmt wurde, hauptsächlich in den Jahren 1937 und 1938. Die Liste von mehr als 16.000 Kunstwerken wurde vom Reichsministerium für Volksaufklärung und Propaganda im Jahr 1942 oder später erstellt. Es scheint, dass das Inventar als abschließende Aufzeichnung erstellt wurde, nachdem die Verkäufe und Veräußerungen der beschlagnahmten Kunstwerke im Sommer 1941 abgeschlossen worden waren. Die beiden maschinenschriftlichen Bände des Inventars enthalten wichtige Informationen über die Herkunft, die Ausstellungsgeschichte und das Schicksal der einzelnen Kunstwerke."@de,
+        "The V&A holds the only known copy of a complete inventory of Degenerate Art confiscated by the Nazi regime from public institutions in Germany, primarily in 1937 and 1938. The list of more than 16,000 works of art was compiled by the Reich Ministry of Public Enlightenment and Propaganda in 1942 or later. It appears that the inventory was compiled as a final record after the sales and disposals of the confiscated artworks had been completed in the summer of 1941. The two typewritten volumes of the inventory contain important information about the provenance, exhibition history, and fate of the individual artworks."@en ;
+    dcterms:identifier "O9PFNI" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Inventar “Entartete Kunst”, Harry-Fischer Liste, Victoria and Albert Museum"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.vam.ac.uk/articles/explore-entartete-kunst-the-nazis-inventory-of-degenerate-art?srsltid=AfmBOop3ZgzpPPto5q0beuwb0AhA1mWGEwwZAFeCqxmx-zcUR9jpvIpy#?xywh=1045%2C2236%2C1741%2C1170> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175> .
 

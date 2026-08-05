@@ -1,13 +1,22 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
 <https://w3id.org/n4o-metadata/prov-matrix/LNYOFV> a dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-E5JM9H>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/IP5W9R>,
-        <http://www.w3id.org/objectcore/terminology/SZMZE4>,
-        <http://www.w3id.org/objectcore/terminology/Z5V1LB> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "A repatriation handbook: a guide to repatriating Australian Aboriginal and Torres Strait Islander Ancestral Remains (2020)"@de ;
+    dcterms:description "Dieses Handbuch richtet sich in erster Linie an Personen, die sich mit der Rückführung von Überresten in die Gemeinschaften der Aborigines und Torres Strait Islander befassen - insbesondere an diejenigen, die neu in solche Prozesse eingebunden sind. Zu diesem Zweck ist es in einem Format geschrieben, das es dem Benutzer von ermöglichen soll, bestimmte Themen oder Fragen zu identifizieren und nachzuschlagen. Es betrachtet die Rückführung von Überresten der Vorfahren sowohl aus der Sicht des Museums als auch aus der Sicht der Gemeinschaft. Zitiervorschlag: Pickering, M. (2020). A repatriation handbook: A guide to repatriating Australian Aboriginal and Torres Strait Islander Ancestral Remains (National Museum of Australia, Hrsg.). National Museum of Australia Press."@de,
+        "This handbook is aimed primarily at individuals involved in the repatriation of ancestral remains to Aboriginal and Torres Strait Islander communities—particularly those who are new to such processes. To this end, it is written in a format designed to enable the user to identify and look up specific topics or questions. It examines the repatriation of ancestral remains from both the museum’s and the community’s perspectives. Suggested citation: Pickering, M. (2020). A repatriation handbook: A guide to repatriating Australian Aboriginal and Torres Strait Islander Ancestral Remains (National Museum of Australia, Ed.). National Museum of Australia Press."@en ;
+    dcterms:identifier "LNYOFV" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "A repatriation handbook: a guide to repatriating Australian Aboriginal and Torres Strait Islander Ancestral Remains (2020)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q17637604>,
+        <http://www.wikidata.org/entity/Q9465> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.nma.gov.au/__data/assets/pdf_file/0009/734796/NMA-Repatriation-handbook.pdf> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493176> .
 

@@ -1,11 +1,22 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/QWVCUN> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/QWVCUN> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/A01ISV> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Wiedergutmachungsakten (WGA) / Wiedergutmachungsämter Berlin"@de ;
+    dcterms:description "Das Themenportal \"Wiedergutmachung nationalsozialistischen Unrechts\" im Subportal Archivportal-D bietet einen zentralen Zugang zu den Millionen Akten der deutschen Wiedergutmachungspolitik. Es wird in den kommenden Jahren und Jahrzehnten zum internationalen Gesamtzugriff auf dieses Dokumentenerbe ausgebaut, das Familien und Nachkommen der Verfolgten die Suche nach Informationen zu Verfolgtenschicksalen und zur eigenen Familiengeschichte erlaubt. Der internationalen Forschung und Bildungsprojekten aller Art werden geeignete Recherchemethoden, Digitalisate und eine Fülle von Bildungsangeboten zur Verfügung stehen. Bereits heute können die wichtigsten Bestände aus den staatlichen Archiven des Bundes und der Länder, von zahlreichen Kommunen und freien Stellen ermittelt werden. Zudem kann in einem Großteil der im Archivportal-D bereits vorhandenen, thematisch einschlägigen Akten über den Suchbalken auf der Startseite des Themenportals recherchiert werden."@de,
+        "The portal “Wiedergutmachung nationalsozialistischen Unrechts” within the Archivportal-D sub-portal provides centralised access to the millions of files relating to Germany’s reparations policy. Over the coming years and decades, it will be expanded to provide comprehensive international access to this documentary heritage, enabling families and descendants of victims to search for information on the fates of those persecuted and on their own family history. International research and educational projects of all kinds will have access to suitable research methods, digitised materials and a wealth of educational resources. Even today, the most important holdings from the federal and state archives, as well as from numerous local authorities and independent bodies, can be identified. Furthermore, the vast majority of the thematically relevant files already available in the Archivportal-D can be searched using the search bar on the portal’s homepage."@en ;
+    dcterms:identifier "QWVCUN" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Wiedergutmachungsakten (WGA) / Wiedergutmachungsämter Berlin"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.archivportal-d.de/themenportale/wiedergutmachung> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175> .
 

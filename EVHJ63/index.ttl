@@ -1,14 +1,24 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/EVHJ63> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/EVHJ63> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-YBBA5L>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/A01ISV>,
-        <http://www.w3id.org/objectcore/terminology/D1ZG69>,
-        <http://www.w3id.org/objectcore/terminology/IP5W9R>,
-        <http://www.w3id.org/objectcore/terminology/IVETAX> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Historischer Thesaurus (HIT)"@de ;
+    dcterms:description "Der „Historische Thesaurus“ (HIT) ist ein neuer, im Aufbau befindlicher Information-Retrieval-Thesaurus für die historisch arbeitenden Geistes- und Kulturwissenschaften. Als komplexes kontrolliertes Vokabular verwaltet er normierte Sachbegriffe für den Einsatz in historischen Sammlungen oder der historischen Forschung."@de,
+        "The “Historical Thesaurus” (HIT) is a new information retrieval thesaurus currently under development for the humanities and cultural studies with a historical focus. As a complex controlled vocabulary, it manages standardized subject terms for use in historical collections and historical research."@en ;
+    dcterms:identifier "EVHJ63" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Historischer Thesaurus (HIT)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q1725664> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://historischer-thesaurus.de> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181> .
 

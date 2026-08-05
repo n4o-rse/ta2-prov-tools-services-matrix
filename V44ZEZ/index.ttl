@@ -1,15 +1,25 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/V44ZEZ> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/V44ZEZ> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
-        <https://w3id.org/objectcoreont/F-YBBA5L>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/A01ISV>,
-        <http://www.w3id.org/objectcore/terminology/D1ZG69>,
-        <http://www.w3id.org/objectcore/terminology/IP5W9R>,
-        <http://www.w3id.org/objectcore/terminology/IVETAX> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Bundesarchiv. Quellen zu Entzug und Verlagerung von Kulturgut"@de ;
+    dcterms:description "Das Bundesarchiv verfügt über eine Vielzahl von Archivalien, die für die Erforschung von Vorgängen unrechtmäßigen Kulturgutentzugs, die Bestimmung der Herkunft von Kulturgütern sowie den Nachvollzug erfolgter Restitutionen, Wiedergutmachungen und Entschädigungen von zentraler Bedeutung sind. Archivgut des Bundes bildet dabei sämtliche zentralstaatlichen deutschen Aktivitäten vom Kaiserreich bis zur Bundesrepublik Deutschland ab. Es gibt Auskunft zu Strukturen, Institutionen, Aktionen und Personen sowohl auf Seiten der Exekutierenden als auch der Geschädigten. Auf dieser Seite sind Recherchehinweise zu Quellen des Bundesarchivs im Zusammenhang mit Kulturgutverlagerungen im kolonialen Kontext, NS-Kontext sowie SBZ-/DDR-Kontext zusammengefasst."@de,
+        "The Federal Archives hold a wide range of archival records that are of central importance for researching cases of unlawful removal of cultural property, determining the provenance of cultural property, and tracing restitutions, reparations, and compensation that have taken place. The Federal Archives’ holdings document all activities of the central German government from the German Empire to the Federal Republic of Germany. They provide information on structures, institutions, actions, and individuals on both the side of the perpetrators and the victims. This page summarizes research guidelines for sources in the Federal Archives related to the transfer of cultural property in the colonial, Nazi, and Soviet Occupation Zone/GDR contexts."@en ;
+    dcterms:identifier "V44ZEZ" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Bundesarchiv. Quellen zu Entzug und Verlagerung von Kulturgut"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.bundesarchiv.de/im-archiv-recherchieren/archivgut-recherchieren/nach-themen/quellen-zu-kulturgutentzug-kulturgutverlagerungen/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181> .
 

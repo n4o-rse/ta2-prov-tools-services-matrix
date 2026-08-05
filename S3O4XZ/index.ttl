@@ -1,13 +1,22 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
 <https://w3id.org/n4o-metadata/prov-matrix/S3O4XZ> a dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/IP5W9R>,
-        <http://www.w3id.org/objectcore/terminology/SZMZE4>,
-        <http://www.w3id.org/objectcore/terminology/Z5V1LB> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Locating Namibian Cultural Heritage in Museums and Universities in German-Speaking Countries: A Finding Aid for Provenance Research (2024)"@de ;
+    dcterms:description "Der Finding Aid zielt darauf ab, namibische Kulturgüter in deutschen Museen und Universitätssammlungen sichtbar, kenntlich, identifizierbar, auffindbar, recherchierbar, referenzierbar und rückgabefähig zu machen. Zielgruppen sind deutsche und namibische Provenienzforschende und Denkmalpflegende, Wissenschaftler:innen und Künstler*innen, Aktivist:innen und Entscheidungsträger:innen sowie eine breitere namibische und deutsche Öffentlichkeit."@de,
+        "The Finding Aid aims to make Namibian cultural assets in German museums and university collections visible, identifiable, traceable, searchable, referenceable, and eligible for restitution. Its target audience includes German and Namibian provenance researchers and heritage conservationists, scholars and artists, activists and decision-makers, as well as the broader Namibian and German public."@en ;
+    dcterms:identifier "S3O4XZ" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Locating Namibian Cultural Heritage in Museums and Universities in German-Speaking Countries: A Finding Aid for Provenance Research (2024)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q17637604> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://perspectivia.net/receive/pnet_mods_00006320> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493176> .
 

@@ -1,15 +1,25 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/HZUO1H> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/HZUO1H> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-YBBA5L>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/A01ISV>,
-        <http://www.w3id.org/objectcore/terminology/D1ZG69>,
-        <http://www.w3id.org/objectcore/terminology/IP5W9R>,
-        <http://www.w3id.org/objectcore/terminology/IVETAX>,
-        <http://www.w3id.org/objectcore/terminology/SZMZE4> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "DDB Rollen: Ausgewähltes Vokabular"@de ;
+    dcterms:description "Die Deutsche Digitale Bibliothek (DDB) verwendet eigene Vokabulare in ihren Datensätzen. Synonyme sollen vermieden werden, daher besitzt jeder Begriff eine präferierte Benennung pro Sprache innerhalb der DDB. Die Vokabulare haben einen eindeutigen Namensraum und damit weltweit Unikatcharakter. Bei dem Rollenvokabular handelt es sich um eine definierte Liste von Rollen, die Akteure im Kontext von Objekten und Ressourcen besitzen."@de,
+        "The Deutsche Digitale Bibliothek (German Digital Library, DDB) uses its own vocabularies in its datasets. To avoid synonyms, each term has a preferred designation for each language within the DDB. The vocabularies have a unique namespace and are therefore globally unique. The role vocabulary is a defined list of roles that actors hold in the context of objects and resources."@en ;
+    dcterms:identifier "HZUO1H" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "DDB Rollen: Ausgewähltes Vokabular"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q1725664> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://xtree-public.digicult-verbund.de/vocnet/?uriVocItem=http://ddb.vocnet.org/rolle/&startNode=r0028&lang=de&d=n> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181> .
 

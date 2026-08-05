@@ -1,17 +1,27 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/L1YTDU> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/L1YTDU> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-YBBA5L>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/A01ISV>,
-        <http://www.w3id.org/objectcore/terminology/A0VF7A>,
-        <http://www.w3id.org/objectcore/terminology/D1ZG69>,
-        <http://www.w3id.org/objectcore/terminology/IP5W9R>,
-        <http://www.w3id.org/objectcore/terminology/IVETAX>,
-        <http://www.w3id.org/objectcore/terminology/SZMZE4>,
-        <http://www.w3id.org/objectcore/terminology/Z5V1LB> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "T-PRO Thesaurus der Provenienzbegriffe – ProvenienzWiki (GBV)"@de ;
+    dcterms:description "Provenienzbegriffe bezeichnen Merkmale von Spuren, die Vorbesitzer:innen (Personen und Institutionen) in und auf Büchern, Handschriften oder anderen Artefakten hinterlassen haben. Diese Merkmale kennzeichnen Besitz, Lesespuren oder Zensurabsichten. Der Thesaurus der Provenienzbegriffe dient zur Dokumentation und Recherche dieser Merkmale: (1) Die Alphabetische Liste enthält alle Begriffe, die für die Recherche von Provenienzmerkmalen eingesetzt werden können. Jeder Begriff ist definiert und in seinen Beziehungen zu den anderen Begriffen dargestellt. Die Deskriptoren sind die Begriffe, die bevorzugt für die Dokumentation der Provenienzmerkmale verwendet werden. Die Nicht-Deskriptoren dienen bei der Recherche oft als Sucheinstieg, sollen aber nicht für die Dokumentation verwendet werden. Daher wird von jedem Nicht-Deskriptor auf einen Deskriptor verwiesen. (2) Die Hierarchische Liste ordnet die Deskriptoren nach vier Aspekten, die bei der Beschreibung von Provenienzen berücksichtigt werden: Exemplartypen, rechtlichem Status, physischen Merkmalen und Zeitangaben. (3) Abkürzungsverzeichnis"@de,
+        "Provenance terms refer to characteristics of marks left by previous owners (individuals and institutions) in and on books, manuscripts, or other artifacts. These characteristics indicate ownership, signs of reading, or censorship. The Thesaurus of Provenance Terms is intended for the documentation and research of these characteristics: (1) The Alphabetical List contains all terms that can be used to search for provenance characteristics. Each term is defined and shown in relation to the other terms. The descriptors are the terms preferred for documenting provenance characteristics. The non-descriptors often serve as search entry points but should not be used for documentation. Therefore, each non-descriptor refers to a descriptor. (2) The hierarchical list organizes the descriptors according to four aspects considered in the description of provenances: specimen types, legal status, physical characteristics, and temporal information. (3) List of Abbreviations\""@en ;
+    dcterms:identifier "L1YTDU" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "T-PRO Thesaurus der Provenienzbegriffe – ProvenienzWiki (GBV)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q1725664> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://provenienz.gbv.de/T-PRO_Thesaurus_der_Provenienzbegriffe#Alphabetische_Liste> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181>,
+        <http://www.wikidata.org/entity/Q7991> .
 

@@ -1,13 +1,24 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/KK8KZ5> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/KK8KZ5> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
-        <https://w3id.org/objectcoreont/F-R7HUAW>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/A01ISV>,
-        <http://www.w3id.org/objectcore/terminology/IVETAX> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Looted Art"@de ;
+    dcterms:description "Auf Grund einer Initiative der Commission for Looted Art in Europe (CLAE) wurde ein zentrales Register ins Leben gerufen, das im Sinne der Washingtoner Prinzipien als zentrales Repositorium für Informationen über NS-Raubgut und die gegenwärtigen Bemühungen um die Erforschung und Klärung offener Fragen dienen soll. Zwei Datenbanken sind online verfügbar: Die Informationsdatenbank enthält Informationen und Dokumentationen aus 49 Ländern, darunter Gesetze und Richtlinien, Berichte und Veröffentlichungen, Archivunterlagen und Ressourcen, aktuelle Fälle und relevante Websites. Die Objektdatenbank enthält Details zu über 25.000 Objekten aller Art - Gemälde, Zeichnungen, Antiquitäten, Judaica usw. -, die aus mehr als fünfzehn Ländern geraubt wurden, fehlen und/oder identifiziert wurden."@de,
+        "Following an initiative by the Commission for Looted Art in Europe (CLAE), a central registry has been established to serve, in accordance with the Washington Principles, as a central repository for information on Nazi-looted art and current efforts to research and resolve outstanding issues. Two databases are available online: The information database contains information and documentation from 49 countries, including laws and guidelines, reports and publications, archival records and resources, current cases, and relevant websites. The object database contains details on over 25,000 objects of all kinds—paintings, drawings, antiquities, Judaica, etc.—that were looted from more than fifteen countries, are missing, and/or have been identified."@en ;
+    dcterms:identifier "KK8KZ5" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Looted Art"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493107>,
+        <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://lootedart.com> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493181> .
 

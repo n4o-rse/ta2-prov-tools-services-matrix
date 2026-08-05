@@ -1,17 +1,26 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
 <https://w3id.org/n4o-metadata/prov-matrix/F593UE> a dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-R7HUAW>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/A01ISV>,
-        <http://www.w3id.org/objectcore/terminology/A0VF7A>,
-        <http://www.w3id.org/objectcore/terminology/D1ZG69>,
-        <http://www.w3id.org/objectcore/terminology/IP5W9R>,
-        <http://www.w3id.org/objectcore/terminology/IVETAX>,
-        <http://www.w3id.org/objectcore/terminology/SZMZE4>,
-        <http://www.w3id.org/objectcore/terminology/Z5V1LB> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Arbeitskreis Provenienzforschung e. V."@de ;
+    dcterms:description "Der Arbeitskreis Provenienzforschung e.V. ist ein Netzwerk bestehend aus über 400 Wissenschaftler:innen und Expert:innen, die weltweit in verschiedenen öffentlichen und privaten Einrichtungen arbeiten oder freiberuflich tätig sind und sich der Herkunft von Kulturgütern in unterschiedlichen Entzugskontexten widmen. Der Arbeitskreis veranstaltet regelmäßige Fachtagungen und Workshops sowie eine jährliche Mitgliederversammlung. Verschiedene Arbeitsgruppen innerhalb des Arbeitskreises bearbeiten zudem unterschiedliche thematische Schwerpunkte."@de,
+        "The Arbeitskreis Provenienzforschung e.V. is a network comprising over 400 scholars and experts who work at various public and private institutions worldwide or as freelancers, and who focus on the provenance of cultural property in different contexts of dispossession. The Arbeitskreis organizes regular conferences and workshops, as well as an annual general meeting. Various working groups within the Arbeitskreis also focus on and address different thematic areas."@en ;
+    dcterms:identifier "F593UE" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Arbeitskreis Provenienzforschung e. V."@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493107> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.arbeitskreis-provenienzforschung.org/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181>,
+        <http://www.wikidata.org/entity/Q7991> .
 

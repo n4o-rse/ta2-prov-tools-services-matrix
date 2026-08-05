@@ -1,0 +1,10 @@
+@prefix ns1: <http://www.w3.org/2006/vcard/ns#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/agent/angela-berthold> a ns1:Kind,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    ns1:fn "Angela Berthold" ;
+    ns1:hasEmail <mailto:a.berthold@smb.spk-berlin.de> .
+

@@ -1,16 +1,25 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/SLW2WW> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/SLW2WW> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
-        <https://w3id.org/objectcoreont/F-R7HUAW>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/A01ISV>,
-        <http://www.w3id.org/objectcore/terminology/A0VF7A>,
-        <http://www.w3id.org/objectcore/terminology/D1ZG69>,
-        <http://www.w3id.org/objectcore/terminology/IP5W9R>,
-        <http://www.w3id.org/objectcore/terminology/Z5V1LB> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Leibniz-Institut für Bildungsmedien | Georg-Eckert-Institut (GEI)"@de ;
+    dcterms:description "Die Forschungsbibliothek des Leibniz-Instituts für Bildungsmedien | Georg-Eckert-Institut bietet Zugang zu einer internationalen Sammlung von Bildungsmedien in Form von Schulbüchern, Lehrplänen und schulischen digitalen Bildungsmedien der Fächer Geschichte, Geographie, Sozialkunde/Politik, Werteerziehung/Religion sowie deutschsprachigen Lesebüchern und internationalen Fibeln. Viele der Schulbücher und Lehrpläne können online als Volltexte genutzt werden. Auch einen umfangreichen Bestand an wissenschaftlicher Literatur einschließlich E-Books mit Schwerpunkt Bildungsmedienforschung und -analyse stellt die Forschungsbibliothek zur Verfügung."@de,
+        "The Research Library of the Leibniz Institute for Educational Media | Georg Eckert Institute provides access to an international collection of educational media, including textbooks, curricula, and digital educational resources for schools in the subjects of history, geography, social studies/politics, values education/religion, as well as German-language readers and international primers. Many of the textbooks and curricula are available online in full text. The research library also provides an extensive collection of scholarly literature, including e-books, with a focus on educational media research and analysis."@en ;
+    dcterms:identifier "SLW2WW" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Leibniz-Institut für Bildungsmedien | Georg-Eckert-Institut (GEI)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.gei.de/institut/forschungsbibliothek> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q7991> .
 

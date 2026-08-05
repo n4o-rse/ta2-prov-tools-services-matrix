@@ -1,13 +1,23 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/TGKUGW> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/TGKUGW> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/IP5W9R>,
-        <http://www.w3id.org/objectcore/terminology/SZMZE4>,
-        <http://www.w3id.org/objectcore/terminology/Z5V1LB> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Sammlungsverzeichnisse des Übersee-Museums Bremen"@de ;
+    dcterms:description "In den Vorläuferinstitutionen und auch in den Anfangsjahren des heutigen Übersee-Museums gab es viele Ordnungsversuche. Es finden sich Karteikarten, Papierlisten und Bücher. Einige verwalten vorwiegend die Daten der Sammlungseingänge, andere beziehen sich auf die einzelnen Objekte. Erst in den 1930er-Jahren wurden die Inventarbücher angelegt, mit denen bis heute gearbeitet wird. Sämtliche Objekte der Sammlung wurden aufgelistet und Informationen zusammengeführt und als Quelle zur Verfügung zu stellen."@de,
+        "In the museum’s predecessor institutions and also in the early years of what is now the Übersee-Museum, there were many attempts to organize the collection. These include index cards, paper lists, and books. Some primarily record data on new acquisitions, while others pertain to individual objects. It was not until the 1930s that the inventory books were created, which are still in use today. All objects in the collection were listed, information was compiled, and made available as a resource."@en ;
+    dcterms:identifier "TGKUGW" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Sammlungsverzeichnisse des Übersee-Museums Bremen"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.uebersee-museum.de/ueber-uns/das-museum/sammlung/sammlungsverzeichnisse/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493176> .
 

@@ -1,18 +1,27 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/JREAD3> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/JREAD3> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
-        <https://w3id.org/objectcoreont/F-YBBA5L>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/A01ISV>,
-        <http://www.w3id.org/objectcore/terminology/A0VF7A>,
-        <http://www.w3id.org/objectcore/terminology/D1ZG69>,
-        <http://www.w3id.org/objectcore/terminology/IP5W9R>,
-        <http://www.w3id.org/objectcore/terminology/IVETAX>,
-        <http://www.w3id.org/objectcore/terminology/SZMZE4>,
-        <http://www.w3id.org/objectcore/terminology/Z5V1LB> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Proveana"@de ;
+    dcterms:description "Proveana ist die Datenbank des Deutschen Zentrums Kulturgutverluste für die Provenienzforschung. Sie stellt insbesondere Ergebnisse der vom Zentrum geförderten Forschungsprojekte dar. Über die Website kann nach Personen, Körperschaften, Ereignissen, Sammlungen, Provenienzmerkmalen, Objekten und weiterführenden Quellen recherchiert werden. Sie enthält außerdem Schwerpunkte mit Informationen zu Themen wie „Jüdische Sammler:innen“, „Kunstfund Gurlitt“ oder „Verlustkataloge kriegsbedingt verlagerter Kulturgüter“. Proveana durchsucht auch die Inhalte der Lost Art-Datenbank und stellt außerdem Verknüpfungen zu anderen Datenbanken her. Proveana ist ein Unterstützungsangebot für die von Kulturgutentziehungen Betroffenen und ihre Nachfahr:innen, für Wissenschaftler:innen, für den Kunsthandel, die Medien und politisch Verantwortliche."@de,
+        "Proveana is the database of the German Center for Lost Cultural Property dedicated to provenance research. It primarily presents the results of research projects funded by the Center. The website allows users to search for individuals, institutions, events, collections, provenance characteristics, objects, and additional sources. It also features special sections with information on topics such as “Jewish Collectors,” “The Gurlitt Art Collection,” and “Catalogs of Cultural Property Relocated Due to War.” Proveana also searches the contents of the Lost Art database and provides links to other databases. Proveana is a support service for those affected by the confiscation of cultural property and their descendants, as well as for scholars, the art trade, the media, and policymakers."@en ;
+    dcterms:identifier "JREAD3" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Proveana"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.proveana.de/de/start> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181>,
+        <http://www.wikidata.org/entity/Q7991> .
 

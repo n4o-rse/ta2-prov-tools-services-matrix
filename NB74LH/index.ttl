@@ -1,11 +1,21 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/NB74LH> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/NB74LH> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/A01ISV> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Fold3 Holocaust"@de ;
+    dcterms:description "Fold3 bietet Zugriff auf über 640 Millionen US-Militärunterlagen. Auf Fold3 Holocaust sind Geschichten, Fotos und persönliche Dokumente der Männer und Frauen, die während der Zeit des Nationalsozialismus gedient haben. Diese ausgewählten Originalunterlagen umfassen über 600 Individualgeschichten."@de,
+        "Fold3 provides access to over 640 million US military records. Fold3 Holocaust features stories, photographs and personal documents of the men and women who served during the Nazi era. These selected original records comprise over 600 individual stories."@en ;
+    dcterms:identifier "NB74LH" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Fold3 Holocaust"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.fold3.com/go/holocaust> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175> .
 

@@ -1,11 +1,21 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/LCP1O1> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/LCP1O1> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/D1ZG69> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Enquete-Online | Die Enquete-Kommissionen zur Aufarbeitung der SED-Diktatur"@de ;
+    dcterms:description "Recherchemöglichkeit in den insgesamt 32 Bänden der beiden Enquete-Kommissionen „Aufarbeitung von Geschichte und Folgen der SED-Diktatur in Deutschland“(1992–1994) und „Überwindung der Folgen der SED-Diktatur im Prozess der deutschen Einheit“ (1995–1998)"@de,
+        "Search facility covering the 32 volumes of the two Commissions of Inquiry: \"Aufarbeitung von Geschichte und Folgen der SED-Diktatur in Deutschland (Coming to Terms with the History and Consequences of the SED Dictatorship in Germany)\" (1992–1994) and \"Überwindung der Folgen der SED-Diktatur im Prozess der deutschen Einheit. (Overcoming the Consequences of the SED Dictatorship in the Process of German Unity)\" (1995–1998)."@en ;
+    dcterms:identifier "LCP1O1" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Enquete-Online | Die Enquete-Kommissionen zur Aufarbeitung der SED-Diktatur"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://enquete-online.de/recherche/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493179> .
 

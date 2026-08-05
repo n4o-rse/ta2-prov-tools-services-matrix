@@ -1,13 +1,22 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
 <https://w3id.org/n4o-metadata/prov-matrix/GUD81T> a dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
-        <https://w3id.org/objectcoreont/F-R7HUAW>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/IP5W9R>,
-        <http://www.w3id.org/objectcore/terminology/Z5V1LB> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Reciprocal Research Network (RRN)"@de ;
+    dcterms:description "Das RRN ist ein Online-Tool zur Erleichterung der gemeinschaftlichen Forschung über das kulturelle Erbe der Nordwestküste von Britisch-Kolumbien. Das RRN ermöglicht es Gemeinden, Kultureinrichtungen und Forschenden zusammenzuarbeiten."@de,
+        "The RRN is an online tool designed to facilitate collaborative research on the cultural heritage of the northwest coast of British Columbia. The RRN enables communities, cultural institutions, and researchers to work together."@en ;
+    dcterms:identifier "GUD81T" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Reciprocal Research Network (RRN)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q107894005> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.rrncommunity.org> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493176> .
 

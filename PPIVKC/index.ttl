@@ -1,14 +1,23 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
 <https://w3id.org/n4o-metadata/prov-matrix/PPIVKC> a dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-R7HUAW>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/A01ISV>,
-        <http://www.w3id.org/objectcore/terminology/D1ZG69>,
-        <http://www.w3id.org/objectcore/terminology/IP5W9R>,
-        <http://www.w3id.org/objectcore/terminology/IVETAX> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Deutscher Bibliotheksverbund - AG Provenienzforschung und Provenienzerschließung"@de ;
+    dcterms:description "Die dbv-Kommission Provenienzforschung und Provenienzerschließung ist im dbv Ansprechpartner für alle Fragen rund um die Herkunft von Bibliotheksbeständen. Sie strebt an, die zur Erforschung und Erschließung von Provenienzen notwendigen Kompetenzen in Bibliotheken zu schaffen und zu erhalten. Dabei bietet sie Hilfestellung an. Seit Mai 2017 fungiert die Kommission als Geschäftsstelle des Arbeitskreises Provenienzforschung und Restitution – Bibliotheken. Inhaltlich berät die Kommission zu während der NS-Zeit geraubten Beständen, zu kriegsbedingt verlagerten Kulturgütern (Beutegut) und Kulturgutverlusten während der sowjetischen Besatzung und in der DDR (z.B. durch die Bodenreform) sowie zu Fragen zum Kultur- und Sammlungsgut aus kolonialen Kontexten. Auf der Webseite gibt es Handreichungen, Tätigkeitsberichte und weiterführende Informationen."@de,
+        "The dbv-Kommission Provenienzforschung und Provenienzerschließung is the point of contact within the dbv (Deutscher Bibliotheksverband) for all matters relating to the provenance of library collections. It aims to establish and maintain the expertise required for provenance research and documentation within libraries, and offers support in this regard. Since May 2017, the Commission has acted as the executive office of the Working Group Provenienzforschung und Restitution – Bibliotheken. In terms of content, the Commission advises on holdings looted during the Nazi era, on cultural property relocated due to the war (looted property) and losses of cultural property during the Soviet occupation and in the GDR (e.g. through land reform), as well as on issues relating to cultural and collection assets from colonial contexts. The website contains guidelines, activity reports and further information."@en ;
+    dcterms:identifier "PPIVKC" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Deutscher Bibliotheksverbund - AG Provenienzforschung und Provenienzerschließung"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493107> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.bibliotheksverband.de/provenienzforschung-und-provenienzerschliessung> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181> .
 

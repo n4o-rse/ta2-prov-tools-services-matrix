@@ -1,18 +1,27 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/K5GAOS> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/K5GAOS> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
-        <https://w3id.org/objectcoreont/F-YBBA5L>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/A01ISV>,
-        <http://www.w3id.org/objectcore/terminology/A0VF7A>,
-        <http://www.w3id.org/objectcore/terminology/D1ZG69>,
-        <http://www.w3id.org/objectcore/terminology/IP5W9R>,
-        <http://www.w3id.org/objectcore/terminology/IVETAX>,
-        <http://www.w3id.org/objectcore/terminology/SZMZE4>,
-        <http://www.w3id.org/objectcore/terminology/Z5V1LB> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Stolen Works of Art Database, Interpol"@de ;
+    dcterms:description "Die 2009 entwickelte Stolen Art Database von Interpol veröffentlicht Beschreibungen und Abbildungen von gestohlenen Kulturgütern (laut Website: über 52.000 Objekte). Die Datenbank enthält nur Angaben zu Objekten, die von offiziellen Mitgliedsländern und Organisationen wie UNESCO oder ICOM als gestohlen gemeldet wurden und die vollständig identifizierbar sind (durch Erfüllen der Kriterien der ICOM Object ID). Eine integrierte Bildsuche ermöglicht den Abgleich durch den Upload von Bilddaten des gesuchten Objekts. Für die Nutzung ist die (kostenfreie) Anmeldung über ein Bewerbungsformular (Hinweise) erforderlich."@de,
+        "Interpol’s Stolen Art Database, developed in 2009, publishes descriptions and images of stolen cultural property (according to the website: over 52,000 objects). The database contains only information on objects that have been reported as stolen by official member countries and organizations such as UNESCO or ICOM and that are fully identifiable (by meeting the criteria of the ICOM Object ID). An integrated image search allows for comparison by uploading image data of the object being sought. To use the database, (free) registration via an application form (instructions) is required."@en ;
+    dcterms:identifier "K5GAOS" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Stolen Works of Art Database, Interpol"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.interpol.int/Crimes/Cultural-heritage-crime/Stolen-Works-of-Art-Database> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181>,
+        <http://www.wikidata.org/entity/Q7991> .
 

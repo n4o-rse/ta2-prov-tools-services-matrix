@@ -1,12 +1,23 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/K5ES6E> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/K5ES6E> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/A01ISV>,
-        <http://www.w3id.org/objectcore/terminology/IVETAX> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "TsDAVO Relating to Nazi-Era Cultural Property"@de ;
+    dcterms:description "Einer der größten Teile des Archivs vom Einsatzstab Reichsleiter Rosenberg (ERR) wird vom Zentralen Staatsarchiv der Obersten Macht- und Regierungsorgane der Ukraine (TsDAVO) aufbewahrt. Diese Aufzeichnungen enthalten Informationen über Kunst, Bücher und Archivmaterial, das aus Museen, Bibliotheken und Archiven auf dem Gebiet der ehemaligen Sowjetunion sowie aus (hauptsächlich jüdischen) Privatsammlungen im von den Nazis besetzten Nordfrankreich und Belgien beschlagnahmt wurde. Drei TsDAVO-Sammlungen von ERR- und verwandten Unterlagen wurden von Archival Information Systems digitalisiert und online präsentiert. Das Projekt wurde von der Conference on Jewish Material Claims Against Germany gesponsert."@de,
+        "One of the largest portions of the archives of the \"Einsatzstab Reichsleiter Rosenberg\" (ERR) is held by the Central State Archive of Supreme Organs of Power and Administration of Ukraine (TsDAVO). These records contain information regarding art, books, and archival materials confiscated from museums, libraries, and archives within the territory of the former Soviet Union, as well as from (primarily Jewish) private collections in Nazi-occupied Northern France and Belgium. Three TsDAVO collections of ERR and related documents were digitized and presented online by Archival Information Systems. The project was sponsored by the Conference on Jewish Material Claims Against Germany."@en ;
+    dcterms:identifier "K5ES6E" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "TsDAVO Relating to Nazi-Era Cultural Property"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.archives.gov/research/holocaust/international-resources/tsdavo.html> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493181> .
 

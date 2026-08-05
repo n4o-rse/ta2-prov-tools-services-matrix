@@ -1,13 +1,22 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
 <https://w3id.org/n4o-metadata/prov-matrix/QECYTU> a dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-E5JM9H>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/IP5W9R>,
-        <http://www.w3id.org/objectcore/terminology/SZMZE4>,
-        <http://www.w3id.org/objectcore/terminology/Z5V1LB> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Leitfaden zum Umgang mit Sammlungsgut aus kolonialen Kontexten (2021)"@de ;
+    dcterms:description "Der Leitfaden bietet eine praktische Arbeitshilfe für den Umgang mit Objekten aus kolonialen Kontexten und bei der Zusammenarbeit mit Herkunftsgesellschaften. Auf Basis des Leitfadens können Institutionen individuell passende Richtlinien für Ihre Arbeitt entwickeln. Sie erhalten grundlegende Informationen zum Thema „Kolonialismus und Museen“ aus unterschiedlichen Fachbereichen – dabei bindet der Leitfaden auch die Perspektiven internationaler Expert:innen aus verschiedenen Herkunftsgesellschaften ein. Zitiervorschlag: Deutscher Museumsbund e.V. (Hrsg.). (2021). Leitfaden zum Umgang mit Sammlungsgut aus kolonialen Kontexten (3. Aufl.). https://www.museumsbund.de/publikationen/leitfaden-zum-umgang-mit-sammlungsgut-aus-kolonialen-kontexten/"@de,
+        "This guide serves as a practical working tool for handling objects from colonial contexts and for collaborating with communities of origin. Based on this guide, institutions can develop guidelines tailored to their specific needs and working practices. It provides fundamental information on the subject of \"Colonialism and Museums\" drawn from various disciplines—incorporating, in particular, the perspectives of international experts from diverse communities of origin. Suggested Citation: Deutscher Museumsbund e.V. (Ed.). (2021). Leitfaden zum Umgang mit Sammlungsgut aus kolonialen Kontexten (3rd ed.). https://www.museumsbund.de/publikationen/leitfaden-zum-umgang-mit-sammlungsgut-aus-kolonialen-kontexten/"@en ;
+    dcterms:identifier "QECYTU" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Leitfaden zum Umgang mit Sammlungsgut aus kolonialen Kontexten (2021)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q17637604> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.museumsbund.de/publikationen/leitfaden-zum-umgang-mit-sammlungsgut-aus-kolonialen-kontexten/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493176> .
 

@@ -1,12 +1,22 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/WPCMWV> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/WPCMWV> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/IP5W9R>,
-        <http://www.w3id.org/objectcore/terminology/Z5V1LB> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Linden-Museum Stuttgart \"Sammlung digital\""@de ;
+    dcterms:description "Die „Sammlung digital“ vom Linden-Museum Stuttgart bietet einen offenen virtuellen Zugang zu seinen Museumsbeständen. Sie präsentiert detaillierte Informationen, Geschichten und Hintergründe zu Objekten und Kulturen aus aller Welt und macht Methoden und Ergebnisse der Provenienzforschung sichtbar."@de,
+        "The Linden-Museum Stuttgart’s “Digital Collection” provides open virtual access to its museum holdings. It presents detailed information, stories, and background on objects and cultures from around the world and highlights the methods and findings of provenance research."@en ;
+    dcterms:identifier "WPCMWV" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Linden-Museum Stuttgart \"Sammlung digital\""@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://sammlung-digital.lindenmuseum.de/de> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493176> .
 

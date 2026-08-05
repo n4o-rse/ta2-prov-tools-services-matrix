@@ -1,11 +1,20 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
 <https://w3id.org/n4o-metadata/prov-matrix/YRSWZT> a dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-E5JM9H>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/SZMZE4> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "IFAA recommendations for the ethical use of anatomical images (2023)"@de ;
+    dcterms:description "Die kontinuierliche Weiterentwicklung der digitaler Technologien und die inzwischen allgegenwärtige Nutzung des Internets sind Veranlassung dazu, \"Best-Practices\" für Bildaufnahmen und -verwendung im anatomischen Bereich zu veranlassen. Dieses Thema wurde erweitert, um Leitlinien bereitzustellen, die mit dem heutigen Bildungs- und Forschungsumfeld besser übereinstimmen. Der Begriff „Bilder“ bezieht sich insbesondere auf Fotos, Videos und Bilder von menschlichem Gewebe sowie auf Bilder, die mit Modalitäten wie Ultraschall, Computertomografie und Magnetresonanztomografie erzeugt werden. Zitiervorschlag: Cornwall, J., Hildebrandt, S., Champney, T. H., Billings, B., Schmitt, B., & Winkelmann, A. (2024). IFAA recommendations for the ethical use of anatomical images. Anatomical Sciences Education, 17(1), 7–10. https://doi.org/10.1002/ase.2349"@de,
+        "The continuous advancement of digital technologies and the now-ubiquitous use of the Internet have prompted the establishment of \"best practices\" for the capture and use of images within the field of anatomy. This topic has been expanded to provide guidelines that align more closely with the contemporary educational and research landscape. The term \"images\" refers specifically to photographs, videos, and images of human tissue, as well as images generated using modalities such as ultrasound, computed tomography, and magnetic resonance imaging. Suggested Citation: Cornwall, J., Hildebrandt, S., Champney, T. H., Billings, B., Schmitt, B., & Winkelmann, A. (2024). IFAA recommendations for the ethical use of anatomical images. Anatomical Sciences Education, 17(1), 7–10. https://doi.org/10.1002/ase.2349"@en ;
+    dcterms:identifier "YRSWZT" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "IFAA recommendations for the ethical use of anatomical images (2023)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q17637604> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://doi.org/10.1002/ase.2349> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662> .
 

@@ -1,17 +1,28 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/VP1M97> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/VP1M97> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-YBBA5L>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/A01ISV>,
-        <http://www.w3id.org/objectcore/terminology/A0VF7A>,
-        <http://www.w3id.org/objectcore/terminology/D1ZG69>,
-        <http://www.w3id.org/objectcore/terminology/IP5W9R>,
-        <http://www.w3id.org/objectcore/terminology/IVETAX>,
-        <http://www.w3id.org/objectcore/terminology/SZMZE4>,
-        <http://www.w3id.org/objectcore/terminology/Z5V1LB> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Dublin Core: DCMI Metadata Terms"@de ;
+    dcterms:description "Unter den DCMI Metadata Terms werden die von der Dublin Core™ Metadata Initiative gepflegten und zusammengestellten Terme zur Nachnutzung angeboten. Hierbei handelt es sich um die fünfzehn Begriffe des originären Dublin Core™ Metadata Element Set (auch als „Dublin Core“ bekannt) sowie mehrere Dutzend Eigenschaften, Klassen, Datentypen und Vokabular-Kodierungsschemata zur Erweiterung von „Dublin Core“. Diese Begriffe können in Kombination mit Metadatenbegriffen aus anderen, kompatiblen Vokabularen als Anwendungsprofilen verwendet werden. Die DCMI-Metadatenbegriffe werden in RDF-Vokabularen für die Verwendung als Linked Open Data ausgedrückt. Die Teme werden jedoch auch als XML, JSON, UML angeboten oder können in relationalen Datenbanken verwendet werden."@de,
+        "The DCMI Metadata Terms provide terms maintained and compiled by the Dublin Core™ Metadata Initiative for reuse. These include the fifteen elements of the original Dublin Core™ Metadata Element Set (also known as “Dublin Core”), as well as several dozen properties, classes, data types, and vocabulary encoding schemes designed to extend “Dublin Core.” These terms can be used in combination with metadata terms from other compatible vocabularies as application profiles. The DCMI metadata terms are expressed in RDF vocabularies for use as Linked Open Data. However, the terms are also available in XML, JSON, and UML formats and can be used in relational databases."@en ;
+    dcterms:identifier "VP1M97" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Dublin Core: DCMI Metadata Terms"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q1172480>,
+        <http://www.wikidata.org/entity/Q1725664> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.dublincore.org/specifications/dublin-core/dcmi-terms/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181>,
+        <http://www.wikidata.org/entity/Q7991> .
 

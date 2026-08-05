@@ -1,13 +1,21 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
 <https://w3id.org/n4o-metadata/prov-matrix/Q472ET> a dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
-        <https://w3id.org/objectcoreont/F-R7HUAW>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/A01ISV>,
-        <http://www.w3id.org/objectcore/terminology/IVETAX> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Documentation Centre for Property Transfers of the Cultural Assets of WW II Victims, p.b.o."@de ;
+    dcterms:description "Zu den Aufgaben des Documentation Centre for Property Transfers of Cultural Assets of WW II Victims, p.b.o. gehören die Erforschung historischer und wirtschaftlicher Fragen der „Arisierung“ jüdischen Eigentums (vor allem von Kunstwerken) sowie Recherchen in tschechischen und internationalen Archiven sowie in den Ankaufsunterlagen und Inventaren einzelner Museen und Galerien (ermöglicht durch die enge Zusammenarbeit des Zentrums mit dem tschechischen Kulturministerium)."@de,
+        "The responsibilities of the Documentation Centre for Property Transfers of Cultural Assets of WW II Victims, p.b.o., include researching historical and economic aspects of the “Aryanization” of Jewish property (particularly works of art), as well as conducting research in Czech and international archives and in the acquisition records and inventories of individual museums and galleries (facilitated by the Centre’s close cooperation with the Czech Ministry of Culture)."@en ;
+    dcterms:identifier "Q472ET" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Documentation Centre for Property Transfers of the Cultural Assets of WW II Victims, p.b.o."@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493107> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <http://www.lootedart.cz/en/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493181> .
 

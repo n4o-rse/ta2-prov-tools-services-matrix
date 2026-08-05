@@ -1,12 +1,20 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
 <https://w3id.org/n4o-metadata/prov-matrix/MXLMB9> a dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-E5JM9H>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/A01ISV>,
-        <http://www.w3id.org/objectcore/terminology/IVETAX> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "The AAM Guide to Provenance Research (2001)"@de ;
+    dcterms:description "Dieser Leitfaden ist ein Hilfsmittel für die Rückverfolgung der Eigentumsgeschichte von Kunstwerken. Er konzentriert sich auf Kulturgüter, die während des Zweiten Weltkriegs von den Nazis und anderen geraubt wurden, und ist in drei Teile gegliedert: Grundlegende Provenienzforschung und Prinzipien, Provenienzforschung aus der Zeit des Holocaust und Anhänge mit Bibliografien von Sammlungen, Händlerarchiven und „Red Flag“-Namen, die vom Office of Strategic Services zusammengestellt wurden. Enthält einen Index und Reproduktionen von Kunstwerken und relevanten Dokumenten. Zitiervorschlag: Yeide, N. H., Akinsha, Konstantin., & Walsh, A. L. (2003). The AAM Guide to Provenance Research (American Association of Museums., Hrsg.)."@de,
+        "This guide serves as a tool for tracing the ownership history of artworks. It focuses on cultural property looted by the Nazis and others during the Second World War and is divided into three parts: Basic Provenance Research and Principles; Holocaust-Era Provenance Research; and Appendices containing bibliographies of collections, dealer archives, and \"Red Flag\" names compiled by the Office of Strategic Services. Includes an index and reproductions of artworks and relevant documents. Suggested Citation: Yeide, N. H., Akinsha, Konstantin, & Walsh, A. L. (2003). The AAM Guide to Provenance Research (American Association of Museums, Ed.)."@en ;
+    dcterms:identifier "MXLMB9" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "The AAM Guide to Provenance Research (2001)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q17637604> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <http://primo.getty.edu/GRI:GETTY_ALMA21115659820001551> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175> .
 

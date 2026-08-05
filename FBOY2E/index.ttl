@@ -1,12 +1,22 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/FBOY2E> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/FBOY2E> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-YBBA5L>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/A01ISV>,
-        <http://www.w3id.org/objectcore/terminology/IVETAX> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Thesaurus WW2 (1940-1945, NL)"@de ;
+    dcterms:description "Der WW2 Thesaurus ist eine validierte, hierarchisch organisierte Schlagwortliste für die thematische Erschließung von (digitalen) Quellen aus dem Zeitraum 1940-1945. Der Thesaurus enthält Begriffe zu Ereignissen, Orten, Konzepten und Objekten des Zweiten Weltkriegs. Die Schlagwörter sind in eine Reihe von Hauptbereichen unterteilt, wie z. B. Verfolgung, Verwaltung, Alltagsleben, Recht usw. Außerdem enthält der Thesaurus zum Zweiten Weltkrieg eine umfassende Liste von Lagern und Ghettos in Europa und Niederländisch-Ostindien, einschließlich GPS-Koordinaten."@de,
+        "The WW2 Thesaurus is a validated, hierarchically organized list of keywords for the thematic cataloging of (digital) sources from the period 1940–1945. The thesaurus contains terms related to events, places, concepts, and objects from World War II. The keywords are divided into a number of main categories, such as persecution, administration, daily life, law, etc. In addition, the World War II thesaurus includes a comprehensive list of camps and ghettos in Europe and the Dutch East Indies, including GPS coordinates."@en ;
+    dcterms:identifier "FBOY2E" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Thesaurus WW2 (1940-1945, NL)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q1725664> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://data.niod.nl/WO2_Thesaurus.html> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493181> .
 

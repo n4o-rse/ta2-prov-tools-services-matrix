@@ -1,13 +1,24 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/SJTDH7> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/SJTDH7> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
-        <https://w3id.org/objectcoreont/F-R7HUAW>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/A01ISV>,
-        <http://www.w3id.org/objectcore/terminology/IVETAX> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Origins unknown | Herkunft unbekannt"@de ;
+    dcterms:description "In der Zeit von 1933 bis 1945 plünderte und beschlagnahmte das NS-Regime in vielen Ländern, darunter auch in den Niederlanden, eine noch nie dagewesene Anzahl von Kulturgütern. Die Objekte wurden auch verkauft oder abgegeben, manchmal unter Zwang. Nach dem Zweiten Weltkrieg wurden einige von ihnen zurückgegeben. Auf dieser Webseite sind Links zu weiteren Informationen darüber, wie in den Niederlanden mit diesem Kulturgut umgegangen wird. In einer Datenbank können Inforamtionen zu kulturelle nObjekten aus dem Zeitraum 1933 bis 19145 recherchiert werden. Zudem können Restitionsanfragen gestellt werden."@de,
+        "Between 1933 and 1945, the Nazi regime looted and confiscated an unprecedented number of cultural artifacts in many countries, including the Netherlands. The objects were also sold or transferred, sometimes under duress. After World War II, some of them were returned. This website contains links to further information about how these cultural assets are handled in the Netherlands. Restitution claims can also be filed here."@en ;
+    dcterms:identifier "SJTDH7" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Origins unknown | Herkunft unbekannt"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493107>,
+        <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.herkomstgezocht.nl/origins-unknown> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493181> .
 

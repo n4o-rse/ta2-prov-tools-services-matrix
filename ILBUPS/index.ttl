@@ -1,12 +1,22 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/ILBUPS> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/ILBUPS> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/IP5W9R>,
-        <http://www.w3id.org/objectcore/terminology/Z5V1LB> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "DITSL Witzenhausen Inventare Online"@de ;
+    dcterms:description "Einzusehen sind das Zugangsbuch der ehemaligen Deutschen Kolonialschule (ca. 1910) des Museums DITSL Witzenhausen, eine Inventarliste ab 1976 erstellt im Rahmen der Re-Inventarisierung der Sammlung durch Hanns Bagdahn und Walter Breipohl, eine Inventarliste mit Stand 1982 gegliedert nach Ausstellungsräumen und eine Inventarliste mit Stand 2020."@de,
+        "The following are available for viewing: the visitor log of the former German Colonial School (ca. 1910) at the DITSL Museum in Witzenhausen; an inventory list from 1976 compiled as part of the re-inventory of the collection by Hanns Bagdahn and Walter Breipohl; an inventory list from 1982 organized by exhibition room; and an inventory list from 2020."@en ;
+    dcterms:identifier "ILBUPS" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "DITSL Witzenhausen Inventare Online"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.ditsl.org/de/kultur-kunst/inventar-online> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493176> .
 

@@ -1,12 +1,22 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/FBGGIF> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/FBGGIF> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/A01ISV>,
-        <http://www.w3id.org/objectcore/terminology/IVETAX> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Provenienzdatenbank.Bund"@de ;
+    dcterms:description "Über die Provenienzdatenbank.Bund können die bisherigen Ergebnisse der systematischen Untersuchung der Gemälde, Grafiken, Skulpturen sowie kunstgewerblichen und archäologischen Objekte abgerufen werden, die vor dem Jahre 1945 entstanden sind und sich heute im Besitz der Bundesrepublik Deutschland befinden. Der überwiegende Teil dieser Werke stammt aus dem ehemaligen Central Collecting Point (CCP) München. Sie können nach den einzelnen Provenienzen suchen. Speziell besteht die Möglichkeit den Künstler und die Nummer des CCP München in das entsprechende Suchfeld einzugeben, sowie die Ergebnisse nach Objektart zu filtern. Die Provenienzen werden fortlaufend erforscht und neue Erkenntnisse zur Provenienz der Objekte werden sukzessive in die Provenienzdatenbank.Bund eingearbeitet."@de,
+        "The Provenienzdatenbank.Bund allows users to access the results of the systematic examination of paintings, graphic works, sculptures, as well as decorative arts and archaeological objects created before 1945 that are currently in the possession of the Federal Republic of Germany. The vast majority of these works originate from the former Munich Central Collecting Point (CCP). You can search for individual provenances. Specifically, it is possible to enter the artist and the Munich CCP number into the corresponding search field, as well as to filter results by object type. Provenances are continuously researched, and new findings regarding the provenance of these objects are successively incorporated into the Provenienzdatenbank.Bund."@en ;
+    dcterms:identifier "FBGGIF" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Provenienzdatenbank.Bund"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://kunstverwaltung.bund.de/SiteGlobals/Forms/Suche/Provenienzrecherche/Provenienzrecherche_Formular.html> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493181> .
 

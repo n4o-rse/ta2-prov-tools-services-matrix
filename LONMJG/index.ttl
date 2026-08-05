@@ -1,17 +1,26 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
 <https://w3id.org/n4o-metadata/prov-matrix/LONMJG> a dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-E5JM9H>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/A01ISV>,
-        <http://www.w3id.org/objectcore/terminology/A0VF7A>,
-        <http://www.w3id.org/objectcore/terminology/D1ZG69>,
-        <http://www.w3id.org/objectcore/terminology/IP5W9R>,
-        <http://www.w3id.org/objectcore/terminology/IVETAX>,
-        <http://www.w3id.org/objectcore/terminology/SZMZE4>,
-        <http://www.w3id.org/objectcore/terminology/Z5V1LB> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Handreichung: Digitale Grunderfassung. 10 Grundsätze (2022)"@de ;
+    dcterms:description "Das Ziel der Handreichung: Digitale Grunderfassung. 10 Grundsätze ist nicht die Frage, welche Informationen Teil der Grunderfassung sein sollten, sondern wie diese Informationen aufzubereiten sind. Zielgruppen sind vor allem Museen und deren Verantwortliche, unabhängig von Größe und der Art der Sammlungsgebiete. Zitiervorschlag: Bergmeyer, W., & Klimpel, P. (2022). Handreichung: Digitale Grunderfassung. 10 Grundsätze (Deutscher Museumsbund e. V., Hrsg.). https://www.museumsbund.de/wp-content/uploads/2022/12/handreichung-digitale-grunderfassung.pdf"@de,
+        "The objective of the guide Digitale Grunderfassung. 10 Grundsätze (Digital Initial Documentation: 10 Principles) is not to address the question of which information should be included in initial documentation, but rather how this information should be prepared. The primary target audience consists of museums and the individuals responsible for them, regardless of their size or the nature of their collection areas. Suggested citation: Bergmeyer, W., & Klimpel, P. (2022). Handreichung: Digitale Grunderfassung. 10 Grundsätze (Deutscher Museumsbund e. V., Ed.). https://www.museumsbund.de/wp-content/uploads/2022/12/handreichung-digitale-grunderfassung.pdf"@en ;
+    dcterms:identifier "LONMJG" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Handreichung: Digitale Grunderfassung. 10 Grundsätze (2022)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q17637604> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.museumsbund.de/wp-content/uploads/2022/12/handreichung-digitale-grunderfassung.pdf> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181>,
+        <http://www.wikidata.org/entity/Q7991> .
 

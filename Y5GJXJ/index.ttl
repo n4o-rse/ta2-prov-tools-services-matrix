@@ -1,0 +1,28 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/Y5GJXJ> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "GND-Explorer"@de ;
+    dcterms:description "Der GND Explorer bietet allen Anwender:innen einen komfortablen und gleichzeitig umfassenden Zugang zur GND sowie ihrem semantischen Netz. Enthalten sind alle GND-Entitäten sowie ihre Verknüpfungen untereinander, eine Erweiterung um Informationen aus Partneranwendungen ist vorgesehen."@de,
+        "The GND Explorer offers all users convenient yet comprehensive access to the GND and its semantic network. It includes all GND entities and the links between them, and there are plans to expand it to include information from partner applications."@en ;
+    dcterms:identifier "Y5GJXJ" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "GND-Explorer"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136>,
+        <http://www.wikidata.org/entity/Q1725664> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://explore.gnd.network> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181>,
+        <http://www.wikidata.org/entity/Q7991> .
+

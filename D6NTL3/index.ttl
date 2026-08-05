@@ -1,14 +1,24 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/D6NTL3> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/D6NTL3> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
-        <https://w3id.org/objectcoreont/F-YBBA5L>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/A01ISV>,
-        <http://www.w3id.org/objectcore/terminology/D1ZG69>,
-        <http://www.w3id.org/objectcore/terminology/IP5W9R> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Kalliope-Verbund"@de ;
+    dcterms:description "Kalliope ist eine Online-Erschließungsplattform (open-access) zur zentralen Bereitstellung von archivalischen Daten aus Bibliotheken, Museen, Archiven und ähnlichen Einrichtungen. Die Datenerfassung beinhaltet zudem sowohl Nachlässe und Autographen als auch Provenienzbestände etwa von Universitäten und Forschungsinstituten, Verlagen und Unternehmen, Kirchen und Verbänden. Die Nutzung gemeinsamer Normdaten (für Personen: GND, VIAF, ISNI) und standardisierter Schnittstellen gewährleistet umfassende, vernetzte Recherchemöglichkeiten. Die archivalischen Daten können sowohl direkt über das Portal des Kalliopeverbunds als auch über externe, hauseigene Datenbanken der besitzenden Einrichtungen eingespeist und nachgewiesen werden."@de,
+        "Kalliope is an open-access online cataloging platform designed to centrally provide archival data from libraries, museums, archives, and similar institutions. The data collection also includes both estates and autographs as well as holdings from universities and research institutes, publishers and companies, churches, and associations. The use of shared authority data (for persons: GND, VIAF, ISNI) and standardized interfaces ensures comprehensive, networked search capabilities. Archival data can be entered and cataloged both directly via the Kalliope Consortium portal and via external, in-house databases of the holding institutions."@en ;
+    dcterms:identifier "D6NTL3" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Kalliope-Verbund"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136>,
+        <http://www.wikidata.org/entity/Q1725664> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://kalliope-verbund.info/search> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179> .
 

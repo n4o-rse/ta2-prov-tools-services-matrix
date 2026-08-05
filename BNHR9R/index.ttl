@@ -1,11 +1,22 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/BNHR9R> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/BNHR9R> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/IP5W9R> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Benin-Bronzen in Deutschland (Kontaktstelle für Kulturgüter und menschliche Überreste aus kolonialen Kontexten in Deutschland)"@de ;
+    dcterms:description "Diese Themenseite der Datenbank der Kontaktstelle für Kulturgüter und menschliche Überreste aus kolonialen Kontexten in Deutschland bietet einen Überblick über die Benin-Bronzen, die sich in deutschen Museen befinden. Die Informationen und Bilder in dieser Datenbank werden regelmäßig aktualisiert."@de,
+        "This thematic page of the database maintained by the Contact Point for Cultural Property and Human Remains from Colonial Contexts in Germany provides an overview of the Benin Bronzes held in German museums. The information and images in this database are updated regularly."@en ;
+    dcterms:identifier "BNHR9R" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Benin-Bronzen in Deutschland (Kontaktstelle für Kulturgüter und menschliche Überreste aus kolonialen Kontexten in Deutschland)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.cp3c.org/benin-bronzes/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493176> .
 

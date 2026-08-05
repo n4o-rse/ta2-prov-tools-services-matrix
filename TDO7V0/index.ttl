@@ -1,13 +1,23 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/TDO7V0> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/TDO7V0> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
-        <https://w3id.org/objectcoreont/F-R7HUAW>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/IP5W9R>,
-        <http://www.w3id.org/objectcore/terminology/Z5V1LB> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Basler Afrika Bibliographien"@de ;
+    dcterms:description "Die Basler Afrika Bibliographien (BAB) ist ein Dokumentations- und Kompetenzzentrum für Namibia und das südliche Afrika mit Sitz in Basel, Schweiz. Die Einrichtung umfasst ein Archiv, eine Fachbibliothek und einen Verlag und bietet darüber hinaus wissenschaftliche, kulturelle und gesellschaftspolitische Veranstaltungen an. Ihre Bücher und Dokumente zu Namibia genießen internationales Ansehen und gelten unter Fachleuten als die umfassendste Dokumentation außerhalb Namibias. Zu den Beständen gehören eine Sammlung seltener Bücher mit Werken über Afrika, die bis ins 16. Jahrhundert zurückreichen, eine große Sammlung afrikanischer Plakate sowie umfangreiche historische Archive mit Bildern, Tonaufnahmen, Manuskripten und Ephemera. Ergänzt werden die Sammlungen durch wissenschaftliche Publikationen. Die Bestände des Archivs und der Bibliothek können online durchsucht und vor Ort eingesehen werden. Spezifische Forschungsanfragen werden von einem Team wissenschaftlicher Mitarbeiter fachkundig bearbeitet. Titel des Verlags können online bestellt werden."@de,
+        "Basler Afrika Bibliographien (BAB) is a centre of documentation and expertise on Namibia and southern Africa, located in Basel, Switzerland. The institution comprises an archive, a specialist library and a publishing house, in addition to offering scholarly, cultural and socio-political events. Its books and documents on Namibia are of international renown, and are known among experts as the most comprehensive documentation outside of Namibia. Among its holdings is a collection of rare books with volumes on Africa going back to the 16th century, a large collection of African posters and extensive historical archives of images, sound recordings, manuscripts and ephemera. Its collections are complemented by scholarly publication activities. The archive and library holdings may be searched online and consulted on site. Specific research requests are expertly addressed by a team of scholarly staff. Publishing house titles may be ordered online."@en ;
+    dcterms:identifier "TDO7V0" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Basler Afrika Bibliographien"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493107>,
+        <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.baslerafrika.ch/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493176> .
 

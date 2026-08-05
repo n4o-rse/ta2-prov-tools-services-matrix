@@ -1,11 +1,21 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/UNU1B6> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/UNU1B6> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/A01ISV> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "NS-Quellen. Materialien zum Nationalsozialismus Vermögensentzug, Rückstellung und Entschädigung in Österreich"@de ;
+    dcterms:description "Die Plattform „NS-Quellen.at“ widmet sich dem Thema Vermögensentzug in Österreich zwischen 1938 und 1945 sowie den Themen Rückstellung und Entschädigung nach 1945. Sie versteht sich als „Wegweiser“ und stellt Informationen über Aktenbestände, Grundbücher und Recherche-Hilfsmittel bereit sowie gibt einen Überblick über die gesetzlichen Grundlagen sowohl des NS-Vermögensentzugs wie auch der Rückstellung und Entschädigung durch die Republik Österreich nach 1945."@de,
+        "The “NS-Quellen.at” platform focuses on the topic of property confiscation in Austria between 1938 and 1945, as well as on restitution and compensation after 1945. It serves as a “guide” and provides information on archival holdings, land registers, and research tools, as well as an overview of the legal framework governing both Nazi asset confiscation and restitution and compensation by the Republic of Austria after 1945."@en ;
+    dcterms:identifier "UNU1B6" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "NS-Quellen. Materialien zum Nationalsozialismus Vermögensentzug, Rückstellung und Entschädigung in Österreich"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <http://www.ns-quellen.at/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175> .
 

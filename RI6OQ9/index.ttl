@@ -1,11 +1,21 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/RI6OQ9> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/RI6OQ9> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/D1ZG69> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Telefonbücher Ost-Berlin 1955-1991"@de ;
+    dcterms:description "Im Osten der Stadt erschienen Telefonbücher ab 1955 in einem zwei- bis dreijährigen Rhythmus. 1989 kam das letzte in der DDR publizierte Telefonbuch zu Ost-Berlin heraus. Das Telefonbuch änderte im Laufe seiner Geschichte seinen Titel."@de,
+        "In the eastern part of the city, telephone directories were published at two- to three-year intervals starting in 1955. In 1989, the final telephone directory for East Berlin published within the GDR was released. Over the course of its history, the telephone directory changed its title."@en ;
+    dcterms:identifier "RI6OQ9" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Telefonbücher Ost-Berlin 1955-1991"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://digital.zlb.de/viewer/cms/147/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493179> .
 

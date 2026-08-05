@@ -1,0 +1,21 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/XNNJJX> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Records Relating to Membership in the Nationalsozialistische Deutsche Arbeiterpartei (NSDAP)"@de ;
+    dcterms:description "Bei diesen Akten handelt es sich um Kopien biografischer Aufzeichnungen aus den Beständen des Berlin Document Center (BDC) zur Nationalsozialistischen Deutschen Arbeiterpartei (NSDAP); sie bilden die wichtigsten Quellen des BDC zu Mitgliedschaft und Aktivitäten der NSDAP. Die Aufzeichnungen dokumentieren größtenteils drei grundlegende Kategorien von Informationen, wie etwa die Mitgliedschaft in der NSDAP, die Mitgliedschaft in bestimmten Berufsverbänden, die von der NSDAP gefördert wurden oder mit ihr verbunden waren, sowie die Aktivitäten des nationalsozialistischen Justizsystems."@de,
+        "These files are copies of biographical records of the Berlin Document Center's (BDC) Nationalsozialistische Deutsche Arbeiterpartei (National Socialist German Labor Party (NSDAP)) materials and constitute the BDC's principal sources concerning membership and activities of the NSDAP. The records for the most part document three basic categories of information such as membership in the NSDAP; membership in specific professional organizations sponsored by or associated with the NSDAP; and activities of the Nazi judiciary system."@en ;
+    dcterms:identifier "XNNJJX" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Records Relating to Membership in the Nationalsozialistische Deutsche Arbeiterpartei (NSDAP)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://catalog.archives.gov/search-within/12044361> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175> .
+

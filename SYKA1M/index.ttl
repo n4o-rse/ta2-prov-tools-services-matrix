@@ -1,18 +1,26 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
 <https://w3id.org/n4o-metadata/prov-matrix/SYKA1M> a dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
-        <https://w3id.org/objectcoreont/F-R7HUAW>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/A01ISV>,
-        <http://www.w3id.org/objectcore/terminology/A0VF7A>,
-        <http://www.w3id.org/objectcore/terminology/D1ZG69>,
-        <http://www.w3id.org/objectcore/terminology/IP5W9R>,
-        <http://www.w3id.org/objectcore/terminology/IVETAX>,
-        <http://www.w3id.org/objectcore/terminology/SZMZE4>,
-        <http://www.w3id.org/objectcore/terminology/Z5V1LB> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Deutsches Zentrum Kulturgutverluste"@de ;
+    dcterms:description "Das Deutsche Zentrum Kulturgutverluste ist eine Stiftung des bürgerlichen Rechts mit Sitz in Magdeburg und wurde vom Bund, den Ländern und kommunalen Spitzenverbänden errichtet. Sie dient als zentraler Ansprechpartner für sämtliche Fragen zu Kulturgütern, die unrechtmäßig entzogen wurden. Die Förderung der Provenienzforschung in Deutschland sowie die Vernetzung, Unterstützung von Forschungsprojekten gehören zudem zu den Aufgaben des DZK (u.a. durch finanzielle Zuwendungen). Das DZK fokussiert sich auf die folgenden Kontexte: NS-Kontext, Verluste, Entziehungen oder Verlagerungen infolge des Zweiten Weltkriegs, DDR, SBZ und koloniale Kontexte."@de,
+        "The Deutsche Zentrum Kulturgutverluste (German Center for Lost Cultural Property, DZK) is a foundation under civil law based in Magdeburg and was established by the federal government, the states, and municipal umbrella organizations. It serves as the central point of contact for all questions regarding cultural property that has been unlawfully removed. Promoting provenance research in Germany, as well as networking and supporting research projects (including through financial grants), are also among the DZK’s responsibilities. The DZK focuses on the following contexts: the Nazi era, losses, confiscations, or relocations resulting from World War II, the GDR, the Soviet Occupation Zone, and colonial contexts."@en ;
+    dcterms:identifier "SYKA1M" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Deutsches Zentrum Kulturgutverluste"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493107> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://kulturgutverluste.de> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181>,
+        <http://www.wikidata.org/entity/Q7991> .
 

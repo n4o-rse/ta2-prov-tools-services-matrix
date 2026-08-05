@@ -1,17 +1,26 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
 <https://w3id.org/n4o-metadata/prov-matrix/N2XG9M> a dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-R7HUAW>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/A01ISV>,
-        <http://www.w3id.org/objectcore/terminology/A0VF7A>,
-        <http://www.w3id.org/objectcore/terminology/D1ZG69>,
-        <http://www.w3id.org/objectcore/terminology/IP5W9R>,
-        <http://www.w3id.org/objectcore/terminology/IVETAX>,
-        <http://www.w3id.org/objectcore/terminology/SZMZE4>,
-        <http://www.w3id.org/objectcore/terminology/Z5V1LB> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Koordinierungsstelle Provenienzforschung am Museumsverband Thüringen"@de ;
+    dcterms:description "Der Museumsverband Thüringen e. V. (MVT) unterstützt und berät seit 1990 die durch seine Mitglieder vertretenen Museen bei ihrer Arbeit gemäß ICOM-Standards. Die Koordinierungsstelle Provenienzforschung am MVT ist Ansprechpartnerin im Bereich Provenienzforschung. Sie ist verantwortlich für die Öffentlichkeitsarbeit und Sensibilisierung für das Thema, sie erarbeitet Projektideen und -skizzen und unterstützt bei der Fördermittelbeantragung sowie bei der Betreuung von Provenienzforschung. Zudem koordiniert sie thematische Weiterbildungen und Fachveranstaltungen und den Ausbau des „Netzwerks Provenienzforschung in Thüringen“."@de,
+        "Since 1990, the Museumsverband Thüringen e. V. (MVT) has been supporting and advising the museums represented by its members in their work in accordance with ICOM standards. The Koordinierungsstelle Provenienzforschung at the MVT acts as the point of contact for provenance research. It is responsible for public relations and raising awareness, develops project ideas and outlines, and provides support with grant applications and the supervision of provenance research. It also coordinates thematic training courses and specialist events, as well as the expansion of the ‘Netzwerk Provenienzforschung in Thüringen’."@en ;
+    dcterms:identifier "N2XG9M" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Koordinierungsstelle Provenienzforschung am Museumsverband Thüringen"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493107> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://museumsverband-thueringen.de/verband/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181>,
+        <http://www.wikidata.org/entity/Q7991> .
 

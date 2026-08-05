@@ -1,12 +1,22 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/M5VK4G> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/M5VK4G> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/A01ISV>,
-        <http://www.w3id.org/objectcore/terminology/IVETAX> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Central Collecting Point München (CCP)"@de ;
+    dcterms:description "Die Datenbank ist seit Juni 2009 online und wird vom Bundesamt für zentrale Dienste und offene Vermögensfragen (BADV) bzw. seit 2017 Bundesverwaltungsamt (BVA), Bundesarchiv (BArch) sowie Deutsches Historisches Museum (DHM) betrieben. Nach dem Ende des Zweiten Weltkriegs richteten die Alliierten verschiedene sogenannte Collecting Points in Deutschland ein, u.a. in München. Hier sollte das von den Nationalsozialisten beschlagnahmte Kulturgut gesammelt und inventarisiert werden (mit dem Ziel der Restitution). Im CCP München wurden die Objekte in sechs Karteikartenreihen erfasst Kontrollnummernkartei (= Arrival Cards), Restitutionskartei (nach Mü.-Nr.) (= Property Cards), Alte Ministerpräsidentenkartei, Treuhänderschaft des Bayerischen Ministerpräsidenten, JRSO und heutiger Restbestand CCP. Die Datenbank enthält die Informationen der sog. Restitutionskartei nach Münchener Nummer, die händisch in die Datenbank eingegeben wurden, sowie die gescannten Karteikarten der Hauptkartei des CCP München und wenn vorhanden eine Fotografie des Werkes."@de,
+        "The database has been online since June 2009 and is operated by the Federal Office for Central Services and Unresolved Property Issues (Bundesamt für zentrale Dienste und offene Vermögensfragen, BADV)—renamed the Federal Administrative Office (Bundesverwaltungsamt, BVA) in 2017—the Federal Archives (Bundesarchiv, BArch) and the German Historical Museum (Deutsches Historisches Museum, DHM). After the end of World War II, the Allies established various so-called Collecting Points in Germany, including one in Munich. The purpose of these points was to collect and inventory cultural property confiscated by the Nazis (with the aim of restitution). At the CCP Munich, the objects were recorded in six index card series: Control Number Index (= Arrival Cards), Restitution Index (by Munich No.) (= Property Cards), Old Minister-President Index, Custody of the Bavarian Minister-President, JRSO, and the current remaining holdings of the CCP. The database contains the information from the so-called Restitution File by Munich Number, which was manually entered into the database, as well as the scanned index cards from the main file of the CCP Munich and, where available, a photograph of the work."@en ;
+    dcterms:identifier "M5VK4G" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Central Collecting Point München (CCP)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.dhm.de/datenbank/ccp/dhm_ccp.php?seite=9> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493181> .
 

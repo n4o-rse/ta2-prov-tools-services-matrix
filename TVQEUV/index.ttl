@@ -1,17 +1,26 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
 <https://w3id.org/n4o-metadata/prov-matrix/TVQEUV> a dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-R7HUAW>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/A01ISV>,
-        <http://www.w3id.org/objectcore/terminology/A0VF7A>,
-        <http://www.w3id.org/objectcore/terminology/D1ZG69>,
-        <http://www.w3id.org/objectcore/terminology/IP5W9R>,
-        <http://www.w3id.org/objectcore/terminology/IVETAX>,
-        <http://www.w3id.org/objectcore/terminology/SZMZE4>,
-        <http://www.w3id.org/objectcore/terminology/Z5V1LB> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Provenienzforschung Hessen"@de ;
+    dcterms:description "Im Jahr 2015 wurde auf Initiative des Hessischen Ministeriums für Wissenschaft und Kunst eine zentrale Stelle für Provenienzforschung eingerichtet, um die bereits bestehenden Maßnahmen zur Suche nach NS-verfolgungsbedingt entzogenem Kulturgut in Hessen institutionell zu festigen. Die mit zwei wissenschaftlichen Mitarbeitenden besetzte Zentralstelle ist am Museum Wiesbaden angesiedelt und bietet mit dem Schwerpunkt NS-verfolgungsbedingt entzogenem Kulturgut die Grundlage für die hessischen Landesmuseen den „Washingtoner Prinzipien“ und der „Gemeinsamen Erklärung“ nachzukommen. Sie berät über die drei Landesmuseen auch weitere Museen in Hessen. Auf der Webseite werden Ergebnisse der Forschung sichtbar gemacht und vereinzelt durch Führungen oder Veranstaltungen präsentiert. Das Thema Provenienzforschung wurde ebenfalls im Journal des Hessischen Museumsverbandes e. V. integriert."@de,
+        "In 2015, at the initiative of the Ministerium für Wissenschaft und Kunst, a centre for provenance research was established to institutionally consolidate existing measures for locating cultural property confiscated as a result of Nazi persecution in Hesse. Staffed by two research associates, the Central Office for Provenance research is based at the Museum Wiesbaden and, with its focus on cultural property confiscated as a result of Nazi persecution, provides the foundation for Hesse’s state museums to comply with the “Washington Principles” and the “Gemeinsame Erklärung”. It also advises other museums in Hesse through the three state museums. Research findings are published on the website and occasionally presented through guided tours or events. The topic of provenance research has also been incorporated into the journal of the Hessischer Museumsverband e. V."@en ;
+    dcterms:identifier "TVQEUV" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Provenienzforschung Hessen"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493107> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://provenienzforschung.hessen.de/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181>,
+        <http://www.wikidata.org/entity/Q7991> .
 

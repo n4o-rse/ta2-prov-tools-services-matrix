@@ -1,0 +1,22 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/W4LSJK> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "NS-Raubkunst: Wie kann ich das recherchieren? Eine Einführung in drei Schritten"@de ;
+    dcterms:description "Dieses Dokument ist eine Linkliste zum Online-Vermittlungsprogramm „NS-Raubkunst: Wie kann ich das recherchieren? Eine Einführung in drei Schritten“, das am 6., 13. und 20. Februar 2025 durchgeführt wurde. Das Seminar war eine Veranstaltung des JDCRP in Kooperation mit dem Projektpartner Zentralinstitut für Kunstgeschichte München sowie der Technischen Universität Berlin."@de,
+        "This document is a list of links for the online educational program „NS-Raubkunst: Wie kann ich das recherchieren? Eine Einführung in drei Schritten“ which took place on February 6, 13, and 20, 2025. The seminar was organized by the JDCRP in cooperation with its project partner, the Zentralinstitut für Kunstgeschichte München and theTechnischen Universität Berlin."@en ;
+    dcterms:identifier "W4LSJK" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "NS-Raubkunst: Wie kann ich das recherchieren? Eine Einführung in drei Schritten"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q17637604> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://de.jdcrp.org/ns-raubkunst-online-seminar/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493181> .
+

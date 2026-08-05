@@ -1,12 +1,20 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
 <https://w3id.org/n4o-metadata/prov-matrix/HJ602T> a dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-E5JM9H>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/A01ISV> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Provenienzforschung im Generallandesarchiv Karlsruhe"@de ;
+    dcterms:description "Der Rechercheratgeber zum NS-Kunstraub wendet sich sowohl an Personen, die der Herkunft bzw. dem Verbleib eines Gegenstands nachgehen, als auch an interessierte Bürgerinnen und Bürger, die sich mit den Vorgängen im Südwesten und im Elsass auseinandersetzen wollen. Zur Herrschaftspraxis im Nationalsozialismus gehörten weitreichende Eingriffe in private Eigentumsverhältnisse zu Gunsten der öffentlichen Hand. Gegenstand der politisch motivierten Plünderungen war unter anderem Kulturgut, beispielsweise Werke der bildenden Kunst und des Kunsthandwerks, Bücher, Schriftgut, Sammlungen. Die Folgen des NS-Kunstraubs wirken bis in die Gegenwart. In öffentlichen Sammlungen und auf dem Kunstmarkt finden sich nach wie vor Gegenstände, die den Eigentümern nicht zurückerstattet wurden."@de,
+        "The Research Guide on Nazi Art Theft is intended both for individuals investigating the provenance or current location of an object and for interested members of the public who wish to learn more about the events that took place in southwestern Germany and Alsace. Extensive interference in private property rights for the benefit of the state was a hallmark of Nazi governance. Among the targets of politically motivated looting were cultural assets, such as works of fine art and crafts, books, documents, and collections. The consequences of Nazi art looting continue to be felt today. Objects that have not been returned to their owners can still be found in public collections and on the art market."@en ;
+    dcterms:identifier "HJ602T" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Provenienzforschung im Generallandesarchiv Karlsruhe"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q17637604> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.landesarchiv-bw.de/de/recherche/rechercheratgeber/61285> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175> .
 

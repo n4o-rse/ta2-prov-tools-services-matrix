@@ -1,11 +1,21 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/BBQB01> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/BBQB01> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/A01ISV> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Zentrale Datenbank der Namen der Holocaustopfer"@de ;
+    dcterms:description "Gemeinsam mit seinen Partnern hat Yad Vashem Namen und biographische Angaben von Millionen Opfern der systematischen anti-jüdischen Verfolgung zur Zeit des Holocaust (der Shoah) gesammelt und aufgezeichnet. Über 5 Millionen der 6 Millionen Juden, die von den Nazis und ihren Helfershelfern ermordet wurden, wird hier ein Denkmal gesetzt. Diese Datenbank enthält Informationen zu Opfern des Holocaust: zu denen, die ermordet wurden, zu vielen, deren Schicksal noch nicht geklärt ist, sowie zu einigen, die überlebt haben."@de,
+        "Together with its partners, Yad Vashem has collected and recorded the names and biographical details of millions of victims of the systematic anti-Jewish persecution during the Holocaust (the Shoah). A memorial is established here for over 5 million of the nearly 6 million Jews who were murdered by the Nazis and their collaborators. This database contains information regarding victims of the Holocaust: those who were murdered, many whose fate remains unknown, as well as some who survived."@en ;
+    dcterms:identifier "BBQB01" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Zentrale Datenbank der Namen der Holocaustopfer"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://collections.yadvashem.org/de/names> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175> .
 

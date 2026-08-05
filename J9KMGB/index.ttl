@@ -1,17 +1,26 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
 <https://w3id.org/n4o-metadata/prov-matrix/J9KMGB> a dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-YBBA5L>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/A01ISV>,
-        <http://www.w3id.org/objectcore/terminology/A0VF7A>,
-        <http://www.w3id.org/objectcore/terminology/D1ZG69>,
-        <http://www.w3id.org/objectcore/terminology/IP5W9R>,
-        <http://www.w3id.org/objectcore/terminology/IVETAX>,
-        <http://www.w3id.org/objectcore/terminology/SZMZE4>,
-        <http://www.w3id.org/objectcore/terminology/Z5V1LB> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Culture Knowledge Graph"@de ;
+    dcterms:description "Der Culture Knowledge Graph wurde im Konsortium NFDI4Culture entwickelt. Er soll eine Verbindung zwischen allen erzeugten Forschungsdaten aus den Fachgebieten von NFDI4Culture herstellen. Mithilfe des Graphen sollen die Auffindbarkeit, Zugänglichkeit, Interoperabilität und Wiederverwendbarkeit (siehe FAIR-Prinzipien) von Daten aus dem Kulturerbe verbessert werden."@de,
+        "The Culture Knowledge Graph was developed by the NFDI4Culture consortium. It is designed to establish connections between all research data generated in the disciplines covered by NFDI4Culture. The graph is intended to improve the discoverability, accessibility, interoperability, and reusability (see FAIR principles) of cultural heritage data."@en ;
+    dcterms:identifier "J9KMGB" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Culture Knowledge Graph"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q1172480> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://nfdi4culture.de/de/dienste/details/culture-knowledge-graph.html> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181>,
+        <http://www.wikidata.org/entity/Q7991> .
 

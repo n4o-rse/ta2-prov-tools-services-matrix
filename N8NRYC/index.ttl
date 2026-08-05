@@ -1,16 +1,27 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/N8NRYC> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/N8NRYC> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/A01ISV>,
-        <http://www.w3id.org/objectcore/terminology/D1ZG69>,
-        <http://www.w3id.org/objectcore/terminology/IP5W9R>,
-        <http://www.w3id.org/objectcore/terminology/IVETAX>,
-        <http://www.w3id.org/objectcore/terminology/SZMZE4>,
-        <http://www.w3id.org/objectcore/terminology/Z5V1LB> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Heidelberg Accession Index (HAI)"@de ;
+    dcterms:description "Der von der UB Heidelberg bereit gestellte Heidelberg Accession Index (HAI) bietet einen Zugang zu den Digitalisaten von Zugangsbüchern und Bestandsverzeichnissen deutscher Sammlungen und Museen. Ausgangspunkt für das neue noch im Aufbau befindliche Angebot – das einen möglichst breiten Nachweis digital verfügbarer Dokumentationen anstrebt – bilden die rund 1.000 Erwerbungsbücher der Staatlichen Museen zu Berlin (SMB) aus den Jahren 1650 bis 2010. Ergänzt werden die Berliner Erwerbungsbücher um Inventarbücher z.B. des LVR-LandesMuseum Bonn, der Staatlichen Kunstsammlungen Dresden, des Städtischen Museums Göttingen, der Staatsgalerie Stuttgart, der Bibliothek des Germanischen Nationalmuseums oder der Universität Heidelberg. Weitere Bestände sind in Vorbereitung."@de,
+        "The Heidelberg Accession Index (HAI), provided by the Heidelberg University Library, offers access to digitized accession records and inventory lists from German collections and museums. The starting point for this new service—which is still under development and aims to provide the broadest possible list of digitally available documentation—is the approximately 1,000 acquisition records of the Staatliche Museen zu Berlin (SMB) from the years 1650 to 2010. The Berlin accession registers are supplemented by inventory books from, for example, the LVR-LandesMuseum Bonn, the Staatliche Kunstsammlungen Dresden, the Städtische Museum Göttingen, the Staatsgalerie Stuttgart, der Library of the Germanische Nationalmuseum in Nürnberg or the Heidelberg University. Additional collections are in preparation."@en ;
+    dcterms:identifier "N8NRYC" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Heidelberg Accession Index (HAI)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://digi.ub.uni-heidelberg.de/hai/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181>,
+        <http://www.wikidata.org/entity/Q7991> .
 

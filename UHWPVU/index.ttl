@@ -1,11 +1,20 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
 <https://w3id.org/n4o-metadata/prov-matrix/UHWPVU> a dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-E5JM9H>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/SZMZE4> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Stuttgarter Empfehlungen zum Umgang mit Präparaten aus menschlichem Gewebe in Sammlungen, Museen und öffentlichen Räumen (2013)"@de ;
+    dcterms:description "Die vorhandenen Gesetze regeln im Allgemeinen nur höchst fragmentarisch den Umgang mit Präparaten aus menschlichem Gewebe in Sammlungen, Museen und öffentlichen Räumen und bieten insbesondere keinen zureichenden Anhalt zur Lösung der damit verbundenen rechtlichen und ethischen Probleme. Diese Empfehlungen geben Eckpunkte zum Umgang mit solchen Präparaten. Zitiervorschlag: Arbeitskreis „Menschliche Präparate in Sammlungen“. (2003). Stuttgarter Empfehlungen zum Umgang mit Präparaten aus menschlichem Gewebe in Sammlungen, Museen und öffentlichen Räumen. Deutsches Ärzteblatt, 100(28/29), A 1960-A 1965. https://www.aerzteblatt.de/pdf/100/28/a1960.pdf"@de,
+        "Existing laws generally regulate the handling of human tissue specimens in collections, museums, and public spaces in a highly fragmentary manner, and, in particular, offer no adequate basis for resolving the associated legal and ethical issues. These recommendations provide key guidelines for the handling of such specimens. Suggested citation: Working Group Arbeitskreis „Menschliche Präparate in Sammlungen“. (2003). Stuttgarter Empfehlungen zum Umgang mit Präparaten aus menschlichem Gewebe in Sammlungen, Museen und öffentlichen Räumen. Deutsches Ärzteblatt, 100(28/29), A 1960–A 1965. https://www.aerzteblatt.de/pdf/100/28/a1960.pdf"@en ;
+    dcterms:identifier "UHWPVU" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Stuttgarter Empfehlungen zum Umgang mit Präparaten aus menschlichem Gewebe in Sammlungen, Museen und öffentlichen Räumen (2013)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q17637604> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.aerzteblatt.de/pdf/100/28/a1960.pdf> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662> .
 

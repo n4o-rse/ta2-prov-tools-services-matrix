@@ -1,12 +1,23 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/IZMSKQ> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/IZMSKQ> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/A01ISV>,
-        <http://www.w3id.org/objectcore/terminology/IVETAX> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Frits Lugt. Les Marques de collections de dessins & d’estampes"@de ;
+    dcterms:description "Dies ist eine Datenbank der Provenienzmerkmale auf Objekten, die den Aufschluss auf einen oder mehrere Sammelnde, Besitzende oder Kunsthändelnde zulassen. Am häufigsten sind europäische Sammlungen und Sammelnde vertreten. Die Datenbank ist vor allem für die Provenienzrecherche und Sammlungsforschung im Bereich Grafik, Zeichnung und Druck oder für Bücher und Manuskripte geeignet. Der Gründer der Datenbank, Frits Lugt, war ein niederländischer Kunsthistoriker und Kunstsammler."@de,
+        "This is a database of provenance marks on objects that provide information about one or more collectors, owners or art dealers. European collections and collectors are the most frequently represented. The database is particularly suitable for provenance research and collection research in the fields of prints, drawings and prints, or for books and manuscripts. The founder of the database, Frits Lugt, was a Dutch art historian and art collector."@en ;
+    dcterms:identifier "IZMSKQ" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Frits Lugt. Les Marques de collections de dessins & d’estampes"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.marquesdecollections.fr/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493181> .
 

@@ -1,0 +1,23 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/A0490U> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Legacy Explorer"@de ;
+    dcterms:description "Die Plattform \"Legacy Explorer\" des Jewish Digital Cultural Recovery Project (JDCRP) vereint Archivmaterial zu Plünderungen während der Nazizeit. Sie wurde entwickelt, um Forscher:innen, Hinterbliebenen, Fachleuten aus dem Kunstmarkt und der breiten Öffentlichkeit die Recherche nach Objekten, Opfern und Geschichten zu erleichtern und zu beschleunigen. Die erste Version umfasst über 56.000 digitalisierte Datensätze aus mehreren Archiven, darunter bisher nicht gescannte Fotos und Materialien aus den Zentralen Sammelstellen Wiesbaden und Marburg, die erstmals auf Dokumentebene durchsuchbar sind. Die Plattform wird kontinuierlich um weitere Datensätze und Funktionen erweitert."@de,
+        "The “Legacy Explorer” platform of the Jewish Digital Cultural Recovery Project (JDCRP) brings together archival material on looting during the Nazi era. It was developed to make it easier and faster for researchers, survivors’ families, art market professionals, and the general public to search for objects, victims, and stories. The first version includes over 56,000 digitized records from multiple archives, including previously unscanned photos and materials from the Central Collection Points in Wiesbaden and Marburg, which are now searchable at the document level for the first time. The platform is continuously being expanded with additional records and features."@en ;
+    dcterms:identifier "A0490U" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Legacy Explorer"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://explorer.rjlegacy.org> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493181> .
+

@@ -1,12 +1,22 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/UILPLU> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/UILPLU> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/A01ISV>,
-        <http://www.w3id.org/objectcore/terminology/IVETAX> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Looted Cultural Assets"@de ;
+    dcterms:description "Die kooperative Provenienzdatenbank Looted Cultural Assets (LCA) wird von den Mitgliedern der in 2016 gegründeten Kooperation von Bibliotheken genutzt, Forschungsergebnisse zu bündeln. Dies kommt nicht nur Bibliotheken, sondern auch anderen Kultureinrichtungen zugute. Neben Büchern und Provenienzhinweisen zu Personen und Institutionen, die von NS-Verfolgung betroffen waren, erfasst die Datenbank auch Datensätze zu Personen und Körperschaften ohne Bezug zum NS-Kulturgutraub."@de,
+        "The collaborative provenance database Looted Cultural Assets (LCA) is used by members of the library consortium, founded in 2016, to consolidate research findings. This benefits not only libraries but also other cultural institutions. In addition to books and provenance information on individuals and institutions affected by Nazi persecution, the database also includes records on individuals and entities with no connection to the Nazi looting of cultural property."@en ;
+    dcterms:identifier "UILPLU" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Looted Cultural Assets"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.lootedculturalassets.de/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493181> .
 

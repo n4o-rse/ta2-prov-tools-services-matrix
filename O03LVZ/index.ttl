@@ -1,11 +1,21 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/O03LVZ> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/O03LVZ> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/IP5W9R> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Digitale Sammlung deutscher Kolonialismus, Staats- und Universitätsbibliothek Bremen"@de ;
+    dcterms:description "Zwischen April 2017 und März 2019 wurden in der Staats- und Universitätsbibliothek Bremen über 550 Titel zum deutschen Kolonialismus digitalisiert."@de,
+        "Over 550 works about German Colonialism have been digitized by the State and University Library Bremen between April 2017 and March 2019."@en ;
+    dcterms:identifier "O03LVZ" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Digitale Sammlung deutscher Kolonialismus, Staats- und Universitätsbibliothek Bremen"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://brema.suub.uni-bremen.de/dsdk> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493176> .
 

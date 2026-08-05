@@ -1,11 +1,21 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/V1NS2H> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/V1NS2H> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/A01ISV> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Datenbank Oberfinanzpräsident Berlin-Brandenburg, Brandenburgisches Landeshauptarchiv"@de ;
+    dcterms:description "Im Kontext der nationalsozialistischen Judenverfolgung spielte der Oberfinanzpräsident Berlin-Brandenburg eine besondere Rolle. Mit der Devisenstelle, der Dienststelle für die Einziehung verfallener Vermögenswerte beim Finanzamt Moabit West und der 1942 aus dieser hervorgegangenen „Vermögensverwertungsstelle“ standen der Finanzverwaltung drei Dienststellen zur Verfügung, die im Zusammenwirken mit Finanzämtern, Zollfahndungsstellen und der Geheimen Staatspolizei die systematische Vermögenserfassung und Ausplünderung deutscher Juden sowie anderer Verfolgter und Gegner des Nationalsozialismus durchführten. Das Brandenburgische Landeshauptarchiv verwaltet heute die Überlieferung der Devisenstelle sowie der „Vermögensverwertungsstelle“ und stellt rund 41.000 personenbezogenen Einzelfallakten der \"Vermögensverwertungsstelle\" (Rep. 36A (II)) digital zur Verfügung. Für die Akten der Devisenstelle (Rep. 36 A) liegen noch keine Digitalisate vor , jedoch können diese mittels der veröffentlichten Erschließungsangaben seit 2025 öffentlich recherchiert werden. Die personenbezogenen Akten aus dem Finanzamt Moabit-West und ein Großteil der Unterlagen zur Organisation und Dienstbetrieb der Vermögensverwertungsstelle befinden sich heute im Landesarchiv Berlin."@de,
+        "In the context of the National Socialist persecution of Jews, the chief financial president of Berlin-Brandenburg played a special role. With the foreign exchange office, the office for the confiscation of forfeited assets at the Moabit West tax office and the “Asset Realization Office” that emerged from this in 1942, the tax administration had three departments at its disposal, which, in cooperation with tax offices, customs investigation offices and the Secret State Police, carried out the systematic asset recording and plundering of German Jews as well as other persecuted people and opponents of National Socialism. The Brandenburg State Main Archives now manage the records of the foreign exchange office and the “Asset Realization Office” and make around 41,000 personal individual case files from the “Asset Realization Office” (Rep. 36A (II)) available digitally. There are still no digital copies of the files of the foreign exchange office (Rep. 36 A), but these can be publicly researched using the published indexing information since 2025. The personal files from the Moabit-West tax office and a large part of the documents relating to the organization and operations of the asset realization office are now in the Berlin State Archives."@en ;
+    dcterms:identifier "V1NS2H" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Datenbank Oberfinanzpräsident Berlin-Brandenburg, Brandenburgisches Landeshauptarchiv"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://blha-recherche.brandenburg.de/de/#/gallery-detail/1> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175> .
 

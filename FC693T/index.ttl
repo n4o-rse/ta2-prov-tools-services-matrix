@@ -1,11 +1,21 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/FC693T> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/FC693T> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/IP5W9R> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "African Studies Library"@de ;
+    dcterms:description "Das Projekt African Studies Library bietet eine spezialisierte Katalogsuche für über 3 Millionen Titel aus europäischen und afrikanischen Sammlungen an. Das Projekt wird von der Deutschen Forschungsgemeinschaft (DFG) gefördert und von der Bibliothek der Goethe-Universität in Frankfurt am Main getragen."@de,
+        "The African Studies Library project offers a specialised catalogue search covering over 3 million titles from European and African collections. The project is funded by the German Research Foundation (DFG) and run by the library of Goethe University in Frankfurt am Main."@en ;
+    dcterms:identifier "FC693T" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "African Studies Library"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://africanstudieslibrary.org/en/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493176> .
 

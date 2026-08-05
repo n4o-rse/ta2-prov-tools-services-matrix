@@ -1,0 +1,26 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/R58WY8> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "robotron/Daphne"@de ;
+    dcterms:description "robotron*Daphne ist eine Sammlungsdatenbank für die Erfassung und Verwaltung von Beständen. Das Sammlungsmanagement-System wurde entwickelt, um in Wissenschaft, Depot-Verwaltung, Recherche, Fotografie, Registrierung und Kuration umfassend zu unterstützen. Für die Provenienzforschung gibt es weitere Funktionalitäten, wie die Erzeugung von internen und externen Dossiers, Abbildung von beliebigen Recherchefällen, automatische Vernetzung von dezentral und gelegentlich erfassten Informationen für maximale Unterstützung bei der Provenienzrecherche."@de,
+        "robotron*Daphne is a collections database designed for the recording and management of collections. This collections management system has been developed to provide comprehensive support for day-to-day work in research, storage management, research, photography, registration and curation. For provenance research, there are additional functionalities, such as the creation of internal and external dossiers, the visualization of research cases, and the automatic linking of decentralised and occasionally recorded information to provide maximum support for provenance research."@en ;
+    dcterms:identifier "R58WY8" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "robotron/Daphne"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q122900864> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.robotron-daphne.de> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181>,
+        <http://www.wikidata.org/entity/Q7991> .
+

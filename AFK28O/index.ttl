@@ -1,11 +1,21 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/AFK28O> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/AFK28O> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/IVETAX> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Digitale Datenbank zur Veröffentlichung des Quellenkorpus aus dem trinationalen Forschungsprojekt \"Konfiskationen und Transfer von Kulturgut aus Ostdetuschland in die Sowjetunion, 1944-1948\""@de ;
+    dcterms:description "Die Datenbank ist eine Quellensammlung zur Konfiskation von Kulturgut durch die sowjetische Besatzungsmacht in Deutschland, die in einem trinationalen Forschungsprojekt von russischen, ukrainischen und deutschen Historikern erarbeitet wurde. Dazu haben die Forscher mehr als 1.200 zumeist unbekannte Dokumente aus Archiven der drei Länder ermittelt, beschrieben, mit Metadaten versehen und in einer digitalen Datenbank aufbereitet. Für die Dokumentensammlung zu den sowjetischen Konfiskationen und Verlagerungen von Kunst- und Kulturgütern wurden ausgewählte Bestände aus den folgenden Archiven ausgewertet: Deutsche Archive: SPSG Potsdam (Stiftung Preußische Schlösser und Gärten Berlin-Brandenburg), BLHA Potsdam (Brandenburgisches Landeshauptarchiv), BArch Berlin-Lichterfelde, Sächsisches HStA (Sächsisches Staatsarchiv, Hauptstaatsarchiv Dresden), Zentralarchiv der Staatlichen Museen zu Berlin. Russische Archive: Dienstarchiv des Kulturministers der Russischen Föderation GARF (Staatsarchiv der Russischen Föderation), RGALI (Russisches Staatliches Archiv für Literatur und Kunst), RGASPI (Russisches Staatliches Archiv für soziale und politische Geschichte), Ukrainische Archive: CDAHO (Zentrales Staatliches Archiv gesellschaftlicher Organisationen der Ukraine), CDAMLI (Zentrales Staatliches Archiv-Museum für Literatur und Kunst der Ukraine), CDAVO (Zentrales Staatliches Archiv der Höchsten Organe der Staatsgewalt und der Verwaltung der Ukraine). Die digitalisierten Quellen dokumentieren Beschlüsse, Weisungen, Schriftverkehr und die Praxis der Entnahme und des Transfers von Kulturgut und informieren über die daran beteiligten Akteure und Institutionen."@de,
+        "This database is a collection of primary sources concerning the confiscation of cultural property by the Soviet occupation forces in Germany, compiled as part of a trinational research project conducted by Russian, Ukrainian, and German historians. To this end, the researchers identified, described, and enriched with metadata more than 1,200—mostly previously unknown—documents drawn from archives in the three participating countries, subsequently organizing them within a digital database. For this collection of documents regarding Soviet confiscations and transfers of art and cultural assets, selected holdings from the following archives were analyzed: German Archives: SPSG Potsdam (Prussian Palaces and Gardens Foundation Berlin-Brandenburg), BLHA Potsdam (Brandenburg State Main Archive), BArch Berlin-Lichterfelde (Federal Archives), Sächsisches HStA (Saxon State Archive, Main State Archive Dresden), and the Central Archive of the State Museums of Berlin. Russian Archives: The Service Archive of the Ministry of Culture of the Russian Federation; GARF (State Archive of the Russian Federation); RGALI (Russian State Archive of Literature and Art); and RGASPI (Russian State Archive of Social and Political History). Ukrainian Archives: CDAHO (Central State Archive of Public Organizations of Ukraine); CDAMLI (Central State Archive-Museum of Literature and Art of Ukraine); and CDAVO (Central State Archive of Supreme Bodies of State Power and Administration of Ukraine). These digitized sources document resolutions, directives, correspondence, and the actual practices involved in the removal and transfer of cultural property, while also providing information on the actors and institutions involved in these processes."@en ;
+    dcterms:identifier "AFK28O" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Digitale Datenbank zur Veröffentlichung des Quellenkorpus aus dem trinationalen Forschungsprojekt \"Konfiskationen und Transfer von Kulturgut aus Ostdetuschland in die Sowjetunion, 1944-1948\""@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://kunstraub-und-beutekunst.de> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493181> .
 

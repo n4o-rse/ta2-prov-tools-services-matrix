@@ -1,16 +1,24 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
 <https://w3id.org/n4o-metadata/prov-matrix/ATIXOG> a dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-R7HUAW>,
-        <https://w3id.org/objectcoreont/F-YBBA5L>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/A01ISV>,
-        <http://www.w3id.org/objectcore/terminology/D1ZG69>,
-        <http://www.w3id.org/objectcore/terminology/IP5W9R>,
-        <http://www.w3id.org/objectcore/terminology/IVETAX>,
-        <http://www.w3id.org/objectcore/terminology/Z5V1LB> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Normdatenservice Kunst"@de ;
+    dcterms:description "Dieser Service von arthistoricum.net richtet sich an Forschende und Wissenschaftler:innen sowie Gedächtnisinstitutionen aus den Bereichen Kunstgeschichte, Design und Fotografie, die im Rahmen von Erschließungs- und Forschungsvorhaben benötigte, jedoch fehlende Normdatensätze in der Gemeinsamen Normdatei (GND) identifizieren, selbst aber keinen Zugang zu den GND-Redaktionen haben."@de,
+        "This service by arthistoricum.net is intended for researchers and scholars, as well as memory institutions in the fields of art history, design, and photography, who identify standard records needed for cataloging and research projects but missing from the Gemeinsame Normdatei (GND), yet do not have direct access to the GND editorial teams."@en ;
+    dcterms:identifier "ATIXOG" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Normdatenservice Kunst"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493107> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.arthistoricum.net/service/normdatenservice-kunst> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181> .
 

@@ -1,17 +1,28 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/L5A6H9> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/L5A6H9> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/A01ISV>,
-        <http://www.w3id.org/objectcore/terminology/A0VF7A>,
-        <http://www.w3id.org/objectcore/terminology/D1ZG69>,
-        <http://www.w3id.org/objectcore/terminology/IP5W9R>,
-        <http://www.w3id.org/objectcore/terminology/IVETAX>,
-        <http://www.w3id.org/objectcore/terminology/SZMZE4>,
-        <http://www.w3id.org/objectcore/terminology/Z5V1LB> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "museum-digital"@de ;
+    dcterms:description "museum-digital ist eine Plattform auf der Museen Informationen zu ihren Objekten veröffentlichen. Sie umfasst Objekte verschiedenster Art, die durch vielfache Verweise miteinander verknüpft werden, um Zusammenhänge zu veranschaulichen und das Auffinden zu erleichtern. Durch die Verwendung von Vokabularen werden zusätzliche Kontextinformationen zu Personen, Orten etc. eingebunden. museum-digital:musdb bietet eine Reihe von Funktionen, mit denen sich verschiedene Aspekte der Provenienzforschung abbilden lassen. Wichtig zu beachten ist dabei, welche Informationen konkret zu veröffentlichen sind und welche intern bleiben sollten. Um Provenienzen z.B. als strukturierte Ereignisse zu erfassen, können Ereignisse verwendet werden. Sollen Provenienzvermerke zu einzelnen Objekten in Sätzen statt als strukturierte Daten erfasst und gegebenenfalls veröffentlicht werden, bieten sich dafür die Felder \"Ausführliche Beschreibung\" und \"Objektgeschichte\" auf den Reitern \"Zusatz\" bzw. \"Verwaltung\" an."@de,
+        "museum-digital is a platform on which museums publish information about their objects. It encompasses a wide variety of objects, which are linked together through multiple references to illustrate connections and make them easier to find.Through the use of vocabularies, additional contextual information on people, places, etc. is integrated. museum-digital:musdb offers a range of functionalities that can be used to map various aspects of provenance research. It is important to consider which specific information should be published and which should remain internal. To record provenance, for example, as structured events, events can be used. If provenance information for individual objects are to be recorded in sentences rather than as structured data and published where appropriate, the fields ‘Ausführliche Beschreibung’ and ‘Objektgeschichte’ on the ‘Zusatz’ and ‘Verwaltung’ tabs are suitable for this purpose."@en ;
+    dcterms:identifier "L5A6H9" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "museum-digital"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q122900864>,
+        <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.museum-digital.de/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181>,
+        <http://www.wikidata.org/entity/Q7991> .
 

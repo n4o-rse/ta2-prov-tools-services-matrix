@@ -1,13 +1,22 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/V0U46A> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/V0U46A> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
-        <https://w3id.org/objectcoreont/F-R7HUAW>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/IP5W9R>,
-        <http://www.w3id.org/objectcore/terminology/Z5V1LB> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Ethnologische Sammlung der Universität Göttingen"@de ;
+    dcterms:description "Die Ethnologische Sammlung der Universität Göttingen ist eine der bedeutendsten Lehr- und Forschungssammlungen im deutschsprachigen Raum. Ihre Anfänge reichen bis in die Zeit der Aufklärung zurück. In Forschungsprojekten werden die hier bewahrten Gegenstände unter vielfältigen Fragestellungen erschlossen. Unter anderem sind digitalisierte Bestandskataloge einsehbar."@de,
+        "The Ethnological Collection at the University of Göttingen is one of the most significant teaching and research collections in the German-speaking world. Its origins date back to the Enlightenment. In research projects, the objects preserved here are studied in relation to a wide range of topics. Among other resources, digitized inventory catalogs are available for viewing."@en ;
+    dcterms:identifier "V0U46A" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Ethnologische Sammlung der Universität Göttingen"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.uni-goettingen.de/de/stellungnahmen+%25E2%2580%2593+transparenz/617641.html> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493176> .
 

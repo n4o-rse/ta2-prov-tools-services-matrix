@@ -1,0 +1,22 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/PV5JPY> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Kölner Provenienzportal"@de ;
+    dcterms:description "2016 hat die Universitäts- und Stadtbibliothek Köln (USB) ein strukturiertes Verfahren entwickelt, um ermittelte Provenienz-Informationen dem USB-Katalog hinzuzufügen. Inbegriffen ist die Ermittlung der Vorbesitzer und die Erfassung in der Gemeinsame Normdatei (GND). Mit der zusätzlichen Digitalisierung der Provenienzeinträge werden schließlich bibliographische Metadaten und Bilder zusammengefügt. Durch die Einbindung der GND in Verzeichnisse (VIAF, Europeana) ist eine supranationale Nachnutzung der Daten gewährleistet. Die so erfassten Provenienz-Informationen werden zusätzlich in einem JSON-Format als Open Data für eine Nachnutzung bereit gestellt. Das Kölner Provenienzportal öffnet damit einen Informationsraum zur Herkunftsgeschichte der USB-Bestände, die die Bibliothek „aus zweiter Hand“ erhalten hat."@de,
+        "In 2016, the University and City Library of Cologne (USB) developed a structured process for adding identified provenance information to the USB catalog. This includes identifying previous owners and recording them in the Gemeinsame Normdatei (GND). With the additional digitization of the provenance records, bibliographic metadata and images are ultimately combined. The integration of the GND into directories (VIAF, Europeana) ensures supranational reuse of the data. The provenance information recorded in this way is also made available in JSON format as open data for reuse. The Cologne Provenance Portal thus opens up a space for information on the provenance history of the USB holdings that the library has acquired “secondhand.”"@en ;
+    dcterms:identifier "PV5JPY" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Kölner Provenienzportal"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://provenienzen.ub.uni-koeln.de/portal/home.html?l=de> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493181> .
+

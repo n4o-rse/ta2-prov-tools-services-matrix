@@ -1,0 +1,20 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/V0UTIW> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "International Standard Name Identifier (ISNI)"@de ;
+    dcterms:description "ISNI ist die ISO-zertifizierte globale Standardnummer zur Identifizierung von Menschen, die an kreativen Werken mitwirken und an deren Verbreitung beteiligt sind, darunter Forschende, Erfinder:innen, Autor:innen, Künstler:innen, bildende Künstler:innen, darstellende Künstler:innen, Produzent:innen, Verleger:innen, Aggregator:innen und andere."@de,
+        "ISNI is the ISO certified global standard number for identifying the millions of contributors to creative works and those active in their distribution, including researchers, inventors, writers, artists, visual creators, performers, producers, publishers, aggregators, and more."@en ;
+    dcterms:identifier "V0UTIW" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "International Standard Name Identifier (ISNI)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q1725664> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://isni.org> .
+

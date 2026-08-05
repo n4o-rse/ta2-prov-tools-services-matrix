@@ -1,0 +1,21 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/RF4E5E> a dcat:Dataset,
+        dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "ESTA Datenbank"@de ;
+    dcterms:description "Die ESTA-Datenbank ist eine gemeinschaftliche Initiative, an der Wissenschaftler:innen aus aller Welt beteiligt sind, um Informationen über Sklavenhandelsreisen und versklavte Menschen im Indischen Ozean, im indonesischen Archipel und in den ostasiatischen Meeren zu sammeln. Das ESTA-Team erstellt, sammelt, kuratiert und teilt Daten, um die verschiedenen Erscheinungsformen des Sklavenhandels und anderer Formen der Versklavung und Zwangsarbeit zu verstehen. Die Datenbank ebnet den Weg für genauere Rekonstruktionen des Ausmaßes, der Struktur und der Muster des Sklavenhandels. Unter den Institutionspartner:innen sind das Institute of Social History, Linnaeus University, das Bonner Center for Dependency and Slavery Studies, das Centre national de la recherche scientifique, Slave Voyages, und Globalise."@de,
+        "The ESTA database is a collaborative initiative involving researchers from around the world who are working to collect information on slave trade routes and enslaved people in the Indian Ocean, the Indonesian Archipelago, and the East Asian seas. The ESTA team creates, collects, curates, and shares data to understand the various manifestations of the slave trade and other forms of enslavement and forced labor. The database paves the way for more accurate reconstructions of the scale, structure, and patterns of the slave trade. Institutional partners include the Institute of Social History at Linnaeus University, the Bonn Center for Dependency and Slavery Studies, the Centre national de la recherche scientifique, Slave Voyages, and Globalise."@en ;
+    dcterms:identifier "RF4E5E" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "ESTA Datenbank"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://exploringslavetradeinasia.com/index.php> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493176> .
+

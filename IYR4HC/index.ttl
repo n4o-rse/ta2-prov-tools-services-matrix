@@ -1,11 +1,21 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/IYR4HC> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/IYR4HC> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/IP5W9R> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "CrossAsia (xasia)"@de ;
+    dcterms:description "Cross Asia ist der zentrale Online-Dienst des Fachinformationsdienst Asien und bietet Zugang zu Fachinformationen aus dem gesamten Fächerspektrum der Geistes- und Sozialwissenschaften aus und über Asien. Die Plattform fasst ein breites Spektrum an elektronischen Ressourcen (in lateinischer und asiatischer Schrift) und Datenbanken zusammen."@de,
+        "Cross Asia is the flagship online service of the Asian Studies Information Service and provides access to specialized information across the entire spectrum of the humanities and social sciences from and about Asia. The platform brings together a wide range of electronic resources (in Latin and Asian scripts) and databases."@en ;
+    dcterms:identifier "IYR4HC" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "CrossAsia (xasia)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://crossasia.org> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493176> .
 

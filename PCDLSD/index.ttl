@@ -1,11 +1,22 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/PCDLSD> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/PCDLSD> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/A01ISV> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Weinmüller"@de ;
+    dcterms:description "Bei dieser Webseite handelt es sich um die Online-Publikation der 2013 wiederentdeckten, handschriftlich annotierten Auktionskataloge der Kunstversteigerungshäuser Adolf Weinmüller in München und Wien. Die Kataloge betreffen 51 Versteigerungen der Jahre 1936 bis 1944 mit ca. 34.500 Objekten. Das digitalisierte Datenmaterial war bis 2022 im Modul Kunst- und Kulturgutauktionen 1933-1945 des Deutschen Zentrums Kulturgutverluste zugänglich. Da es bislang nicht in proveana integriert ist, haben das Kunstauktionshaus Neumeister und das Zentralinstitut für Kunstgeschichte die Daten separat online publiziert."@de,
+        "This website is the online publication of the hand-annotated auction catalogues of the Adolf Weinmüller art auction houses in Munich and Vienna, which were rediscovered in 2013. The catalogs cover 51 auctions held between 1936 and 1944, featuring approximately 34,500 items. The digitized data was accessible until 2022 in the “Art and Cultural Property Auctions 1933–1945” module of the German Center for Lost Cultural Property (Deutsches Zentrum Kulturgutverluste). Since it has not yet been integrated into proveana, the Neumeister Art Auction House and the Central Institute for Art History (Zentralinstitut für Kunstgeschichte) have published the data separately online."@en ;
+    dcterms:identifier "PCDLSD" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Weinmüller"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <http://weinmueller.zikg.eu/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175> .
 

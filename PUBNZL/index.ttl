@@ -1,11 +1,21 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/PUBNZL> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/PUBNZL> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/D1ZG69> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Archivgut der SED und des FDGB - Beständelisten"@de ;
+    dcterms:description "Die Webseite informiert über den Verbleib der Bezirksparteiarchive und des Zentralen Parteiarchivs der SED, der Bezirksgewerkschaftsarchive und des Archivs des Bundesvorstandes des FDGB sowie der Überlieferung der Partei- und Gewerkschaftsorganisationen der zentralen staatlichen Stellen der DDR."@de,
+        "The website provides information regarding the whereabouts of the district party archives and the Central Party Archive of the SED, the district trade union archives and the Archive of the Federal Executive Committee of the FDGB, as well as the records of the party and trade union organizations of the central state bodies of the GDR."@en ;
+    dcterms:identifier "PUBNZL" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Archivgut der SED und des FDGB - Beständelisten"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.bundesarchiv.de/sed-fdgb-netzwerk/bestaendelisten.html> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493179> .
 

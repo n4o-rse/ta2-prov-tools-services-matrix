@@ -1,0 +1,26 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/DAGKBV> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Gemeinsame Normdatei (GND)"@de ;
+    dcterms:description "Die GND (Gemeinsame Normdatei) ist die größte Normdatensammlung für Kultur- und Forschungsdaten im deutschsprachigen Raum. Ursprünglich ein Arbeitswerkzeug in Bibliotheken wächst im Zuge der digitalen Transformation mit ihrer Öffnung ihre Bedeutung als ein zentrales Angebot von Knotenpunkten im Netz."@de,
+        "The GND (Gemeinsame Normdatei) is the largest standardised data collection for cultural and research data in the German-speaking world. Originally a tool for use in libraries, its importance as a key hub on the Internet has grown as it has opened up in the wake of the digital transformation."@en ;
+    dcterms:identifier "DAGKBV" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Gemeinsame Normdatei (GND)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493107> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.dnb.de/DE/Professionell/Standardisierung/GND/gnd_node.html> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181>,
+        <http://www.wikidata.org/entity/Q7991> .
+

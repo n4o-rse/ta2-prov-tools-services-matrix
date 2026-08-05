@@ -1,0 +1,21 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/UNX6WM> a dcat:Resource,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Umgang mit kolonialen Objekten der Naturkunde. Empfehlungen, Forschung, Reflexionen"@de ;
+    dcterms:description "Das Buch \"Umgang mit kolonialen Objekten der Naturkunde. Empfehlungen, Forschung, Reflexionen\" geht am Beispiel des Museums für naturkunde Berlin der Frage nach, wwelche Verantwortung Naturkundemuseen angesichts der kolonialen Geschichte ihrer Sammlungen tragen. Es folgt damit der politischen Aufforderung an Museen, ihre institutionelle Vergangenheit kritisch zu beleuchten und eine klare Haltung zur Kolonialgeschichte zu entwickeln. Der Band schlägt dafür einen Dreischritt vor aus kollektiv erarbeiteten Empfehlungen, aktuellen Forschungsergebnissen und Reflexionen internationaler Museumsfachleute. Kaiser, K., Heumann, I., & Wolff, E. (Hrsg.). (2026). Umgang mit kolonialen Objekten der Naturkunde: Empfehlungen, Forschung, Reflexionen. Sandstein Kultur."@de,
+        "The book \"Umgang mit kolonialen Objekten der Naturkunde. Empfehlungen, Forschung, Reflexionen\" uses the Museum für Naturkunde Berlin as a case study to explore the question of what responsibility natural history museums bear in light of the colonial history of their collections. It thus responds to the political call for museums to critically examine their institutional past and develop a clear stance on colonial history. To this end, the volume proposes a three-step approach comprising collectively developed recommendations, current research findings and reflections by international museum experts. Kaiser, K., Heumann, I., & Wolff, E. (Hrsg.). (2026). Umgang mit kolonialen Objekten der Naturkunde: Empfehlungen, Forschung, Reflexionen. Sandstein Kultur."@en ;
+    dcterms:identifier "UNX6WM" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Umgang mit kolonialen Objekten der Naturkunde. Empfehlungen, Forschung, Reflexionen"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q17637604> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.sandstein-kultur.de/shop/umgang-mit-kolonialen-objekten-der-naturkunde> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q7991> .
+

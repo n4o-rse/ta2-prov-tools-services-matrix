@@ -1,13 +1,21 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
 <https://w3id.org/n4o-metadata/prov-matrix/KRZZHH> a dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
-        <https://w3id.org/objectcoreont/F-R7HUAW>,
-        <https://w3id.org/objectcoreont/F-YBBA5L>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/IP5W9R> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "MENALIB – Webportal des Fachinformationsdienstes Nahost-, Nordafrika- und Islamstudien"@de ;
+    dcterms:description "Der Fachinformationsdienst Nahost-, Nordafrika- und Islamstudien hat die zentrale Mission, die Forschung in Deutschland im Bereich der Nahostwissenschaften umfassend zu unterstützen. Dafür erwirbt der FID schwer zugängliche Veröffentlichungen aus den Ländern und überwiegend in den Sprachen der MENA-Region und stellt dieses hochspezialisierte Quellenmaterial dauerhaft zur Verfügung. Die Sichtbarmachung neuer Medien in der erforderlichen philologischen Qualität (Originalschrift und Umschrift) ist ebenso eine der Kernaufgaben. Dies umfasst die Anreicherung mit qualitativ hochwertigen Metadaten aus Formal- und Sacherschließung, was regelmäßig das Anlegen von philologisch spezialisierten Normdatensätzen miteinschließt. Der FID versteht sich zudem als Ansprechpartner für eine Reihe kleinerer, philologisch, religions- sowie regionalwissenschaftlich ausgerichteter Disziplinen."@de,
+        "The Specialized Information Service for Middle Eastern, North African, and Islamic Studies has the primary mission of comprehensively supporting research in Germany in the field of Middle Eastern studies. To this end, the FID acquires hard-to-find publications from countries in the MENA region, primarily in the languages of that region, and makes this highly specialized source material permanently available. Making new media available in the required philological quality (original script and transcription) is also one of its core tasks. This includes enriching the data with high-quality metadata from formal and subject indexing, which regularly involves the creation of philologically specialized standard data sets. The FID also serves as a point of contact for a range of smaller disciplines focused on philology, religious studies, and regional studies."@en ;
+    dcterms:identifier "KRZZHH" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "MENALIB – Webportal des Fachinformationsdienstes Nahost-, Nordafrika- und Islamstudien"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493107> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.menalib.de/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493176> .
 

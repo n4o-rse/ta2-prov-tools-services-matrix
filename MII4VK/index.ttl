@@ -1,11 +1,22 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/MII4VK> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/MII4VK> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/A01ISV> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Quellen zum Deutschen Reich im Nationalsozialismus"@de ;
+    dcterms:description "Das Bundesarchiv verwahrt neben dem staatlichen Archivgut von zentralen zivilen und militärischen Stellen des sogenannten Dritten Reichs Unterlagen der NSDAP, ihrer Gliederungen und angeschlossenen Verbände. Dazu zählt vor allem die Zentrale Mitglieder­kartei der NSDAP mit rund 12,7 Mio. Karteikarten, aber auch die Partei­korrespondenz (ca. 1,3 Mio. Akten), Personal­unterlagen von Angehörigen der Sturm­abteilung (SA) und Schutz­staffel (SS), Personen­akten des Rasse- und Siedlungs­hauptamtes-SS sowie Personen­akten der Reichs­kultur­kammer."@de,
+        "In addition to the official records of central civilian and military agencies of the so-called Third Reich, the Federal Archives hold documents from the NSDAP, its subdivisions, and affiliated organizations. These include, above all, the NSDAP’s Central Membership Card Index, comprising approximately 12.7 million index cards, as well as party correspondence (approx. 1.3 million files), personnel files of members of the Sturmabteilung (SA) and Schutzstaffel (SS), personnel files of the SS Race and Settlement Main Office, and personnel files of the Reich Chamber of Culture."@en ;
+    dcterms:identifier "MII4VK" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Quellen zum Deutschen Reich im Nationalsozialismus"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.bundesarchiv.de/im-archiv-recherchieren/archivgut-recherchieren/nach-themen/quellen-zum-deutschen-reich-im-nationalsozialismus/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175> .
 

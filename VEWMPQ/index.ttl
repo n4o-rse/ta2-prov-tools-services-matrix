@@ -1,13 +1,23 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/VEWMPQ> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/VEWMPQ> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/IP5W9R>,
-        <http://www.w3id.org/objectcore/terminology/SZMZE4>,
-        <http://www.w3id.org/objectcore/terminology/Z5V1LB> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Erwerbungsbücher des Ethnologischen Museums Berlin"@de ;
+    dcterms:description "Alle heute im Ethnologischen Museum in Berlin befindlichen Sammlungsverzeichnisse, Akten sowie der ihnen zugehörigen Findmittel mit einer Laufzeit von 1830 bis 1947 wurden digitalisiert und online zugänglich gemacht. Ein Findbuch ermöglicht einen zentralen Einstieg in den digitalisierten Bestand. Zusätzlich können die digitalisierten Dokumente und ihre zugehörigen Erschließungsdaten über die Onlinedatenbank der Staatlichen Museen zu Berlin abgerufen werden."@de,
+        "All collection inventories, files, and associated finding aids currently held at the Ethnological Museum in Berlin, covering the period from 1830 to 1947, have been digitized and made available online. A finding aid provides a central point of access to the digitized collection. In addition, the digitized documents and their associated cataloging data can be accessed via the online database of the Staatliche Museen zu Berlin."@en ;
+    dcterms:identifier "VEWMPQ" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Erwerbungsbücher des Ethnologischen Museums Berlin"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <https://www.smb.museum/museen-einrichtungen/ethnologisches-museum/sammeln-forschen/erwerbungsbuecher/> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493176> .
 

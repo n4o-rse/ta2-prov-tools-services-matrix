@@ -1,0 +1,18 @@
+@prefix ns1: <http://www.w3.org/2006/vcard/ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/Person_collection> a ns1:Group,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Person Instances Collection"@en ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    ns1:hasMember <https://w3id.org/n4o-metadata/prov-matrix/agent/anja-gerber>,
+        <https://w3id.org/n4o-metadata/prov-matrix/agent/christoph-klose>,
+        <https://w3id.org/n4o-metadata/prov-matrix/agent/gabriele-zoellner>,
+        <https://w3id.org/n4o-metadata/prov-matrix/agent/georg-gerleigner>,
+        <https://w3id.org/n4o-metadata/prov-matrix/agent/joerg-drauschke>,
+        <https://w3id.org/n4o-metadata/prov-matrix/agent/olivia-kaiser>,
+        <https://w3id.org/n4o-metadata/prov-matrix/agent/sabine-lang>,
+        <https://w3id.org/n4o-metadata/prov-matrix/agent/sarah-wagner> .
+

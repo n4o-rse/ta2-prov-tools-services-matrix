@@ -1,16 +1,26 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/LEL4KZ> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/LEL4KZ> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-YBBA5L>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/A01ISV>,
-        <http://www.w3id.org/objectcore/terminology/D1ZG69>,
-        <http://www.w3id.org/objectcore/terminology/IP5W9R>,
-        <http://www.w3id.org/objectcore/terminology/IVETAX>,
-        <http://www.w3id.org/objectcore/terminology/SZMZE4>,
-        <http://www.w3id.org/objectcore/terminology/Z5V1LB> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "LIDO Terminology"@de ;
+    dcterms:description "Die LIDO-Terminologie bezieht sich auf das im XML-Format verfügbare Metadatenaustauschformat LIDO (Lightweight Information Describing Objects), welches im Bereich des Kulturerbes sehr etabliert ist. Mit der LIDO-Terminologie wird die LIDO-Spezifikation ergänzt und die Interoperabilität von LIDO-Daten aus verschiedenen Sammlungen ermöglicht, in dem kontrollierte Vokabulare für bestimmte LIDO-Elemente und -Attribute angeboten werden. Jeder LIDO-Term besitzt einen Uniform Resource Identifier (URI), so wird ein Referenzierbarkeit ermöglicht. Er kann auch bevorzugte Bezeichnungen in anderen Sprachen, alternative Bezeichnungen, semantische Beziehungen zu anderen LIDO-Begriffen und einen Hinweis zum Geltungsbereich haben. Datenanbieter werden so bei der Anpassung oder Abbildung ihrer Datenstrukturen auf LIDO unterstützt und können LIDO-Daten für Dritte, z. B. Portale, leichter aufbereiten. Die Interoperabilität von LIDO-Daten wird gleichzeitg erhöht und Daten können sammlungsübergrefend abgefragt werden."@de,
+        "LIDO terminology refers to the LIDO (Lightweight Information Describing Objects) metadata exchange format, which is available in XML and is widely established in the cultural heritage sector. LIDO Terminology complements the LIDO specification and enables the interoperability of LIDO data from different collections by providing controlled vocabularies for specific LIDO elements and attributes. Each LIDO term has a Uniform Resource Identifier (URI), enabling referentiality. It may also include preferred terms in other languages, alternative terms, semantic relationships to other LIDO terms, and a note on its scope. This supports data providers in adapting or mapping their data structures to LIDO and makes it easier for them to prepare LIDO data for third parties, such as portals. At the same time, the interoperability of LIDO data is enhanced, and data can be queried across collections."@en ;
+    dcterms:identifier "LEL4KZ" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "LIDO Terminology"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q1725664> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <http://terminology-view.lido-schema.org/vocnet/?uriVocItem=http://terminology.lido-schema.org/&startNode=lido00409&lang=en&d=n> ;
+    dcat:theme <http://www.wikidata.org/entity/Q105525662>,
+        <http://www.wikidata.org/entity/Q135493162>,
+        <http://www.wikidata.org/entity/Q135493175>,
+        <http://www.wikidata.org/entity/Q135493176>,
+        <http://www.wikidata.org/entity/Q135493179>,
+        <http://www.wikidata.org/entity/Q135493181> .
 

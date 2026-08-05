@@ -1,11 +1,21 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix void: <http://rdfs.org/ns/void#> .
 
-<https://w3id.org/n4o-metadata/prov-matrix/OKIYL2> a dcat:Resource,
+<https://w3id.org/n4o-metadata/prov-matrix/OKIYL2> a dcat:Dataset,
+        dcat:Resource,
         <http://www.w3.org/ns/ldp#Resource>,
-        <https://w3id.org/objectcoreont/F-MGQGXG>,
         <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
-    dcterms:subject <http://www.w3id.org/objectcore/terminology/A01ISV> ;
-    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services> .
+    rdfs:label "Entartete Kunst Datenbank (FU Berlin)"@de ;
+    dcterms:description "Datenbank “Entartete Kunst” betrieben von der Forschungsstelle “Entartete Kunst” an der Freien Universität Berlin: Die Datenbank enthält Informationen zum Gesamtverzeichnis der 1937/38 in deutschen Museen beschlagnahmten Werke \"entarteter Kunst\". Das Gesamtverzeichnis basiert auf dem Beschlagnahmeinventar, das von den Nationalsozialisten angelegt wurde. Die teilweise unvollständigen und ungenauen Angaben wurden vervollständigt, berichtigt und erweitert. Es gab weitere Ergänzungen: Werke, die laut Herkunftsmuseen beschlagnahmt wurden (aber nicht im Inventar auftauchen); Werke, “die von den Museen selbst während der NS-Zeit abgegeben wurden oder ihnen auf andere Weise verloren gingen”; ggf. Werke aus privaten Sammlungen, wenn sie als Leihgaben im Museum waren und dort beschlagnahmt wurden."@de,
+        "The “Degenerate Art” database is operated by the “Degenerate Art” Research Center at Freie Universität Berlin: The database contains information on the complete inventory of works of “degenerate art” confiscated from German museums in 1937–38. The complete inventory is based on the confiscation inventory compiled by the Nazis. The information, which was in some cases incomplete and inaccurate, has been supplemented, corrected, and expanded. Further additions were made: works that, according to their museums of origin, were confiscated (but do not appear in the inventory); works that were surrendered by the museums themselves during the Nazi era or were otherwise lost; and, where applicable, works from private collections if they were on loan to the museum and were confiscated there."@en ;
+    dcterms:identifier "OKIYL2" ;
+    dcterms:isPartOf <https://w3id.org/n4o-metadata/prov-matrix/> ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Entartete Kunst Datenbank (FU Berlin)"@de ;
+    dcterms:type <http://www.wikidata.org/entity/Q135493136> ;
+    void:inDataset <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    dcat:landingPage <http://emuseum.campus.fu-berlin.de/eMuseumPlus> ;
+    dcat:theme <http://www.wikidata.org/entity/Q135493175> .
 

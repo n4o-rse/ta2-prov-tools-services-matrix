@@ -1,0 +1,14 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)_www.lvr.de_de_nav_main_kultur_berdasdezernat_1_frderungen_museumsberatung_provenienzforschung_projektbericht_und_arbeitshilfen_> a void:Linkset,
+        <http://www.w3.org/ns/ldp#Resource>,
+        <https://www.iana.org/assignments/media-types/text/turtle#Resource> ;
+    rdfs:label "Linkset: N4O_TA2_PROV_Matrix_Tools_&_Services_(v2) - projektbericht_und_arbeitshilfen"@en ;
+    void:linkPredicate dcat:landingPage ;
+    void:objectsTarget <https://www.lvr.de/de/nav_main/kultur/berdasdezernat_1/frderungen/museumsberatung/provenienzforschung/projektbericht_und_arbeitshilfen/> ;
+    void:subjectsTarget <https://w3id.org/n4o-metadata/prov-matrix/N4O_TA2_PROV_Matrix_Tools_&_Services_(v2)> ;
+    void:triples 1 .
+
