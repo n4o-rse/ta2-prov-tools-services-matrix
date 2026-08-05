@@ -4415,14 +4415,14 @@ wd:Q17637604 a skos:Concept ;
         "Recommendations"@en .
 
 wd:Q7991 a skos:Concept ;
-    rdfs:label "Naturkunde/Naturwissenschaft"@de,
-        "Natural History/Natural Sciences"@en ;
+    rdfs:label "Naturkunde / Naturwissenschaft"@de,
+        "Natural History / Natural Sciences"@en ;
     dct:identifier "naturkunde" ;
     skos:definition "Auch in Sammlungen mit naturwissenschaftlicher Ausrichtung können sich Objekte mit zweifelhafter Herkunft befinden. \"[...] neben den Fragen zur Rechtmäßigkeit des Besitzes, zur Herkunft von Objekten, zu Kulturgutschutz und zu ethischen Gesichtspunkten greifen bei naturwissenschaftlichen Sammlungen umfassende gesetzliche Regelungen, die vor allem die Bereiche des staatlichen sowie internationalen Natur- und Artenschutzes wie auch jene der Zollregulation betreffen.\" ( Steinheimer, F. D., Niedernostheide, N.: Artenschutz und Sammlungen. Zwischen Legalität, Beweispflicht und Repositorium. In: Anna-Maria Brandstetter, A., Hierholzer, V. (Hg.): Nicht nur Raubkunst! Sensible Dinge in Museen und universitären Sammlungen. Mainz 2018, S. 223-244, hier S. 223; https://www.vr-elibrary.de/doi/pdf/10.14220/9783737008082)"@de,
         "Even collections with a natural history focus may contain objects of questionable origin. ‘[...] in addition to questions regarding the legality of ownership, the provenance of objects, the protection of cultural property and ethical considerations, natural history collections are subject to comprehensive legal regulations, which primarily concern the areas of national and international nature and species conservation, as well as customs regulations.’ (Frank D. Steinheimer, F. D., Niedernostheide, N.: Species Conservation and Collections. Between Legality, the Burden of Proof and Repositories. In: Brandstetter, A., Hierholzer, V. (eds.): Nicht nur Raubkunst! Sensible Dinge in Museen und universitären Sammlungen. Mainz 2018, pp. 223–244, here p. 223; https://www.vr-elibrary.de/doi/pdf/10.14220/9783737008082)"@en ;
     skos:inScheme <https://w3id.org/n4o-metadata/prov-matrix/scheme/context> ;
-    skos:prefLabel "Naturkunde/Naturwissenschaft"@de,
-        "Natural History/Natural Sciences"@en .
+    skos:prefLabel "Naturkunde / Naturwissenschaft"@de,
+        "Natural History / Natural Sciences"@en .
 
 wd:Q105525662 a skos:Concept ;
     rdfs:label "Human Remains"@de,
@@ -4465,14 +4465,14 @@ wd:Q135493136 a skos:Concept ;
         "Research and Resources"@en .
 
 wd:Q135493162 a skos:Concept ;
-    rdfs:label "Secret/Sacred Objects"@de,
-        "Secret/Sacred Objects"@en ;
+    rdfs:label "Secret / Sacred Objects"@de,
+        "Secret / Sacred Objects"@en ;
     dct:identifier "secret-sacred" ;
     skos:definition "Religiöse bzw. heilige Objekte und politische Symbolträger (z.B. eine Krone). Es handelt sich um Gegenstände mit besonderer, häufig religiöser oder zeremonieller Bedeutung, die innerhalb einer bestimmten Kultur oder eines bestimmten Glaubenssystems verehrt werden oder wurden, z.B. physische Objekte wie Reliquien, zeremonielle Werkzeuge, natürliche Elemente wie heilige Steine oder Pflanzen. Diesen Objekten wird oft spirituelle Kraft oder eine Verbindung zum Göttlichen zugeschrieben. (vgl. Deutscher Museumsbund e.V. (Hrsg.). (2021). Leitfaden zum Umgang mit Sammlungsgut aus kolonialen Kontexten (3. Aufl.). S. 20-21, https://www.museumsbund.de/publikationen/leitfaden-zum-umgang-mit-sammlungsgut-aus-kolonialen-kontexten/)"@de,
         "Religious or sacred objects and political symbols (e.g. a crown). These are objects of special, often religious or ceremonial significance that are or were revered within a particular culture or belief system, e.g. physical objects such as relics, ceremonial implements, or natural elements such as sacred stones or plants. These objects are often attributed with spiritual power or a connection to the divine. (see Deutscher Museumsbund e.V. (ed.). (2021). Guidelines for German Museums. Care of Collections from Colonial Contexts. (3rd ed.). pp. 19–21,https://www.museumsbund.de/publikationen/guidelines-on-dealing-with-collections-from-colonial-contexts-2/)"@en ;
     skos:inScheme <https://w3id.org/n4o-metadata/prov-matrix/scheme/context> ;
-    skos:prefLabel "Secret/Sacred Objects"@de,
-        "Secret/Sacred Objects"@en .
+    skos:prefLabel "Secret / Sacred Objects"@de,
+        "Secret / Sacred Objects"@en .
 
 wd:Q135493176 a skos:Concept ;
     rdfs:label "Kultur- und Sammlungsgut aus kolonialen Kontexten"@de,

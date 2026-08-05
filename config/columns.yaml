@@ -219,7 +219,9 @@ contexts:
   - slug: secret-sacred
     xlsx: "Secret / Sacred Objects"
     xlsx_definitions: "Secret/Sacred Objects"
-    label: {de: "Secret/Sacred Objects", en: "Secret/Sacred Objects"}
+    # Spaced on purpose: the slash separates two distinct concepts rather than
+    # joining them into one, and the spacing is what makes that readable.
+    label: {de: "Secret / Sacred Objects", en: "Secret / Sacred Objects"}
     wikidata: "Q135493162"
     since: v1
 
@@ -227,8 +229,8 @@ contexts:
     xlsx: "Naturkunde / Naturwissenschaft"
     xlsx_definitions: "Naturkunde/Naturwissenschaft"
     label:
-      de: "Naturkunde/Naturwissenschaft"
-      en: "Natural History/Natural Sciences"
+      de: "Naturkunde / Naturwissenschaft"
+      en: "Natural History / Natural Sciences"
     wikidata: "Q7991"
     since: v1
 

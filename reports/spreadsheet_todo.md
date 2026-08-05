@@ -11,8 +11,8 @@ Redaktion. Nichts davon blockiert den Build.
 ## Schreibweisen vereinheitlichen
 
 - `Recherche und Ressource` (Definitionen) und `Recherche und Ressourcen` (Matrix) meinen denselben Begriff. Verbindlich ist **Recherche und Ressourcen**.
-- `Secret/Sacred Objects` (Definitionen) und `Secret / Sacred Objects` (Matrix) meinen denselben Begriff. Verbindlich ist **Secret/Sacred Objects**.
-- `Naturkunde/Naturwissenschaft` (Definitionen) und `Naturkunde / Naturwissenschaft` (Matrix) meinen denselben Begriff. Verbindlich ist **Naturkunde/Naturwissenschaft**.
+- `Secret/Sacred Objects` (Definitionen) und `Secret / Sacred Objects` (Matrix) meinen denselben Begriff. Verbindlich ist **Secret / Sacred Objects**.
+- `Naturkunde/Naturwissenschaft` (Definitionen) und `Naturkunde / Naturwissenschaft` (Matrix) meinen denselben Begriff. Verbindlich ist **Naturkunde / Naturwissenschaft**.
 
 ## Inhaltliche Lücken
 

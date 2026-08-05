@@ -24,8 +24,8 @@
       "Kulturgutentziehungen in SBZ und DDR",
       "Kriegsbedingt verlagertes Kulturgut",
       "Human Remains",
-      "Secret/Sacred Objects",
-      "Naturkunde/Naturwissenschaft"
+      "Secret / Sacred Objects",
+      "Naturkunde / Naturwissenschaft"
     ]
   },
   "labels_en": {
@@ -42,8 +42,8 @@
     "Kulturgutentziehungen in SBZ und DDR": "Confiscation of cultural goods in the Soviet Occupation Zone and the GDR",
     "Kriegsbedingt verlagertes Kulturgut": "Cultural goods displaced as a result of war",
     "Human Remains": "Human Remains",
-    "Secret/Sacred Objects": "Secret/Sacred Objects",
-    "Naturkunde/Naturwissenschaft": "Natural History/Natural Sciences"
+    "Secret / Sacred Objects": "Secret / Sacred Objects",
+    "Naturkunde / Naturwissenschaft": "Natural History / Natural Sciences"
   },
   "mark_value": "x"
 }
