@@ -150,8 +150,9 @@ def main() -> int:
 
     csv_path = paths.DIST / "matrix-v2.csv"
     if not csv_path.exists():
-        raise SystemExit("dist/matrix-v2.csv is missing — run "
-                         "`python py/build_data.py` first")
+        raise SystemExit(f"{target} is missing — run "
+                         f"`python py/build_data.py` first "
+                         f"(working directory: {Path.cwd()})")
     with csv_path.open(encoding="utf-8", newline="") as handle:
         entries = list(csv.DictReader(handle))
 

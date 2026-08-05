@@ -91,9 +91,11 @@ def read_entries() -> list[dict]:
     published table in step: if they disagree, one of them was not rebuilt, and
     that shows up immediately rather than as a silent divergence.
     """
-    if not (paths.DIST / "matrix-v2.csv").exists():
-        raise SystemExit("dist/matrix-v2.csv is missing — run "
-                         "`python py/build_data.py` first")
+    target = paths.DIST / "matrix-v2.csv"
+    if not target.exists():
+        raise SystemExit(f"{target} is missing — run "
+                         f"`python py/build_data.py` first "
+                         f"(working directory: {Path.cwd()})")
     with (paths.DIST / "matrix-v2.csv").open(encoding="utf-8", newline="") as handle:
         return list(csv.DictReader(handle))
 

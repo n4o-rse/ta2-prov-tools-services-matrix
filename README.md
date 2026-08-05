@@ -68,6 +68,7 @@ py/
   templates/       Jinja2-Templates und das zentrale style.css
 dist/              generiert; die publizierten Artefakte
 docs/              generiert; die GitHub-Pages-Seite
+  lod/             generiert von der CI; die Linked-Data-Ansicht des Graphen
 qmd/               generiert; quarto-live-Fassung der Abfrageseite
 reports/           generiert; Build-Log, Validierung, v1-Diff, Sheet-To-do
 v1/                eingefroren, exakt wie publiziert — wird nie neu gebaut
@@ -176,8 +177,13 @@ der dritten Änderung falsch, und falsche Doku ist schlimmer als keine, weil man
 ihr glaubt. Es gibt sie zusätzlich als Markdown unter
 `docs/downloads/matrix-v2-{schema,model}.md`.
 
-Die Ontologie-Dokumentation unter `docs/ontology/` erzeugt die
-SPARQL-Unicorn-CI aus `dist/matrix-v2.ttl`, nicht diese Pipeline.
+Unter `docs/lod/` liegt zusätzlich eine durchklickbare Linked-Data-Ansicht des
+Graphen. Sie wird nicht von dieser Pipeline erzeugt, sondern von
+`.github/workflows/lod.yml` mit dem SPARQL-Unicorn-Generator, sobald sich
+`dist/matrix-v2.ttl` ändert — und **in das Repository committet**, nicht in
+einen Deployment-Branch geschoben. GitHub Pages bedient sich damit aus genau
+einem Verzeichnis, `main:/docs`, und alles Publizierte ist im Repository
+nachlesbar und wird mit dem Zenodo-Release archiviert.
 
 Lokal ansehen — die Seiten brauchen HTTP, über `file://` blockiert der Browser
 das Laden der Daten:

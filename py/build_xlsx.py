@@ -50,8 +50,9 @@ WIDTH = {"id": 10, "label": 34, "description": 58, "url": 40, "facet": 5}
 def read_entries() -> list[dict]:
     target = paths.DIST / "matrix-v2.csv"
     if not target.exists():
-        raise SystemExit("dist/matrix-v2.csv is missing — run "
-                         "`python py/build_data.py` first")
+        raise SystemExit(f"{target} is missing — run "
+                         f"`python py/build_data.py` first "
+                         f"(working directory: {Path.cwd()})")
     with target.open(encoding="utf-8", newline="") as handle:
         return list(csv.DictReader(handle))
 

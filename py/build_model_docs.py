@@ -164,8 +164,9 @@ MERMAID = """flowchart LR
 # ---------------------------------------------------------------------------
 def load_graph() -> Graph:
     if not paths.GRAPH.exists():
-        raise SystemExit("dist/matrix-v2.ttl is missing — run "
-                         "`python py/build_rdf.py` first")
+        raise SystemExit(f"{paths.GRAPH} is missing — run "
+                         f"`python py/build_rdf.py` first "
+                         f"(working directory: {Path.cwd()})")
     return Graph().parse(paths.GRAPH, format="turtle")
 
 
