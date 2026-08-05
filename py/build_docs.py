@@ -49,12 +49,20 @@ DATA_FILE = "matrix-v2.json"          # what the filter view reads
 
 
 def human_size(path: Path) -> str:
+    """An approximate size, rounded so that it does not encode platform noise.
+
+    The exact byte count of the generated workbook depends on the zlib the
+    interpreter was built against, so printing it to the kilobyte would make
+    index.html differ between a Windows build and a Linux one for a reason that
+    has nothing to do with the content. Rounded to ten kilobytes it is just as
+    informative to a reader deciding whether to click a link.
+    """
     size = path.stat().st_size
     if size < 1024:
         return f"{size} B"
     if size < 1024 * 1024:
-        return f"{size / 1024:.0f} kB"
-    return f"{size / 1024 / 1024:.1f} MB"
+        return f"ca. {round(size / 1024 / 10) * 10} kB"
+    return f"ca. {size / 1024 / 1024:.1f} MB"
 
 
 def collect_downloads(log: build_data.Log) -> list[dict]:

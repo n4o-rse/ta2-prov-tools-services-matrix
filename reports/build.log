@@ -1,6 +1,6 @@
 # build_data — workbook to CSV/JSON
 
-Started 2026-08-05 10:25:22 UTC
+Started 2026-08-05 10:31:04 UTC
 
 
 == Source workbook =============================================
@@ -68,4 +68,4 @@ Started 2026-08-05 10:25:22 UTC
    wrote reports\id_column.csv (275 IDs, rows 2-276)
    wrote reports\spreadsheet_todo.md
 
-Finished 2026-08-05 10:25:23 UTC
+Finished 2026-08-05 10:31:05 UTC

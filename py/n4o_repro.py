@@ -61,11 +61,23 @@ def _normalise_archive(path: Path, timestamp=FIXED_TIMESTAMP) -> None:
         entries = [(info, pin_dates(info.filename, source.read(info.filename)))
                    for info in source.infolist()]
     with zipfile.ZipFile(temporary, "w", zipfile.ZIP_DEFLATED,
-                         allowZip64=True) as out:
+                         allowZip64=True, compresslevel=6) as out:
         for info, payload in entries:
             fixed = zipfile.ZipInfo(info.filename, date_time=timestamp)
             fixed.compress_type = info.compress_type
-            fixed.external_attr = info.external_attr
+            # A ZIP entry records the operating system that wrote it and the
+            # file mode, and both differ between Windows and Linux. Pinned here,
+            # together with an explicit compression level, so that as much of
+            # the archive as this module controls is the same everywhere.
+            #
+            # What it cannot pin is the deflate output itself: that comes from
+            # whichever zlib the interpreter was built against, and two versions
+            # may compress the same bytes into different, equally valid streams.
+            # The workbook is therefore the one artefact whose bytes may still
+            # differ across platforms — see the note in .github/workflows/
+            # build.yml.
+            fixed.create_system = 3          # Unix, everywhere
+            fixed.external_attr = 0o644 << 16
             out.writestr(fixed, payload)
     shutil.move(str(temporary), str(path))
 
