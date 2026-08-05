@@ -1,9 +1,7 @@
 # build_pronto — the front-end export
 
-Started 2026-08-05 07:24:37 UTC
+Started 2026-08-05 07:29:06 UTC
 
-
-== Definitions =================================================
 
 == Definitions =================================================
    WARN  [missing-definition] no definition for terminologien (Terminologien)
@@ -17,4 +15,4 @@ Started 2026-08-05 07:24:37 UTC
    wrote dist\pronto\README.md
    276 entries, 20 columns
 
-Finished 2026-08-05 07:24:37 UTC
+Finished 2026-08-05 07:29:06 UTC

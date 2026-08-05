@@ -1,11 +1,12 @@
 # build_data — workbook to CSV/JSON
 
-Started 2026-08-05 07:24:35 UTC
+Started 2026-08-05 07:29:04 UTC
 
 
 == Source workbook =============================================
    file    data\raw\Matrix_Slg_V2.xlsx
-   sheets  Metadata, Definitionen, Matrix V2
+   sheets  Metadata, Definitionen, Kopie von Definitionen, Matrix V2
+   FIX   [ignored-sheet] sheet 'Kopie von Definitionen' present in the export and skipped
    matrix  'Matrix V2': 276 rows, 20 columns
 
 == Column model ================================================
@@ -27,12 +28,11 @@ Started 2026-08-05 07:24:35 UTC
    WARN  [header-drift] naturkunde: matrix says 'Naturkunde / Naturwissenschaft', definitions say 'Naturkunde/Naturwissenschaft'
 
 == Change check against the previous export ====================
-   workbook has changed since the previous run:
-   rows 276 -> 276 (+0)
-   column set unchanged; only cell values differ
+   workbook is byte-identical to the previous run
 
 == Identifiers =================================================
-   276 of 276 rows arrived with a pool ID
+   223 of 276 rows arrived with a pool ID
+   53 ID(s) resolved from the registry (issued in an earlier run)
    registry: 276 active, 1 deprecated
 
 == Content checks ==============================================
@@ -70,8 +70,8 @@ Started 2026-08-05 07:24:35 UTC
    wrote reports\diff_v1_v2.md
 
 == Summary =====================================================
-   276 entries, 0 error(s), 10 warning(s), 5 fix(es)
+   276 entries, 0 error(s), 10 warning(s), 6 fix(es)
    wrote reports\id_column.csv (276 IDs, rows 2-277)
    wrote reports\spreadsheet_todo.md
 
-Finished 2026-08-05 07:24:36 UTC
+Finished 2026-08-05 07:29:04 UTC

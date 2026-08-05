@@ -272,7 +272,6 @@ def main() -> int:
 
     log = build_data.Log(paths.REPORTS / "pronto.log",
                          "build_pronto — the front-end export")
-    log.section("Definitions")
     definitions = build_data.read_definitions(config, log)
 
     log.section("Outputs")

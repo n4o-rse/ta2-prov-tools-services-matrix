@@ -363,7 +363,7 @@ def add_retired(graph: Graph, registry: list[dict], catalogue: URIRef,
 
 
 # ---------------------------------------------------------------------------
-def validate(graph: Graph, strict: bool) -> bool:
+def validate(graph: Graph, strict: bool, log) -> bool:
     """Run the SHACL gate, if pyshacl and a shapes file are available.
 
     A failing shape is reported by default and only fails the build under
@@ -371,26 +371,38 @@ def validate(graph: Graph, strict: bool) -> bool:
     vocabulary is still being filled in.
     """
     if not paths.SHAPES.exists():
-        print(f"   no shapes file at {paths.SHAPES.relative_to(paths.ROOT)} "
-              f"— skipping validation")
+        log.info(f"no shapes file at {paths.SHAPES.relative_to(paths.ROOT)} "
+                 f"— skipping validation")
         return True
     try:
         from pyshacl import validate as shacl_validate
     except ImportError:
-        print("   pyshacl is not installed — skipping validation "
-              "(pip install -r requirements.txt)")
+        log.issue("WARN", "no-pyshacl",
+                  "pyshacl is not installed — the graph was written without "
+                  "being validated (pip install -r requirements.txt)")
         return True
 
     shapes = Graph().parse(paths.SHAPES, format="turtle")
     conforms, _, text = shacl_validate(graph, shacl_graph=shapes,
                                        advanced=True, inference="none")
     if conforms:
-        print("   SHACL: conforms")
+        log.info(f"SHACL: conforms ({paths.SHAPES.name})")
         return True
-    print("   SHACL: violations found")
+
+    # Only the focus node and the message: the full pyshacl report repeats the
+    # shape graph for every violation and would bury the two lines that matter.
+    findings = []
+    focus = None
     for line in text.splitlines():
-        if line.strip():
-            print(f"     {line}")
+        stripped = line.strip()
+        if stripped.startswith("Focus Node:"):
+            focus = stripped.split(":", 1)[1].strip()
+        elif stripped.startswith("Message:") and focus:
+            findings.append((focus, stripped.split(":", 1)[1].strip()))
+            focus = None
+    log.issue("WARN", "shacl", f"{len(findings)} violation(s)")
+    for node, message in findings:
+        log.info(f"  {node} — {message}")
     return not strict
 
 
@@ -429,7 +441,7 @@ def main() -> int:
     log.info(f"{len(graph)} triples")
 
     log.section("Validation")
-    ok = validate(graph, args.strict)
+    ok = validate(graph, args.strict, log)
 
     graph.serialize(destination=paths.GRAPH, format="turtle", encoding="utf-8")
     log.section("Output")

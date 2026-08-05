@@ -943,7 +943,8 @@ def write_validation_report(log: Log, records: list[dict]) -> None:
              f"`{paths.SOURCE_XLSX.relative_to(paths.ROOT)}`.", "",
              f"- errors: **{counts['ERROR']}**",
              f"- warnings: {counts['WARN']}",
-             f"- normalisations applied on read: {counts['FIX']}", "",
+             f"- normalisation findings: {counts['FIX']} "
+             f"(each covers several cells — see the log)", "",
              "## Findings by code", "", "| level | code | count |", "|---|---|---|"]
     for key in sorted(k for k in counts if ":" in k):
         level, code = key.split(":", 1)
@@ -985,7 +986,10 @@ def write_id_column(records: list[dict], log: Log) -> None:
         log.issue("WARN", "row-gaps",
                   "the data rows are not contiguous — paste the ID column "
                   "carefully, or remove the empty rows from the sheet first")
-    else:
+    # The paste hint belongs to the section about identifiers still missing from
+    # the sheet, so it is written only while that section exists. Offering it
+    # when everything is already in place reads like unfinished work.
+    elif any(record["id"] != record["_sheet_id"] for record in ordered):
         log.task("IDs ins Sheet übertragen",
                  f"Bequemer als einzeln: `reports/id_column.csv` enthält die "
                  f"komplette Spalte in Zeilenreihenfolge. Zelle A{first} des "

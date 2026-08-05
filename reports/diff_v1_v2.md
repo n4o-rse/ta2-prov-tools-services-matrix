@@ -17,6 +17,69 @@ URIs are persistent and citable, and emitted in the graph with
 
 - `QDSZAZ` — Staatliche Ethnographische Sammlungen - Digitale Dokumentation (<https://ses-documentation.skd.museum/main/thumbnailview>)
 
+### Reassigned identifiers
+
+Entries added in the v2 workbook carried codes that were not
+drawn from the project pool. They were reassigned to the next
+free pool positions; the previous code is kept in
+`data/id_registry.csv` as `legacy_id`.
+
+| previous | issued | entry |
+|---|---|---|
+| `01D311` | `SRM7R8` | Biodiversity Heritage Library |
+| `12374D` | `MUS2Z0` | Rechercheratgeber Zwangsarbeiterinnen und Zwangsarbeiter |
+| `13D59F` | `PV5JPY` | Kölner Provenienzportal |
+| `1EAE88` | `PPYFQJ` | Gemeinsame Leitlinien zum Umgang mit Kulturgütern und menschlichen Über-resten aus kolonialen Kontexten |
+| `27C0C8` | `MSRCHE` | museum-digital |
+| `2B5460` | `UNX6WM` | Umgang mit kolonialen Objekten der Naturkunde. Empfehlungen, Forschung, Reflexionen |
+| `311FE8` | `Y91RNZ` | Netzwerk Koloniale Kontexte |
+| `37B273` | `DTSHQ3` | APS |
+| `43A7BC` | `TMCK2I` | Proveana Glossar |
+| `441BC8` | `G51RXW` | imdas pro |
+| `48350D` | `IQ3GP2` | PROV-A, the Provenance App |
+| `49FD12` | `XNNJJX` | Records Relating to Membership in the Nationalsozialistische Deutsche Arbeiterpartei (NSDAP) |
+| `4F5C06` | `B07WEJ` | MuseumPlus |
+| `56CB1B` | `ITM7ZX` | Rassismuskritische Dokumentation. Ein Handbuch für GLAM-Institutionen |
+| `5A0DD5` | `YL088V` | "Red Flag" Namen |
+| `5ADBC7` | `CZDU2G` | Adressbuch des Berliner Buchhandels 1938 und 1942 |
+| `6A9972` | `R3ZKT2` | LexiQamus |
+| `6B13FB` | `R58WY8` | robotron/Daphne |
+| `6C8049` | `RF4E5E` | ESTA Datenbank |
+| `6EC70D` | `CK7PIB` | Axiell Collections |
+| `716D0F` | `C73G16` | Dekolonialisierung der Sammlungen und Archive der ETH Zürich – ein Leitfaden aus der Praxis |
+| `72D07E` | `O601JD` | Wissenschaftliche Kommunikationsinfrastruktur (WissKI) |
+| `761A8B` | `H16M8D` | Bloomsbury Art Markets |
+| `7A10F4` | `JNQ35F` | Becaco Data Preparation for Collaborative Provenance Research |
+| `7DBF20` | `E0P693` | Coloniality, Collections and the Responsible Use of AI in Museums and Heritage. A Toolkit and Workbook |
+| `7E0628` | `LWPBD1` | Use of derogatory, racist and harmful language |
+| `82A159` | `VG8H5R` | Provenio |
+| `83AF66` | `CBF5S4` | Provenienz-Explorer |
+| `8417CC` | `IJR6I0` | FAIRe Vokabulare und Normdaten für Museen und Sammlungen |
+| `8460D3` | `R75OS8` | Words Matter. An unfinished Guide to Word Choices in the Cultural Sector |
+| `92E6D9` | `HO4BLV` | Wartime Losses |
+| `9903D8` | `V0UTIW` | International Standard Name Identifier (ISNI) |
+| `99985A` | `W4LSJK` | NS-Raubkunst: Wie kann ich das recherchieren? Eine Einführung in drei Schritten |
+| `9AB14D` | `MJ97V5` | MENAdoc |
+| `9C9AC8` | `MZ5VWG` | DocQuest |
+| `A3143C` | `YAKDZ9` | Dokumentation des CCC-LIDO-Anwendungsprofils |
+| `A43D91` | `UNH33V` | Art Loss Register |
+| `A8288F` | `GGVQLG` | BeeCollect |
+| `AAB598` | `XC77OF` | Koloniale Kontexte in Bibliotheken. Ein Leitfaden (2026) |
+| `AB003C` | `A0FPIT` | R:hovono: Register historischer und objektbezogener Vokabulare und Normdaten |
+| `B029B1` | `IN65B8` | Schiedsgerichtsbarkeit NS-Raubgut |
+| `B5D76F` | `DAGKBV` | Gemeinsame Normdatei (GND) |
+| `BF5F67` | `CG66KS` | Tagging Objects from Colonial Contexts: A Decision Tree for Natural History Collections |
+| `BFDB8C` | `A0490U` | Legacy Explorer |
+| `CF1437` | `Y5GJXJ` | GND-Explorer |
+| `D28300` | `WW0OJR` | CERL Provenance Digital Archive |
+| `D94B17` | `TN94J0` | WPI Sales Catalogues Database |
+| `DEEDA6` | `QV0OP6` | Handreichung zur Umsetzung der „Gemeinsamen Erklärung“ von Dezember 1999 (Neufassung 2025) |
+| `E435EE` | `QK4Y1P` | Archivio dei Possessori |
+| `E50B26` | `SUGUJI` | DARCA - The Decision Aid for the Restitution of Cultural Artefacts |
+| `E76716` | `Z4TF6J` | Enzyklopädie des NS-Völkermords an den Sinti und Roma in Europa |
+| `ED7440` | `RTWFJM` | artresearch.net |
+| `FAE716` | `ZO82E9` | Damaged cultural sites in Ukraine verified by UNESCO |
+
 ## Changed content
 
 - label changed: 16

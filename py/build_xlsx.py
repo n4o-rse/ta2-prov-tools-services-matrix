@@ -205,7 +205,6 @@ def main() -> int:
 
     log = build_data.Log(paths.REPORTS / "xlsx.log",
                          "build_xlsx — the formatted workbook")
-    log.section("Definitions")
     definitions = build_data.read_definitions(config, log)
 
     import build_rdf                       # for the catalogue metadata only

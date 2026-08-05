@@ -192,13 +192,13 @@ def main() -> int:
            nav=[dict(link, active=(link["href"] == "filter.html")) for link in nav])
 
     shutil.copyfile(paths.TEMPLATES / "style.css", paths.DOCS / "style.css")
-    log.info("wrote docs/style.css")
+    log.info(f"wrote {(paths.DOCS / 'style.css').relative_to(paths.ROOT)}")
 
     # GitHub Pages runs Jekyll by default, which silently drops files and
     # directories whose names begin with an underscore. Nothing here starts with
     # one today, but the ontology documentation the CI generates does.
     (paths.DOCS / ".nojekyll").write_text("", encoding="utf-8")
-    log.info("wrote docs/.nojekyll")
+    log.info(f"wrote {(paths.DOCS / '.nojekyll').relative_to(paths.ROOT)}")
 
     log.section("Summary")
     log.info(f"{stats['entries']} entries, {stats['types']} types, "
