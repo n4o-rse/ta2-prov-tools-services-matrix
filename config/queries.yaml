@@ -32,6 +32,7 @@ page:
     - {href: "sparql.html", label: "SPARQL", active: true}
     - {href: "schema.html", label: "CSV & JSON"}
     - {href: "model.html", label: "Datenmodell"}
+    - {href: "lod/", label: "LOD-Browser"}
 
 qmd:
   file: n4o-prov-matrix-sparql-live.qmd

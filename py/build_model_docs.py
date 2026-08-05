@@ -486,7 +486,8 @@ def main() -> int:
            {"href": "filter.html", "label": "Filtern"},
            {"href": "sparql.html", "label": "SPARQL"},
            {"href": "schema.html", "label": "CSV & JSON"},
-           {"href": "model.html", "label": "Datenmodell"}]
+           {"href": "model.html", "label": "Datenmodell"},
+           {"href": "lod/", "label": "LOD-Browser"}]
 
     pages = [
         ("schema", "Schema der Tabellen- und JSON-Ausgabe",
