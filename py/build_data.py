@@ -390,12 +390,21 @@ def read_definitions(config: dict, log: Log,
 # ---------------------------------------------------------------------------
 # Fingerprint: what changed in the export since last time
 # ---------------------------------------------------------------------------
-def check_source(shape: dict, log: Log) -> None:
-    """Compare the shape of this export with the one recorded previously."""
+def check_source(shape: dict, log: Log, settled: int | None = None) -> None:
+    """Compare the shape of this export with the one recorded previously.
+
+    Also watches for an export that has gone *backwards*. Downloading a
+    spreadsheet twice leaves two files in the download folder, and reaching for
+    the older one is easy; the build then quietly rebuilds an earlier state and
+    everything still looks green. The number of rows that already carry their
+    final identifier only ever grows, so a drop is a reliable signal that this
+    export predates the last one.
+    """
     log.section("Change check against the previous export")
     digest = hashlib.sha256(paths.SOURCE_XLSX.read_bytes()).hexdigest()
     current = {"sha256": digest, "sheet": shape["sheet"],
-               "rows": shape["rows"], "headers": shape["headers"]}
+               "rows": shape["rows"], "headers": shape["headers"],
+               "settled_ids": settled}
 
     if not paths.FINGERPRINT.exists():
         log.info("no previous fingerprint recorded — this is the first run")
@@ -417,6 +426,14 @@ def check_source(shape: dict, log: Log) -> None:
                 log.issue("WARN", "column-removed", f"column {header!r} is gone")
             if not added and not removed:
                 log.info("column set unchanged; only cell values differ")
+            before = previous.get("settled_ids")
+            if before is not None and settled is not None and settled < before:
+                log.issue("WARN", "older-export",
+                          f"{settled} rows carry their final ID, but the "
+                          f"previous run saw {before}. This export looks OLDER "
+                          f"than the last one — check that "
+                          f"{paths.SOURCE_XLSX.name} is the newest download "
+                          f"and not a leftover copy.")
 
     paths.FINGERPRINT.parent.mkdir(parents=True, exist_ok=True)
     paths.FINGERPRINT.write_text(
@@ -1051,8 +1068,10 @@ def main() -> int:
     seed_registry_from_v1(log)
     records, shape = read_workbook(config, log)
     definitions = read_definitions(config, log, shape["headers"])
-    check_source(shape, log)
     registry = assign_identifiers(records, config, log)
+    settled = sum(1 for record in records
+                  if record["id"] == record["_sheet_id"])
+    check_source(shape, log, settled)
     check_content(records, config, log)
 
     log.section("Outputs")

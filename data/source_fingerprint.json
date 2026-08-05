@@ -1,5 +1,5 @@
 {
-  "sha256": "a00b0a63cb6b582343a271ea45cdec03a82a2405ada2269238ca573e1e72183b",
+  "sha256": "a96349189de3a3193da4318a5af2f5af163555648ffcecd749bcb1b274c05ee8",
   "sheet": "Matrix V2",
   "rows": 276,
   "headers": [
@@ -23,5 +23,6 @@
     "Human Remains",
     "Secret / Sacred Objects",
     "Naturkunde / Naturwissenschaft"
-  ]
+  ],
+  "settled_ids": 276
 }

@@ -1,12 +1,11 @@
 # build_data — workbook to CSV/JSON
 
-Started 2026-08-05 07:29:04 UTC
+Started 2026-08-05 07:42:25 UTC
 
 
 == Source workbook =============================================
    file    data\raw\Matrix_Slg_V2.xlsx
-   sheets  Metadata, Definitionen, Kopie von Definitionen, Matrix V2
-   FIX   [ignored-sheet] sheet 'Kopie von Definitionen' present in the export and skipped
+   sheets  Metadata, Definitionen, Matrix V2
    matrix  'Matrix V2': 276 rows, 20 columns
 
 == Column model ================================================
@@ -27,13 +26,12 @@ Started 2026-08-05 07:29:04 UTC
    WARN  [header-drift] secret-sacred: matrix says 'Secret / Sacred Objects', definitions say 'Secret/Sacred Objects'
    WARN  [header-drift] naturkunde: matrix says 'Naturkunde / Naturwissenschaft', definitions say 'Naturkunde/Naturwissenschaft'
 
+== Identifiers =================================================
+   276 of 276 rows arrived with a pool ID
+   registry: 276 active, 1 deprecated
+
 == Change check against the previous export ====================
    workbook is byte-identical to the previous run
-
-== Identifiers =================================================
-   223 of 276 rows arrived with a pool ID
-   53 ID(s) resolved from the registry (issued in an earlier run)
-   registry: 276 active, 1 deprecated
 
 == Content checks ==============================================
    WARN  [url-space] SRM7R8: URL contains a space: https://www. biodiversitylibrary.org/
@@ -70,8 +68,8 @@ Started 2026-08-05 07:29:04 UTC
    wrote reports\diff_v1_v2.md
 
 == Summary =====================================================
-   276 entries, 0 error(s), 10 warning(s), 6 fix(es)
+   276 entries, 0 error(s), 10 warning(s), 5 fix(es)
    wrote reports\id_column.csv (276 IDs, rows 2-277)
    wrote reports\spreadsheet_todo.md
 
-Finished 2026-08-05 07:29:04 UTC
+Finished 2026-08-05 07:42:26 UTC
